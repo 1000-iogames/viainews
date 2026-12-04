@@ -1,100 +1,227 @@
 {
-  "last_updated": "2026-12-04T08:21:12Z",
+  "last_updated": "2026-12-04T17:16:55Z",
   "data": {
     "top_stories": [
       {
-        "title": "The AI opportunity for the euro area and the ECB - European Central Bank",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNnZiQjEtdHF2eHk4bm9Wa2FZeHhDVWtkZm42RXFWVTJ0UkRlQTdlczdlNHN5aU5vU3JzRkNwOFc5NHpTa1RlUmxvZS1qcFpvNGpJSmJSVXdoeTVzUXBmMWgwT2V3SVN4cXVYeUxpMDVfSmZXdHRick12b2lVaU02QmhxMU51aXdMSUE?oc=5",
-        "source": "European Central Bank",
-        "timestamp": 1796372132
+        "title": "An antitrust exemption for major AI companies? Rep. Lynch says he's open to the idea. - WGBH",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVXoxY3BYT1FkVEdnR3lEMElGN1ZPODB3cVJyX0h0MzNoTXVNZEI4VnlDb3QtVUxQQ2lKNExtUm9pT3ktTFFNekVqTXNKVm90dm9pZ0lTNHNQam92QnBNYXhjTVdLeU5tUGV0RVk2N0NLb3diWFpkNXFlejlWVmtsMGNwYXg3aE9VRnZ5YkRvVTZScTZzWENYR2dOYXE0UGRNSjhNVk1YZVlVcDJ0NXNnenVXdXlkR1VOcDlDanotN1UwZw?oc=5",
+        "source": "WGBH",
+        "timestamp": 1796404181
       },
       {
-        "title": "Bill Gates says AI should be next Congress’ ‘highest priority’ - Politico",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPNGJtMWwzcU1GUW5rU3NGRWR4YW5OTkhnRzhubDIzYW9tNGIxRGZZcWpHcE1FVENGZzNESjJxNU1ZX0c0SFNwOWxuMnNKQTRiclkyRTZKbFBzS3FpRElGa3pRZnRIMWhaM2VqRjBwT0g5ZTJFc3RHOWVnb3c?oc=5",
-        "source": "Politico",
-        "timestamp": 1796371260
+        "title": "What a fireplace screen taught me about artificial intelligence - McKnight's Long-Term Care News",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3MwY2RfbUZhWEJyZ3Atc3FDM2hCdWFHNmNVcGt1eDY2ekZWU19mYWVlam1BRWRiNGZqcG8ydU5taU8xNlNIM2VXSkVMdm0tTWJONmhvSVNXMWtSaXlrZTZuU21ranF6b1p1YXB6YVBFbU9CVG1TeXVOQUljem50R0NwZmRKRUF3ZjVRZE4wbkd5eVR6M1ZTXzJScWdvV0t3QlZfaEpwNDlxVW9qMWVn?oc=5",
+        "source": "McKnight's Long-Term Care News",
+        "timestamp": 1796404025
       },
       {
-        "title": "Universities Urged to Upgrade Cybersecurity in Face of AI Threat - Inside Higher Ed",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ01sN0hlX0RGZ3VYM3gtUm9GYVpWalIwMXpENXh4WHFNcGZQakJkaG1wQjhnakttenhfZVhfLVNxczRkMVpZTWJaaUcySTZBSFlha0w5d3UxcmhoMzBzOVFzLTdlb3I2YlJBemJzMi1lWkdXS253U1lhdDd3MDFYcV9sdl9lTDU0VXBEeE5QQjFkZ2tXM3JJOWk5VUQ0a2Q0dG9CT0xfaUgzUktNS21YTXNXb3pudTN1T0NnMTA5dzk1U1ZCYmc?oc=5",
-        "source": "Inside Higher Ed",
-        "timestamp": 1796371200
+        "title": "Cloud Security Alliance: Pre-approve containment rights for defensive AI agents - AI News",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN2N6Uk1qRGdBaFpvczh3U1hHRW9Ra2Nwb091WWZ2NEpLaS0xaEJUdUczQUlhbEtKU0hKLWw1T2dma1Bid0ZXOVFGNTVNZDBRU0pRQ0U0YlE5dW1UX21BYWxKMU84azZOajlsWVlnRWtjU0NBZkdEZ3J3NEdvT2lrai1uUnNKUzlyWi1UNlJFTnY0ZEtJQVRjY25yLWJoMFdkY2FqR3Fnb3U5SXNiVUxNMlNkY010aHZ6bU44RktGNlRyVERGNWRB?oc=5",
+        "source": "AI News",
+        "timestamp": 1796403748
       },
       {
-        "title": "Does AI help young workers learn—or just work faster? - Technology Org",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVHVmeHk5SkdPQXpVYTA0bEJtdE1OWGY0QlFhdDd5ZjJta3hZRjVNcndnc281UWtZa1VDSmlnWEVmTm40amU0YU1oWGN0b3VuUUl4RkZuZ29NZjVLSkVtdktLVW13SlVYSUhBRlByTjl5RllCVEJBd0lqZ0tiOUJkTmtlX3BGYmZ3Rm01UzlNM2hpVWV3bWc?oc=5",
-        "source": "Technology Org",
-        "timestamp": 1796369400
+        "title": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027 - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdklwUU11WDRaMlJFUFN0eFpJdWZFUnhyc2laWmJXOVdoUjA3ejh1a3plc19VbTNReHRwR0ZVM2lnaHJ1U0ZtZ0duTXFYb24yY1ZnZDN2MjVuMC1kTE9Idm83UjRCN0dLLWdWcUpQUUFtcjE5ejdtU1NOclRKeDA0VGtkTl9ZYUtwcGtPRmpBeDc0Z0JINmtqckloMHJoQQ?oc=5",
+        "source": "Yahoo Finance",
+        "timestamp": 1796401203
       },
       {
-        "title": "Choose to get smarter with AI tools - The Daily Texan",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vVWx3NTNFR2xpbTRpcjZMTVE3UlpBZm9RV2Ywbm8xc0pjUmRuQjNEeEJlMkNaUElQSmg0RER1NjZxdEpHZnVCeEJMWUpCOVFhdTMyWk5XcFFnQ2JHckpiRnRPM2k2c3ZrbGxhQTNKMlNwLWlYcEV2dlpuV2xGUQ?oc=5",
-        "source": "The Daily Texan",
-        "timestamp": 1796368710
+        "title": "A decades-old math problem solved with AI - Penn Today",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObFJ4eS1pbEpZcE92Q05sWDRhT3BuR2FyQ0k0em9adnBVMmFvc1VGRE1kNUp2dTRKNW1FLXdsN2U1RlJNODFPUGxtUDdWWFdKb3BhendTaXVkT2ljTWJlbzJUYnFoLU1qQ1FDV0hPWVZacVFheFZFX3o0dEVLb194Z0hn?oc=5",
+        "source": "Penn Today",
+        "timestamp": 1796399251
       },
       {
-        "title": "An AI singularity - Yale Daily News",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQVmh6MDl4QUtUYW80RXRqX0JyTzNjWndtTzlLRllSR0FFZzM0Yk5qRGFFTC10aWZVbHA0UHJUYTc1VXBsT2dHc0hqVUNXcDR6MGs0N3h6TnIydVJWNEU3RTNR?oc=5",
-        "source": "Yale Daily News",
-        "timestamp": 1796367059
+        "title": "US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVFJfU2JkaDFtV1VCdnFSNjdKTDYya2VhNzRWN1VWYUdoNGpZYVJ2Vmcwc08wNDFrQWl5MFdPQlQ0b0NKNHNLdjQ2ZTRHdGIzbkp1a0Mycl9OT1dvdElOTVUtWV9WYlF6RVU1dkJ4d09IaU4zNnpXUnp4WVF3T09VSW5oSEZuN3d2Y19UdXphUml4dVpqMXBxdmVyMFN4T1NjWXJwY2k5UGtPZjRqbTdxRGdQckpMMkdY?oc=5",
+        "source": "AP News",
+        "timestamp": 1796399160
       },
       {
-        "title": "Notebook from Paris: OECD Meetings on AI - Frankfurt Kurnit Klein + Selz",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZcWZwSm94TUYtN09wTWlKVGJISnJkeGNmTm5tckF6ZUlEMTd3SXg3VDFHT0N4cWZpR25EWWw1MnRlQmE2VlJQQllIMlk4ZlJ6OUVvdmZuTlQydklYVGxqN1BxOXMwdjNoN3hNTG9RemZDM3FzMEozZw?oc=5",
-        "source": "Frankfurt Kurnit Klein + Selz",
-        "timestamp": 1796363498
+        "title": "Can AI replace the crowd for ideas? Research finds human experience still matters - Tech Xplore",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lVjRnY3V6LVVkNkJoTWJ0VFh4RnpySHhTYkltd2xlQVowMnZNUEJ6dEFqN3RtdDVzODFiOG1VdXJCSDFIcG1ReXNUcU44Z00xNW1wRVUwRk96QVZvYkk2U3YtSGdmOHVEUUY2NkFB?oc=5",
+        "source": "Tech Xplore",
+        "timestamp": 1796397601
       },
       {
-        "title": "Pardee Center launches AI Governance & Data Initiative with Discussion on Technology, Competition, and Public Trust - Boston University",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbTJFMWhSNTJVLTV6dWI4MmV6VFpaVVZaYWlwSGI1SHR4dE9iakl1Sl9mV2QybFNPSVJzSVQxVWxDaVQyZG1nckhPUHhjb3RZWGtETXdLVUMyTUVwWWt4M1lXZGJKa2xRa2hNellINGF4bWVwR05HNmw4X2NWZG91dk1kNEo1WlRPUHIwUjJ1MWZ6VGROZkRDSGN1RGVrSGJYa09qb0RzcExpNHZhRVF6THUwWHNhU2xrU3VxR1phTTVGcS1JUjBkRVVGSFFkeDUxMWlNdEVlcTVQRXdsdnVkMFRNbDdwbjZNc3c4?oc=5",
-        "source": "Boston University",
-        "timestamp": 1796361481
+        "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall - Investor's Business Daily",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5",
+        "source": "Investor's Business Daily",
+        "timestamp": 1796397540
       },
       {
-        "title": "US administration officials met with signers of AI accord on Thursday - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmlCZHBmU05kcnBVeU9TNXhCem93Si1feHRMN1FtN2JIRlVjbW1vTVROTzQ0MkVtVjhFMkl3S1Y5ZG1oX1RWZTN6aWR6bmZCNVFLbWNmODRzdHR4dXUybzUxR3YyYVRVSnFYZWFKQndEb2tiME1WQ1ZXTVZ1RV91LXNLbUNiM0FYZVpTQ09JWkZoMktQZHI3TDhHYkRxUW1BeHFsTFNDSmg?oc=5",
-        "source": "Reuters",
-        "timestamp": 1796353515
+        "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’ - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXVCc1VUZEw2eWJabDhxaXMySmRhckExVTBvYm5SZ0MyR2FMcl9wdHJTeWRySVI5LTFOOUp4R3BlSExhdnNFbWxmem02bHJUUlpxWG1FUF9TVGlMOHpBd04wTU1YNTdGSGc5YkxwaXJOWHhyMkR1cnpjMFdGMGFQWE9vX2ZLV1E2eThHTFpkb1NxYVF0cDVuTzZlMmxHel84RmM2TGRzMA?oc=5",
+        "source": "The Guardian",
+        "timestamp": 1796396880
       },
       {
-        "title": "AI Can Make Healthcare More Efficient. But Should It? - Mays Business School",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNDBULUtnTUNwbXlUeVc5d2ozT2hsUWx0M0JCaWJZYTA1TDY0LUhWSGFuaThrMlR3azRtX3BscWhNbkVKNW14Tmk4dkxNdzl5T0cxVndLQVhuckFfY1ZVN2RsaEM5TGRBcjV6dkNkX1ctTHhLTTk2NkhkZHJmWlN4UVhn?oc=5",
-        "source": "Mays Business School",
-        "timestamp": 1796341718
+        "title": "NSA warns quantum computing, AI capable of exploiting current encryption systems to access sensitive information - American Hospital Association",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZW9BNG9IdTZlYlk2YUpKa3hKZ3ZrbktBU3hHaWtkNmF1aGlEc3ZtUVo3MjMtY2didDB1b1RoS1o3bmtsNlhhMkdya2h6QVlQcXduNk1VZmpRV0U5SjI1NkRlQThKVnZKNTdNOGE0aTYzUjdGSEhpMUpuT2RjVXdGWTdVSFlEdE13amFFdGhvblV5X0p4b01kYnpGaktwWmJfRElpM0dVMzRHbVFFUU5BMllBSmptYXVFVnQ3cDJ2eXhiQm5ydGtIcVVsVTgtdnBMY0JGUw?oc=5",
+        "source": "American Hospital Association",
+        "timestamp": 1796396073
       },
       {
-        "title": "Artificial Intelligence influences educational policies and perspectives throughout the years - thhsclassic.com",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTTVPVWI2OVZlZ1oxVzNPV29MX3dJTEJCRGlMWHdMR0JZbTUzc2Z0UUtVMVZkT0lsV1ZndEwxT1BTbXZhT2VCVVZSN0xvc3Z4cTd6ejBNcDVXd25GNzNJZ3U3T0xPOE11WDllT01BTHotNWtjQ3FGVkl2Z2hwanNvZUNJai1Yd1ZnM21INW1xUnVKeHpiakRFMVl6VWFPV2I2YmxreVJZUVEwMGtmZmMyY3pyWjlRNFBWMWx1c0RNSUdQMnFGOVZ0Ng?oc=5",
-        "source": "thhsclassic.com",
-        "timestamp": 1796339009
+        "title": "My open letter to Congress about AI | Bill Gates - Gates Notes",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
+        "source": "Gates Notes",
+        "timestamp": 1796393601
       },
       {
-        "title": "Associate professor: Artificial intelligence agents opening the door to self-improving systems - Auburn University",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWxPdjNOUkktRUZ6T0xsUGdvTmJNRXd0STE0ZHlyVHNzRTQ5c3lKVlpkaXRTQllRYXkwOHhWajdrRGwyMV9mZUszQVFCR2JocHI4Sm94dmxPa0hzSUcteC1iY3pWZnlyZVhLUHdDV1ZKaEFQUHBIRVJJbnNnYmVhZ1diY0NoYXR4U3hWc2htR3Z5OHRZSVR3YmpSSldpdVNkRjdkUDBUQlRWTmZH?oc=5",
-        "source": "Auburn University",
-        "timestamp": 1796337277
+        "title": "Department of the Air Force redesignates Chief Data and AI Office as Chief Data and Super - Air Force Reserve Command (.mil)",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbFJOQmZLQnRQV3hiQ1VUYjNJV3BtSG00X3FHbU1pZ2VYREtyc2NOelZzRXlMVVZpNGlidlFiekNNTTBUeFVubmZSNDd3cDdHN2d3QmEya1oyM0UtTDJqcXZ5d3VNcFhSTl9CbU9iU01xbTZOYlVqN0RUcHM0R2pENWhHTWhRTnVvRkF1ZFhRVVVoVWhMd2hmRmVNU2MtNzU2ZDhsUDRBUTNHZWI0RjBTNkF6X3lWdVJsOG12dVRuRk1kX00?oc=5",
+        "source": "Air Force Reserve Command (.mil)",
+        "timestamp": 1796392862
       },
       {
-        "title": "Seeing the future with enterprise AI - MIT News",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcHNsTXI0LUtSNDNQYTgwZDlDMG1zWVJGdnNkZkd4M01lNWxXLVFmeDc0S3FFRUpUelNPYXNjYUQzY01PMUtnZlh3OW9JRmMzTUhPY21zSU81cG9MUno1eGNMcGtZWDYyd2J0OTlqNVZBeHFzUFZjVUJNMDhLdG95UFFoM2tRS1d4ajBSZkF3?oc=5",
-        "source": "MIT News",
-        "timestamp": 1796333700
+        "title": "Tech giants agree to 10 rules for AI development after meeting with the King - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2cWVNQ3dKRmxHeUMyTWdkNjdlWnhUV2hEZ3NLNlEzZUNSUE9yNk54bU1XYXRFbGV4LS13UHlKMEZ5UGJfRTdIdGl4N1h6clBDaTRrWUpsZnQ3LTQ?oc=5",
+        "source": "BBC",
+        "timestamp": 1796390240
       },
       {
-        "title": "The Energy Department is betting that artificial intelligence can help build better batteries - Federal News Network",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeEk4SzVCa0FtUnMtWDdNOFRlTnpVTUx0dE16eGcxQzNQVW1zLUZ6VzhrNDFhbVZrTVBJUEtzS0FUd2JfVnlwYjE1OTZuLTRUSXRqMnVSclF0Ni1TNmh0cmhfLXpVM1dlRGJjRTdQRHpWMnJrelJvcngwUS1PdWp5ejRxSDZXZFdNR212a1ZDcjRGcFJUaDFfNGRJVXVHa0kxX3FGN1J2eV9tRkpMWTNrZ3kwSm1TblR0N3p1ekhtVTRJWnhBaFA2YlJvcFZGVnotRVVtUFptZURKbVZtRk9hNkJmSQ?oc=5",
-        "source": "Federal News Network",
-        "timestamp": 1796329083
+        "title": "Letter to the Editor— Why we should limit the use of Artificial Intelligence - North Wind Online",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSHg2RDdyVF9ORnVUaHBncV83SU1KTWItbUFTREtwRkhCdVlJekU5eDczR2tfS1ZSSXpzOVZUejdzYVpPSXIwUDhXemd3SmpFRTJTNmxGazVKOVRUZDEyUEp2aDZBUTlqeW9PUjhsaDlSUG9pZGlPRWRGakJYbXlfck9YMHFWN0Y0QXhSekJOX3ZaNmg1bUhUNE9uTVhiam41ZG1UU0pfVkNqUm8zeTZzU3E5OXJXQ1FoSmc1bFFMenY?oc=5",
+        "source": "North Wind Online",
+        "timestamp": 1796377858
       },
       {
-        "title": "21.2% of Cathie Wood’s Portfolio Is Invested in These 3 Artificial Intelligence (AI) Stocks - The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMjgzTHJEcHR6aERiS2RFazF2Q2hEWEl6Y3kta1VKc3BUa25WVVJqaTVFMG9sSU9KMC1pWnZTUHhsdllkRGtFaGxvbXZBa29tQWRjYm8wSFZVUmlOc3hrbTZoZ1hSUzVqQVRDUk1WdXVhaEUzZ2R6OFJoa2wyalpvek5kY05Sc2JCM3RsQnIwVlVJcUFjbkJaMF9uVFFvZnozS29qTG9UbDFpQm1wSUxSdnJQTzNua19GYXJLVHExTnFkZno4TXRiTnNaWQ?oc=5",
-        "source": "The Motley Fool",
-        "timestamp": 1796308202
+        "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
+        "source": "WSJ",
+        "timestamp": 1796349480
       }
     ],
-    "models": [],
+    "models": [
+      {
+        "title": "Mistral Unveils Crashtral, an AI Model That Simulates Frontal Car Crashes in Seconds - Technology Org",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZVNMV0Z5RGN4QTl5MTBEUHE4MW1reGNMTHNjeEhvV2F6T0pRYmNnWVFwbG9ySHZFeVcyRm5ZMFBqcmFQb1Q5YlFkWHo3R0JUUmtnUkFDZHAtby1BN2tmVDVSeEM5SWdCSzY5ZDJnSERlUlRMbEtIM1dRU0c2ZXRzWk1BMG5LTFlGeHhiZ0N1MkZEM0k3UnpGSzRjVUZzZTVkMFpzX0l3T3d6aHNIbkM0?oc=5",
+        "source": "Technology Org",
+        "timestamp": 1796391660
+      },
+      {
+        "title": "Google unveils MedGemma 2 to power AI agents in healthcare - SiliconANGLE",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS3c2Y2JYNV9ZcTlPZ3dKWlRUY0N4ZUxUNzVMU2NUSkZuSDg4MXBhSWNrZ256dEtzWmJFUzRzalhMVDB4UTVDY1hCdV9YM3N1VWFBaDJRWDBJd0V6bFRoXzYzTHJ2M1g1cWN5bFkwLVcxWmpSSmp1VTQxcFZOdXExUzB3bVlrU3lkTGdtQ3A5dlpIRFV4RmN3elhnNA?oc=5",
+        "source": "SiliconANGLE",
+        "timestamp": 1796381340
+      },
+      {
+        "title": "JPMorgan + OpenAI, BlackRock Tokenisation, Quantum Finance - FinanceX Magazine",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM05nWVRNX0c4T09VUk5HLW5naGE2dTVjOUFTb2RDVExaOFRPNzh1UEV1NE9KRS1OWHoyY3llSU4xMVVGRXZUT1lBT0NZRlFNWVFET24yVUlzMXpnRFhfVDBZakcyU1BPU0tPNWw2SU5nY3dpcWNWdDByRlNLU2JIV09WYnlHM0Z2RDB6aURwU2JmS2E5MTJQdVR6T2FFTmV6dXhsZTQ0N0JuVmZHakYwenhCOG1xZ09CMXR1VElEOTJTVUpxNENfZklQRDAwQjdY?oc=5",
+        "source": "FinanceX Magazine",
+        "timestamp": 1796376621
+      },
+      {
+        "title": "Google Releases Gemma 4-Based Open Models CellGemma and MedGemma 2 for Cancer Research and Clinical Care - Wowtale",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTMXIydWJycGxHZDhQdVZsb0R5Z0syQUxMS3RYRnpLVDNISVVhclAwbzc3Q0hibVJnMnE0RFczSlhtT2tJVHdJQkl2RVhOTEhJNjVN?oc=5",
+        "source": "Wowtale",
+        "timestamp": 1796370379
+      },
+      {
+        "title": "Google unveils medical AI that works without internet access - 디지털투데이",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX1BiNEQzek1CdDZzZnNnVGM0TDdyWTFvZWk4QW5GRTgzdUNaQ3FmcGJ5MUdLMURIT2sxWW94dDcyX19WSWFocFhPeWpBaXZYbEZBQlRSczBpOHBKRkRWUHhwcXpRc2tPWnhnZmYzaWRKNVU5X1R6X1ZoR19YUjk3ZzVlajgzUnhiMzZjSzV6b3Q5bEd6V2YzSTlhbnVjTnBTWXEzZEVVUDVJNFZ5ZXc2WWhfOGhRRV9r?oc=5",
+        "source": "디지털투데이",
+        "timestamp": 1796363593
+      },
+      {
+        "title": "Google Launches MedGemma 2 Healthcare AI With Native Tool Calling - Analytics India Magazine",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS3lGNldZREpUOG15aWx0eFZSU0ZZTl91VVpaYVpxMWM3X3J4bnJ0emU3UU1mTUM2eWpCYjhXZ3VOUlU2N1J2RnBtUjZtQlpPR1FJZnlneDVUaFJXbEZLYUtOc0pZUTBoMFhXMS1JREhNanpyNUV4RUZMM1VrbnZ5cmJBMWNNWDBhRHYzTHpPdy1hVEUyYnExdjZES1M2aHBvRUd2blBvdGVmamNuU2pZRmtzdF80a3Z6bWlkN3phVUt6UVVC?oc=5",
+        "source": "Analytics India Magazine",
+        "timestamp": 1796362796
+      },
+      {
+        "title": "Mistral introduces Crashtral physics foundation model for vehicle crash simulation - TechGig",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUdza2pXbnd4VUJSaE13b0dRMWRVZHZwZmxXcVI3Ykd6SnRPYjEzOVVnTnlPYlRQZGEySFVxUFFWUnducUtKbjZpRWtINGFfd0pLT2h3TDlTenk1ZXBHZFJiQ3NMTDE2NHllRlhGMWM4Uk5XaDExd3FzcWxsUnJXU3RrV0ZhdTZSVGFFSGJjMmFnc0gzQkdtYW1ETldtT2J3RGlwZGV5SUZnaGtpaWdCeV9hZ0U4eFVDaWFqTtIBwgFBVV95cUxONFZCbnNvTXZua09SaFlENEVKeGwtcUVNRFNxZTBCdmMxUVFpcHZoQjh5b2JDTkpnc19lSFVFRDFveEh4aTdnSXVqTzZTbXpYSlhrVk11a2ZQa1pVS3F6aTVFenh5NFVuY3FjOVJlRzV5Q25XOGxGVlVOZXpiYWlKaVhXY1QwcktkREs1UnpaWGQxRzVHb2o5U2UzcXBTYVdkNklST2h5ZFFzcG53cEJuWmFQQ2hXNWtlWDBnc2x2RnJ3QQ?oc=5",
+        "source": "TechGig",
+        "timestamp": 1796361248
+      },
+      {
+        "title": "iOS 27 - AppleInsider",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MUkdnd2MxeXN5TkZ2czNvdFhjZzF6U2RIVTl0V255OVJZbFdVQ0l1eEpUeHRXcVBjUS1GM2NjTzlvdFlERU1pOVBCUFEwc28?oc=5",
+        "source": "AppleInsider",
+        "timestamp": 1796356810
+      },
+      {
+        "title": "MiniMax launches 2.74T M4 MoE topping Agent Arena open ranks, and 13 more stories - Howl.Link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE03dUFicXMzQi1zT25Hd0ZBcDJlM2VhWUdHOEFBQmRQQTFWU2FIVVNKTmF0b2p2c0NoSTY0?oc=5",
+        "source": "Howl.Link",
+        "timestamp": 1796356383
+      },
+      {
+        "title": "Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture and model conversion technology - Fujitsu Global",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ieDlRcU1jV3J2VnV0clFCNlNkd01ocktMeGFFNG1ZRDh6eHVjT0ZpbWtFS05hbGx3ZTFoTk1uQzlScDNwUmx5Vkp0REkxeTVjUkhhemFheGRkeUxNNlE1WDVndnc?oc=5",
+        "source": "Fujitsu Global",
+        "timestamp": 1796350342
+      },
+      {
+        "title": "Google's MedGemma 2 Runs Medical AI Without the Cloud, as Healthcare Models Top 10 Million Downloads - BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uU2N1d19ieGVlcm1wMkhUU1QwNGJpbDBUaUUxYkxOZ2E2anZzUExSb3ZGakwxOUNiTHFiQnhudnN0OWFzVjIteUp4ZlhZWTVudVozc3QtSmVwamRMYXFoQXlITUJ5ZGxFOTBrdzJsLUI1SkEyc1E?oc=5",
+        "source": "BigGo Finance",
+        "timestamp": 1796346300
+      },
+      {
+        "title": "Google unveils 4 AI models for speech, translation and medical research - Chosunbiz",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrWUwzc01pc0lISmxqQjRvZWZXTC1QRkNKV0NfU3FtX1N5d0s1LWJCSThTRzhxX3M3VDF1Zm9DZDBqNXZWQ0lJTGUtdDdKWm5tMUplTjIycHJUdy1zNnR0N29Kc1RuMWJHNUVaclMxSWJuNExhLXhHRk9n0gGOAUFVX3lxTE5uM2FMZWpPV1hvdVpTNWQ2R0JoT0tOM3BIMTUxNmxDcVlaRFZzRVhTdFJ0NFdmMUhyWk5jY015VlFRTWpZSE9BMmFkLUJtQjNTbnMtMXVEMGlhc2dPWEc5MUNKb2VVMlNiV2phU0stUE1qM2VpaXJjdkRFYW9YX2QxVzF3WHNoVjNJRVN4Mmc?oc=5",
+        "source": "Chosunbiz",
+        "timestamp": 1796343000
+      },
+      {
+        "title": "Google DeepMind reorganization and the new roles - NeoTeo",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdkdiTnEwVWlhU2hDMUN2OEFxMTZhWE9HZEZZU2k0LS1QQk9pYWFySWRlUm41Qkh1VlB1b2tBQVcwbV9XdVVIVThhcHpNWVJaY0llMHNoR0lwc0pVUnBaWEVSd19Xc3pqOFJyc1lfTjI0UnpRb2Fod2hXUHJ4UnU0a3F4QjJ0dmlPakNLLTJRRUh2cGV4cTBVSXpGdWdiZw?oc=5",
+        "source": "NeoTeo",
+        "timestamp": 1796336594
+      },
+      {
+        "title": "Google’s MedGemma 2 Adds Tool Use for Clinical Apps - The Defiant",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMmdMSHE1UlRHT0hBTUJhS2x1WE1abktfMWFGNFQ0MnM1SmVJb1FPNEJrNXM5X0hSeGFIWXRkS1hCNGZUT0ZtWFlnaTFHeG9pamRRQ2ptcFc0TEhxVHM1YTJka29qZ3BIRHJUVUNNay0ydm0yTG9rdHlSV1pUY0syVThuTUk1UWpMSFZDOThR?oc=5",
+        "source": "The Defiant",
+        "timestamp": 1796326115
+      },
+      {
+        "title": "Google Research launches MedGemma 2 in 26B MoE and edge E4B sizes - MLQ.ai",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQjZHanNUR1h3WlV2SmtyenNwbkpxdzg1MTNZY0ZTdDIyd3QtTnRqNXZmUjZsMThsTWVXeEhEeE03eG1rNTFsaHd1RlJRQ2pRX0tUTWxMYXpyZjFsblFJamptYTlmMmhsUHhkd2FkZnFmeF9uSzYwQU9md2I4Nm1fckVjS0htSEFVaVUzZFBkUQ?oc=5",
+        "source": "MLQ.ai",
+        "timestamp": 1796320592
+      }
+    ],
     "tools": [
+      {
+        "title": "Fetch.AI Opens ASI:One API to Developers With Access to 3 Million Agents - Cryptonews.net",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Ba2ZkdlJTMXB1anlMZ2I3NWhXeDBWbERJT01IeHRfeGNXNzFLYVN2S3FPU1JvT0pBaXJVR2FaUHVlaGIyREt1UnlhUmNfTHpJWVprc2xtZDREQQ?oc=5",
+        "source": "Cryptonews.net",
+        "timestamp": 1796399929
+      },
+      {
+        "title": "KROMA: How a Hackathon Team Built Color-Blind Shopping on YouCam API - www.perfectcorp.com",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOGVENmVrRUVxeWVHYXpNZFBqRmc2X1lkUlRfRDFLcWxBUGNUWURnY1hhWjdJcUZNRjNydUt6NkFydnIzMHlzRF9hZXhXaXJHNGRseGdVSTBfVDNKX25hdWxuYW90aFRiUzB4dlpqRXAwNXpKZDBCcnBoUUY1d1dqSXRPcWlaM3RLb0lxRnNTbExRRnBJY3c?oc=5",
+        "source": "www.perfectcorp.com",
+        "timestamp": 1796394359
+      },
+      {
+        "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players - Check Point Research",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcktNX05xRDl5ZXVlU0xaTnRPTG9tdW5xYU9DLWlYUWJHNTZxVWp4TUhXN1pkOHRFYU9TOHY3ekFRQ2h2Mnc2ZUtGYVp0bjY2blpVUEkyOGN4bVRXV3dNNGtQal9Jd244NkYxaWcwSUN3ek5EZ0FrYWpGT2FpdFNUZnY0empvZ0xLYjJQSkp2QWpwc0pidXFST0Z3M1JQQkQ4Vkx2ODF0Q0FhZUV6YnUweXlpNERxNUtPdS1uUC1JbFc?oc=5",
+        "source": "Check Point Research",
+        "timestamp": 1796394175
+      },
+      {
+        "title": "AI Named A Store In 9% Of Shopping Answers – Black Friday Questions Made It 64% - Search Engine Journal",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONl9BV3hYWnB2WU9TU2wzZkh0cHNVd0luZEpRbDNQYU1lVUQtQlFRZzUxZUExekhGNzRfTmlicFJTNWhkdnFqUjBiRWNhLWxxaXVEeG5QYVlIWmtFam9vTVNka09oZW1pZEhTMnkxWHVDSmMwR2VWUjkwZTFPbVpsX3hDdHlvSXJUQUZtSVRsMWM0c1F5bENLYThjMWFBT2VIdXVHXzN3ZlpnWGlL?oc=5",
+        "source": "Search Engine Journal",
+        "timestamp": 1796389200
+      },
+      {
+        "title": "Hostinger AI automation apps: How to use your ChatGPT subscription in Hermes - Hostinger",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNlJCMDF4djFZY0tVZE9GTGgya1FnRDNVVTRwWVhOVmplLUtDM2JPcVhocUZvd1FCLTc1NEkwWEVqYXBJeEc1VnBmNFpobVBPc1d2UTVjZTFZOWxxQkh5SExHc0IzZktJR2o4S1RMb0ZxWDJuekpiMExpSkw3UVpFMnU2cHhVbnp3RWtmY0FpZV8xSGM?oc=5",
+        "source": "Hostinger",
+        "timestamp": 1796371543
+      },
+      {
+        "title": "Hostinger AI automation apps: Hermes overview and setup - Hostinger",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWVVfSnpQOXdnZEhGS1JHTmNmNnhBZ0U5VFpOWkJxeWFBZC0yYnVZbWxheTROdF9DOHY0Z002bUJ6eG01anAzSFMxa0UxQi11WGF2eE9icUMzdjdSci1SbUNXaHpQbXljVjFmb3dvYmxTS2QyWDUwb1d4ODNVTVM1TVo1YmE?oc=5",
+        "source": "Hostinger",
+        "timestamp": 1796371397
+      },
       {
         "title": "F5 to Acquire AI Agent Security Leader Zenity - Quantisnow",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON3RGWFlqc1E1YzFENjFZYXZaNWRWbldmdmFKYXRnOURqd2xQcHZuckxyZ2syVXBreGtGQjJrS1B0aVNBb2ZRanE1bXVDQ19zSGNhUzlFVnVRdDNTMk9HNVBvTHhBUHd3Q1loRHZPQUlYZFRiU0EtTVcyMUpMV3JCOGVLQmNVY2JRUks5b2lWZWxGQQ?oc=5",
@@ -132,12 +259,6 @@
         "timestamp": 1796325194
       },
       {
-        "title": "App of the Day SiteGround MCP for Node js Deployments - App Developer Magazine",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcWNhX09XNEtlVWVPTTVCZmZVNlB1aFF0ODBybTlMRUJkTWFKT0VrRE9LRjc2NV9aM21Lc0JpYTlib1llS0NncDUtNnBFT2pKaDAyakVoMjJRSGRRRzhlN1JNbnNnOG5QOWh3My1vZkVZUmtxQjJsVGFnbHM0RE5Oa1dTTG9kNUdxMkM0Wm0wdmE?oc=5",
-        "source": "App Developer Magazine",
-        "timestamp": 1796323016
-      },
-      {
         "title": "Introducing mid-conversation instructions in the Gemini API - blog.google",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVmNUM0VoZXBMZTAxT2tycjJkZmM1c29YRGVkTkFCemJUWTJXalNxNFh0aDFHZ2o5c09RZHc1ZFp4TF9OLVpPQzBaVWZsLUdCMnhVT0FnWEd3NjFzNVBORHVZTTFKTkU1LWZCVHlEcGxjUWdwS0pfYU90Rk11aXVHUURlMkZZVEotbzV5bDctWEh5a2VkOHZXbDBmelJZVUd3Wk1FMw?oc=5",
         "source": "blog.google",
@@ -154,39 +275,57 @@
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVlFYbEQ3RnlaZHlZR3JiSl9YRXQwWU9hOGlwS2VEUnNqUlVJNDAwQkFtQlBtTi1LcHlMaHc4aGJUckxGVXdZaWRWVDJrdDRSdTFzWnpGdFlKQUZqanFfQzlEMWp2OTU2NWlDQk0xX0M0LU9GeHdsX1o4ejhrQmQwRFdadEpBdw?oc=5",
         "source": "Pasquale Pillitteri",
         "timestamp": 1796319637
-      },
-      {
-        "title": "Platforms for Humans and Machines: Engineering for the Age of Agents — Juan Herreros Elorza｜AI Engineer - finance.biggo.com",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43d01hMXVUWkdtdnI1XzFuLVZrVWdHQm5sMFlodmVpTGxKZ3p0LUluNEZvMzF0RkdXaUVDNVlNMDRseTdrdWpmd3dxSk1xcTFOUDVXbmozMzk1VmF5U0dB?oc=5",
-        "source": "finance.biggo.com",
-        "timestamp": 1796316602
-      },
-      {
-        "title": "MiniMax Rolls Out M4 AI Model Across API And Paid Plans - Dataconomy",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWJNaEtkSHF0Vnl2YVE5NEV6dGJqWUxUZXozQ09NQ0Z3NFV6X2V5dFBoWjE0ejBBTlQ2LXhONG9ZSnVNUGtfODhueXlSZFZRTG9WTmh5cTNxckRMa1BqWHp0THZyMGU3QjJJMlRSX2MyeG8ya01PMFNTRFpIT0szMHluaDlPRVdveENpWDFIUnd2V3BV?oc=5",
-        "source": "Dataconomy",
-        "timestamp": 1796308960
-      },
-      {
-        "title": "Reco Extends Anthropic Claude Security Across Enterprise Agent Ecosystems - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3ZaOWhxa0IxRzNaRDVtNkJsZGRlVnFWQUplV1pLemlQS2xVb2Fubk1NY0ZFYUNWTUhIa0JsVXpDRDcwc1FMWDBfY2NJNm4tVmFZQUlOc3RQcEM5QkRBeG5mdkV4cGtUdE8zend5UWNRYkRiYXptU3RwZWMyZHFFT1ZOdXhUcFBOdWFIVEF2dzdYRkhwZTlqMnl1dUhtV1BiQjdkag?oc=5",
-        "source": "Yahoo Finance",
-        "timestamp": 1796306580
-      },
-      {
-        "title": "Yanolja launches API with generative AI functionality to simplify integrations - Boutique Hotel News",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94VDk2MjNEVUk4MTc2SHhsakRWdXJJWm1TeFRTN3Zkb0FlX2xkbk5wMld1azhTUmpVUU1kcGJDRV9wMnZVRVp6VEFYMEg4a1poY0ZDWGlCRzFIWFdWQ3dtVncycXNZMXpDcV94ODFGbk55SW56bV81c2VqYU4?oc=5",
-        "source": "Boutique Hotel News",
-        "timestamp": 1796304754
-      },
-      {
-        "title": "Google DeepMind launches Gemini 4 Live and Gemini 4 Live Translate, and 21 more stories - Howl.Link",
-        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CTUhaTGNyYS00S0MybURUaXlPVk5fUTc0S01GRThickZua2hJVmVHQllQOG9UbDE4VWJJ?oc=5",
-        "source": "Howl.Link",
-        "timestamp": 1796291772
       }
     ],
     "industries": [
+      {
+        "title": "Agentic AI Hits Production at 74% of Enterprises, and 42% See Headcount Cuts Ahead - BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xZl9YTVhrVjJYVXhmSlNXaTJFN2NWNkZXV2FtdlNMQllFV19sQmVMRDJIUEd0cnQ4T1NYLTlqYTZlcGs2TjlhZkdiemw5ckJOQVZVTkdXOFJCcVBaQmsyVWFRRDY5UzRydHNkcmRiY1h2ck5xZ3c?oc=5",
+        "source": "BigGo Finance",
+        "timestamp": 1796403300
+      },
+      {
+        "title": "R Systems appoints Vikas Basra as Chief AI Officer - IT Brief Australia",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdm0zbTY5LWxINjg2bGM1b1RtbDEwZEtlNDVHTnJTYXNQX0J2d1RjeGZDb0lBSkZTM3hmWUZoQ0xwcnQtOWR0Z0xpRkY3eFNmNDRpTnZDNEFJazNqQ0RwQ29MUUpXTDZnb21uUkh6TmI0T01NQnpkcEs0YXd0NU9iWThyVmhmQQ?oc=5",
+        "source": "IT Brief Australia",
+        "timestamp": 1796402700
+      },
+      {
+        "title": "Snowflake Commits Billions to Azure in Expanded Microsoft AI Partnership - HPCwire",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmI4M1R6b2E0WlpwVXM5U3ZvM1h5N3RjSHJaQ1ZtWHJkOGVQVW85VnhnOFpkLVU5TTNZNjlTSEhMY2lQRHRGUDgxck1EVXRBT2duMmhkSHV6c0FzX2dTVWpMYk5SZEZoUEFOTWJFZlg2STZQTGJKNFNwaGlEY3hpZE10NzNHdEYzMVJQZlVRN1lBWjlnSzJmTkxvQzJDNFBMYjhYaV9sWTFWR1pEaXhvemZaMWpzbzRNVXFGRkhtaw?oc=5",
+        "source": "HPCwire",
+        "timestamp": 1796399064
+      },
+      {
+        "title": "Synopsys Turns Failed Chip Simulations Into AI Training - AIM Media House",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcEpTZllkVEl6R085cTI4LVBLLTNSRnRSME00WFpFbFFKTTYxWmNpR09sNkJqN0tfUGJic21tS0NKelVmcWJiMUpxWm5Lb1BXNW9ySG9Zb3cxM3RPTVBMWVEydHgxeVRfaW43S0d3LTJkQW5qYWNBVGhuVlhfU0g3OEJNNW5KQTRqUEVWOG5aZFZIOVdMaU9sZHhiRQ?oc=5",
+        "source": "AIM Media House",
+        "timestamp": 1796391000
+      },
+      {
+        "title": "WPTG receives order worth over SEK 21 million within AI-Factory - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRDlwN1RDUHhIZmRPeUFtY1FQWjdZbmthakoxelFURWR0SHVXWmxTM1RPelRhcXFjMFFoRGZGNDhzdXR2SGtOaE92VTZ2SjFDSmdoVVVpNXQ5NmZial80OFNYdmpLU09lY0pMbG1FSG52aFE4WGk1Mk9NSDJnejI3YnBPNEtlOGJHQzdnTUR0eVZsOGlva2l5NDNIUkZkanYxTmcxczVyVG1xSEkxVUR4a2pQeHRZNy1oYTlsZ05GaGg2dFpPaTRYbA?oc=5",
+        "source": "TradingView",
+        "timestamp": 1796383800
+      },
+      {
+        "title": "MiPhi Semiconductors Takes India’s AI and Enterprise Storage Capabilities to the Global Stage at GITEX Global 2026 - AiThority",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOODFWYk12QS1HY0l6dHVPSHpEZW1KUGoxUlhGdEpVUjZWWl9wMDdWN3NUbXBsRUl6bkdnbklsR3NWMzYwRnFoYS1CMG5OZVNZR0tacHRwTFNKQjQ1WEl4TWNqWE1SX1Jid3VTV045M05pM0lGWTZmdFpjNFd6dHFOb2ZyYWFxUkRmc2lyaEpMUTV2Ml9BbEc1YWtVWThXWWh1cTJXSjJxamF3eUdZRUVFRERLWDFNYkxwQWQwTE5KN1pYTnIyZnV0aW1pa0lTNTBRRGdpM0hrcTU?oc=5",
+        "source": "AiThority",
+        "timestamp": 1796382539
+      },
+      {
+        "title": "NVIDIA expands open AI models for enterprise and industry use - Engineering.com",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLTA4c2ppN0JaZlFyVGp5aUl5TTRUSURMWDRBXzJFa0h4Rm1tbGItakJKa18tb1ZHUFB3akcwNzVidGJxSHZRS3pHUW5PeDRHZzFtZ1VpdFJZemJVeU1qdWZ3ZmM2U1FBZ0pLYzhpbnVjNms0Z3RjbnRaUXdlQUV1eEhFOTVzeS1UQnBXTnNuaE5IUzN5?oc=5",
+        "source": "Engineering.com",
+        "timestamp": 1796382433
+      },
+      {
+        "title": "3M Expands Collaboration with AWS to Accelerate Enterprise AI Adoption - Machine Maker",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdVd1TFRMRUlxLXZLNEtBZ0ltS2hWYUd5aThZcG5PVEhFYVNsbmVzU1Y4Wm5LXzNHTkUyX1JJdmo4Q3pvcnFLT0hVYnpBRndWUWR0bXgwcV9HUVNrOFpVUWJjaFFZb3hqcENmSTAydDh0ajRNUi02Z2V4b2VlNzFyNmViYm5oSFQtVGZoRjBYc1c3dG1RNFlhZGVGRnlUYm5HZHk0cXBCVQ?oc=5",
+        "source": "Machine Maker",
+        "timestamp": 1796375347
+      },
       {
         "title": "From cloud training to local inference: edge AI for healthcare and life sciences with OCI and MLflow - Oracle Blogs",
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRDRzaE43QmNfNGxxTVhaNXNZTmVaaDVGWFREUzRtN3NCYzJkLXZPT2hSbnd3U0J4N3kxVmVMY3htUDl5V3A3d2UyMV9DZXU3M290ZWt5NGtNNEptQl92d0lQWUYzREp0SGFzSE5aVWhYTC1qeG9zclMtdjNxTUFBYXZwdWlkRnNYeFUwMXkwRQ?oc=5",
@@ -194,16 +333,16 @@
         "timestamp": 1796369997
       },
       {
-        "title": "LTM opens Gemini Customer Experience Centre in Bengaluru to drive enterprise AI adoption - ET Enterprise AI",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOc2hKaU8wZUxFNXdNNVZvdlpaTWZ4VF9XRldETENIYnZtRERXU3RpWGJVWmJjbl9rcTJ4QnhSdkZSaTRqalA2ZWNiWkoyZWpCTFNmUlo2ekVnb2h1aUtpSlpHUktKeFE5OTRXUlVQZDlYWjlIaFV5bkdtRXBJTWN0SEFDek9yeHB3Mkc1enFmWnNoekpRa1VoNVMzZG5qNURqRngyZTFyWE9kS2dYV0Z1cldCN2hTcm1XZFJXeHQyZlg3SWZRX3owRTdTRVJjSlc3Vy02OGpjU2luaDNCOGdIWUYyY2RaRWV2aFExeDFlME9lb01w0gH6AUFVX3lxTFA4STlOTDQ3S0xGTG81ZkpoenB3UUloQVdvbDZnS0lEYkhRMjJ6aHFFNG0xQUwzcVF4YnUyeDhGRVQ5MHhFc1dLRmFuSkZXbVVUdi1hMzdLUV9BMUdIcUYycEpwNWhYQm9KTmoxWmdQaEpFS1FmZjF2MHJyWEI4Y0YwN0lGdFI0c3VBdVV0ZlQzVUI4bFJSUHYtODBNYkZIOFFqb1pmdmZGWTBjSXZxM3pzdVNiZXRpeXhJMHh5aDZBV0czTnl0d0JCOUhQWHhlUVRWRmlQaHM3VUM3ZUQzTmo5Rzl4OU9YNVRqb2NMMkNfZklfT2VrWjhwaUE?oc=5",
-        "source": "ET Enterprise AI",
-        "timestamp": 1796363368
-      },
-      {
         "title": "AI can unlock cash tied up in operations to fund next wave of automation: McKinsey - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU1VhLTVMblhXcGM0aUt0MTNxTW9kMTFBTWVzWHBTazRCS1BkbEs2ZEFGYWJOR3dzaHpGamFkOFdodllOWGppRnpxa2JEcU00MjY3MGhHU3Rlc0FwLXRUMVlEVGRXUWJHWXFhWDJEcGdTd09NNUFDVHpOSS1VSlkwbDBQRHE2aGZOZTdtME5YTmd5Tm5ySzk1VkMyM2NPRGVaS2Nsb0FnOWZob09IS3MtWGhjX0ZPTXlQUzd1X21TTDA5VThvd0I4YmNZdENMdWJLU1ppWGJlb3hNd1pZYlFUMWlzTVd4VEJGVFJ0VThHeVZVSDRadnJZ0gH8AUFVX3lxTFBMQ0lKb1Y1b0JXeTRKUW1xeG5CTm1UckhRZVRnTk9QaEZKRC1mVDV4dHJ2TlpsRGFoS3gzb09YbGFQeWRXaHRKaFFIQjdUeVNxd2NjVzlCWkw2S0pRTGVVREtncmx2WFZQNjgyTk9lNlNVVnNNNHNpa3F1Mmdhc0IyMXJpVDBhNnREWEt1bXE5OVRPTXduNlNKWi1wSHNHcXdGc3ZQNGdTNEwzMnJkMWdvUmtnRG1yMU1KWVRFQWFQOWMzel9wRzBzSnJfUHFaR2I0RmQtWDFSdGliWW9rcGg4NGw3bVFVN0stMFlfbVNmS3FucEJnUXU0Q0ZYRQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNaFVTSWpXVmZhODlVcWNJdTFvMnFmM2tGMUpUeEpWbjV1SzhOaGp5SXl4S1J6N3ZaM1V2WTdvc2xkcnhwMWNNcWNoMXpCWlVEcWlEZHRXX0VBQ3VaWEhvMWs3LVg5bVJOTTFxN1c1SzQxZk5reVB2RjdSS193SGF5YVd3SjJxSHNaY2hPY1ZXYTZtQVN0NzN6UnVDVEhnbFlUVE9XbU1ucDRQN3ZuYUhfN2h3c2k5aENtNFJub0k0aDhuaXR2bkhVMV9iNHNyc3VXU1dRSUlVNktySGJkc2hqYkFwYm5TY2VhSzFtLU1pM3EtX0Q1RnluUnZWZG1FRDZVUW9vQ1pHcUVZd3luYWNJR3FTLWVyemdKVWMxUXZETDdiTHZBcmJxTVU1YmkycnRQY0xrTnhnZlZacGlGUWhjZ1NCSVI3RndJdTlwZWRJazVLdERxM19rcHZpSEhxVmlJ0gH8AUFVX3lxTFBMQ0lKb1Y1b0JXeTRKUW1xeG5CTm1UckhRZVRnTk9QaEZKRC1mVDV4dHJ2TlpsRGFoS3gzb09YbGFQeWRXaHRKaFFIQjdUeVNxd2NjVzlCWkw2S0pRTGVVREtncmx2WFZQNjgyTk9lNlNVVnNNNHNpa3F1Mmdhc0IyMXJpVDBhNnREWEt1bXE5OVRPTXduNlNKWi1wSHNHcXdGc3ZQNGdTNEwzMnJkMWdvUmtnRG1yMU1KWVRFQWFQOWMzel9wRzBzSnJfUHFaR2I0RmQtWDFSdGliWW9rcGg4NGw3bVFVN0stMFlfbVNmS3FucEJnUXU0Q0ZYRQ?oc=5",
         "source": "The Economic Times",
         "timestamp": 1796362263
+      },
+      {
+        "title": "The enterprise case for agentic AI - Express Computer",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNEZiTE91aEpuRDNzaU1FNmlNeHg4d3JwMXVQc1B2MlRQOGluZjRPbzJ4OVFDZjFVU2xkYXRsb0t2cWJyaGFHQUV3dlRkbXRUc21jMmRxeEtwOWI0X2hQd1NrcHBwX2paS2pmWnVYN0NRdWJUU3hBZkZveWNaeW1uc1YyYjNfZVVycWdha3ZSR2p0OWpVaUlXeHBJbW9oNFZLa1E?oc=5",
+        "source": "Express Computer",
+        "timestamp": 1796359103
       },
       {
         "title": "3 US Industrial Stocks Built for the AI Infrastructure Shift - Yahoo Finance",
@@ -218,78 +357,60 @@
         "timestamp": 1796352000
       },
       {
-        "title": "Selecting the right infrastructure for enterprise agentic AI - SDxCentral",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDdVamtEdHNoeDZySnl2YkdqQzRQZm5KVC10Ni13VXAxMDgxOGlvNUh6RWh6UjRMVVk3dVc2SzUwR0dxdUh6QWVnczdIZENDYnVob0N6VW8xQVVEbHR5dnJRTGhZMG5fTDRLN3dMa1gwMjkzeDZ3TDdwUWtWOXQ1c0VtUkJTaXg0M01vNTZsZVplNmdYX2Y0MUlubGxvMGNkNVE?oc=5",
-        "source": "SDxCentral",
-        "timestamp": 1796350607
-      },
-      {
-        "title": "China's core AI industry tops 1.2 trillion yuan as enterprise count exceeds 6,600 - State Council Information Office",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SdzJTcnFoTk5iS1J4MzBZNGM5UzkzdWxxMExJemNkbWd3U0hfeE5MX0d6bnFxeU1TMkF2OWY4UVpaNHVlWmZLV2daLUY2Vy1EYzMydHZURXFBSHc3Z2tIeWc0SEYzOU9YUTM0MC1KU2pUNmxhaEJfSHQ0YVY?oc=5",
-        "source": "State Council Information Office",
-        "timestamp": 1796342037
-      },
-      {
-        "title": "3M expands its collaboration with AWS to scale enterprise AI - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSGkzVEJIQUdvNlBHRzBDWXFLTEFDZWFDc1BwSnJVTHlodzRrc1JReENmdDl1NE9kRmdPcU8zZUk1NW41eXNPNjdfWENfQTR2TkxZUVRoLUhGTkdvcFJ1bGZJUUlHYUpqYXIxVWU2NWtDdllJLTBGNV9xLUtuRy1CSUtIZVV1b2x1YmQwUFNMX2lLVWpQSThhNnhXX295Ny1QWXdDUTh0UWNLd0xPSDVoUEZCaVZERkhnNTNlVWd3?oc=5",
-        "source": "TradingView",
-        "timestamp": 1796332500
-      },
-      {
         "title": "CISA Warning: Expert Calls for Greater C-Suite Accountability Against Agentic AI Threats - CDO Magazine",
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNXlNUFQ1TDREMVZVcUxJd1pTREoySG10YUN0Y2ctR2x3MGZwZEdxTU5uYldpeGlqeDFpOEtmOFNnMEtMR05Na1luZ2hEY0JpTTF4R3FZTWlzUUNwSlVQcWFud241REs0dVR3dU9YanlvdGFTNklpZGRFNmU2SThiX0ZZdGIxd1k2SFN0S1k0NzhLY213blhTTGxYWDhQZjkxeVc4aUF0aDNKMUV5cmFicDllOE13TEJ5QllwdVp3MFhKWFpLb0ZITWZQTEdjbmxpc04yUFJB?oc=5",
         "source": "CDO Magazine",
         "timestamp": 1796328780
       },
       {
-        "title": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMjFVVURHSjZXcWNLRmR5WHB2eGtDVUNOeUI3QkNzUGVLaHMtb0MxbVBIOUN3NVNYYXlCUk0tXzlheU1YQmRwWE5XZFNaamo3bzc0akRVTm15YXl2Zkh2Z3VKY1BmSmUwaEp2alZMdThTNzltRkNaZndTSEhoeWZxRV9sUFcyZnloSHBHYk9MOG1UWS11QUROMmo2WUtYRjVRMUFQZW93NDJULVU0VWc?oc=5",
-        "source": "Yahoo Finance",
-        "timestamp": 1796327340
-      },
-      {
         "title": "8 insights from AWS executives: Provable trust is moving AI agents into production - SiliconANGLE",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQW1Jc1lGc1NCTzE3UDk1a3MtZ1h4elJFSG9RX2JJS1pnVFNYTW5IYVNJX2c4TjJkc19KNllYUUtNZ2FZUWZaVU1PT1VwMFJtRVBncm95LXFZeHd2M1FvMzFfcjZwN0IzNXFmX3pPVVNnMnI0UVcwRHZsSjc0cHY1MVB4YjlieDIwcHBaaWNNMExOOVBhekRZOUg2MUpzcktx?oc=5",
         "source": "SiliconANGLE",
         "timestamp": 1796321760
-      },
-      {
-        "title": "The Market Thinks HubSpot, ServiceNow and Docusign Are in AI Trouble, but AI Is Making Them Stronger - HackerNoon",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaUlpaTJnbHJYbnd5QzFndFpic01FZ294Y0p4cENneElQTndrWUN3ZTNJcGhacVJaVHF3b0RsV19iVlVfaUIzYzBNX3Nmb045SXNHRnNiQVRETnAzM3JYaWd5VVdqMV9HcUFhV2doVm5keXB2LXpoQ01pLUxFWlE3QTYtcUlZLUxjMTUyOVpXemZDNnZlNTl6M2QyejBsQm12X3VUZmlzbDlyQjRMWFFNYnR5Nkpub2xhcHdfR2pLM1o1VWFaa3ljX1NRR2o?oc=5",
-        "source": "HackerNoon",
-        "timestamp": 1796320255
-      },
-      {
-        "title": "The Rise of the AI Product Owner: More Than a New Title - CDO Magazine",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZDdQTk9kdjFndWdhT2xVeEpwTVVaRHNwWXg0S0tsRVZlN3dlODlwcmU0M2stVlFMNW5oSnI4YVlSRGZhTTQ1WmZNaU1haXVNUFRmdVBrOU4yM1BBMkJlbEJsSVhMZldaOV9rMFZvXzFVUTFzVUplM2NGTEJkaC13emlkS0x0S3J2bnRyQ1lLR3Zub1VCdmlDY0hqc1dxMkM3Q2YzMQ?oc=5",
-        "source": "CDO Magazine",
-        "timestamp": 1796313690
-      },
-      {
-        "title": "Lutz Beck: Transforming Enterprise Culture with Agentic AI - AI Magazine",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb3drOXV2YXliUVZqWlRyN0U1Y1N6TkduSWMtSlpWQ0VCSV9vYWtyVjdINWFzSmtuT2xRTWxfMHUtMkxxODNBY2V5UWRKeVZnRC1NUVhoTXlleFhnWWFxaFlRWjJvUmdCaW1UYW9femJoaE5EQ29UVktlSXk3WExUczIwQW9PNEotQkREUnJn?oc=5",
-        "source": "AI Magazine",
-        "timestamp": 1796305230
-      },
-      {
-        "title": "For Manufacturers, AI Replaces Tasks, Not Talent - SupplyChainBrain",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb0RBZUZ6SEZac0VoMlVmVjJHMFJBTHRiOXJSUkFTRlQ1SWxVNlJIYkdheWJQRHlqVmQ4WC1DUGlVeGRrUlJXblRySEFLS1JDeDExMmZvbVVMazBlSzFnX1FIRkxKTW5XRFhkZ2gyMlVYRTJBVVd0eVBlczRCSFl4VmFJMjNMMjNQT1M4cWk1ZkowZzlkMGlUX0JxZFhrcHY4ZTR5YmVWZVFOSkg2SGlkMkowa3lUdzY3MHNnVG94YUV5X1JhUUItaTBkZWc?oc=5",
-        "source": "SupplyChainBrain",
-        "timestamp": 1796287573
       }
     ],
     "research": [
       {
-        "title": "Bill Gates Warns Of Anthropic, OpenAI And Elon Musk's 'Unprecedented' Power - Forbes Middle East",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZEt1czlNS092VkJlNXZsa3YwTEtmYVVlellqRmg3c2pEcEtNVE81OHo3T0tRYm16YVNsM0pWNzNBbHFzaUZRZElpUlhjV2lJWU1QTHlkaXZJaGVQNjA3NFlXSDRBanRNU2c0cVFCZnBtd2NfNGdNN0xaVDJpRVhGankzcU51LXZLRUZFV21GZzB6akdRSXU1OVdfRmFwZ3ZVdDRxMzNmWXV3UEpxcXJlb0VkU0x4M2pSeDVvcVRzQkxzLVB4bHZaNmxQdnk?oc=5",
+        "title": "Can Quantum Computing Break Bitcoin? Experts Warn Of Security Risks - Forbes Middle East",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSS1yM2Y0eXFjdzF6OEJvVUxVVDdLekNYTVAyV1VaYnhiZy0zaDRCQnpyV2JwVmhsOHlsb0RVMWVZcWlpT0w5eHgwMW8xRzZWR2Iyc3drOHNnSXNoaW9mMWNheE5tZDJQa0tPeFBuVjRET29TVnNpREo3Q25IcDdkQTdSX3dQUDdMaDVYX19weWF2ZlVDbThPd2dXempTYzZvczUxSHZfWGItck1LWFhzTFFJMW5ZeW9OaEdZdHNDdjczNWs?oc=5",
         "source": "Forbes Middle East",
-        "timestamp": 1796366170
+        "timestamp": 1796388685
       },
       {
-        "title": "Hanoi to honor global scientific breakthroughs at $4.5 million VinFuture Awards - Báo VietNamNet",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbldtYURsWWhWSHM5NGZJa2tPVlNlUjc2aGNIN1JCeHVTYThxNll5ZFhNYXJ4S01zQ3dvMmN4T3FzZ0o2bDBUWVhoZzg5OUtLTzZQbHdhTnJZUk1RZXQzMVktcnk5RFVxX0UxcG9qaDAyTV9uVmJmLV91MVJXbmljdjUwS1dJZWJYazRwNFdLSEpFRmVsMjM3ZXJLYjgwVkxfbkM0M1VqWU5YS2RFQS1QTnNsNExvaHM?oc=5",
-        "source": "Báo VietNamNet",
-        "timestamp": 1796365080
+        "title": "Nokia: How Autonomous AI is Driving Network Cyberattacks - AI Magazine",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX3dZcGhyZzdWcTJremR5QkVoVjdmZmdaRzRSdjV4LTd3NzUxZEF5cFZvYmhTcGNvOWhxYVRleTduNXhXREJEalRjVVd5empOdUlfWnM4RGJBRXBJOTRqcHQteW9xbmZUSkxnanI0RUVLNWVpR3NkYXZ2UUZfVWJWUUdqcktKUUNTSFA0cUNsSXpRbnl5QWVYQVZVQXpybzhk?oc=5",
+        "source": "AI Magazine",
+        "timestamp": 1796383575
+      },
+      {
+        "title": "AI Math Checker HumanLean Tackles AI's Accuracy Crisis - The Tech Buzz",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOWNic3pMWFQ5LUp0bGh1YzltOGtiajBacENPektsQVM5NFIyME5uZVpyTXRmMkNObS1zQmoyS19OVjZsbEZ1dW04bkZ4MnVnbVdfT1ZzMmYyQ0xScTZIX1NFRTlnMmdBQUhlbnI4QTYtZ0R6cnRFdW9rSHJhNHRMSUFJaEJ4RjNvTmpJNjk4c1c?oc=5",
+        "source": "The Tech Buzz",
+        "timestamp": 1796382253
+      },
+      {
+        "title": "Amii and Mitacs place researchers on AI deployment as only 19% of firms use AI - Dealroom",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2JodlVPanU2eFJ0WlQtV2JnSXVYLWhnejhHb3drUC1TQ0x3aGQxc3FTNlN1VkpzUXVFeEZ3N01HbzlxYjUtSDdlZDFySk5GZHhwOHV4SF9RSFotVmpWUDgyTDBUSzJVVENWYU95YmFodmZTX1pMNVJwQWdQejBEQklYbFd1SzRiWnFZVEJuU3ptaTRrdWZQZDF3VFdJOXRsMjB2My1HeGhXSlVQTFg3aA?oc=5",
+        "source": "Dealroom",
+        "timestamp": 1796381332
+      },
+      {
+        "title": "Jeff Dean’s AI Startup Discovery Loop Raises $1.2 Billion Seed Round - Tekedia",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTGhiUHJoS2hGY0plXy1PSTVMYk1vWE8zQmNQTXVIMnFPakdkMjJhTHJoMG9qaEZhNEppM0c4c2YzWEZ2amYyOFdrZnJGUzR3MTF6U1d3OFNqU20wbmt5N2cyTEo4aFhHZkM3UW0zQy1YcmpaNDFKRjBZOE1BcHl3SzExYU00SkZiZ3FUVWpQZ0diVGRhNmc?oc=5",
+        "source": "Tekedia",
+        "timestamp": 1796368513
+      },
+      {
+        "title": "VinFuture Prize 2026: Will medicine, artificial intelligence or energy take the honours? - Nhan Dan Online",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc1U4UXFuVG9STURaNzVTMUdpUjdvTzZ2VmR5X0JjWjVqSmpFa3YwZWJqeWh6Y1VYejgwaGkyaEZWVG1RYzgxRWRSNUdaTno2NnJsSks5RTNGV2ppNURIRUExdjN4UFVwZlhKWmdMUHBqczR3aXpsQ01sN2poWjJGQlJ1VjBDMUNwLV8ybjhyd2NBVmQwQWx1WTcxMU00RmdIOWxiM28zWHcyc1cxYkpqYUFWc1FWT2N2dXN2bmNFcXY?oc=5",
+        "source": "Nhan Dan Online",
+        "timestamp": 1796366980
+      },
+      {
+        "title": "Bill Gates Warns Of Anthropic, OpenAI And Elon Musk's 'Unprecedented' Power - Forbes Middle East",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSmtuemotVGU2Vy0yTC1XNVlpNENvZjlqbEY2WkR1blkwZjQzS3VQaXM2bEF6MjU5YklqZFZfU1VZN1BKWHFZZzN4SGp2OGc3OUhVZW9ZZi1WbVNEckViZFJPMTl2cEdoWmotdV9Cc0dsUzVKU0pSdV9rNWtET0p4VENFVTh5cHhheGw4T2NIclFtQi1BanFWQzZTMVlTcXd0RDkwWkRzY3NFMkJrcUd6MGZUVE5Na0pPbi0zYXpuVTVvbENaZEY3WURSbUE0RGYzd3c?oc=5",
+        "source": "Forbes Middle East",
+        "timestamp": 1796366122
       },
       {
         "title": "AI: AI’s Math Breakthroughs Knock on Encryption’s Door. AI-RTZ #1290 - AI: Reset to Zero",
@@ -322,147 +443,159 @@
         "timestamp": 1796342400
       },
       {
+        "title": "Stanislav Kondrashov on Circumvention as a Creative Approach to Technological Innovation - Vocal",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUm9ySFhMc0ZlYW96R1ZTMlY2WmF2UnNwODN6bUF4aHphRzQ4cF83VHdhMUxjNzJZa3dNRFhrNmk4bmJFZDAzMEtVZUlXdm9OWFRGTnhUMm50eXNkWHVxU3ViR0NJaGJrNEtxV3hHX241Q2hoS29zdk5NR1FfSV9qaFgxaVNkQnlyVHhGYjNVeUdDOENTcHcwbjl3SlpsdVpyMmUzNkhGa09nQTBPZ3hiSUJkQUttZ2tQ?oc=5",
+        "source": "Vocal",
+        "timestamp": 1796340443
+      },
+      {
         "title": "AI Still Can’t Solve Superconductors | Chad Edwards｜MTS - finance.biggo.com",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QaWdBRHNhaV85VHdGWVV4dzRfVDJSckxCZDJxV3huZUdONHQ4R1IwTERQdkY2OHZMYlFFaHFoWUd2d1kzMVl0RGJ1SlFJeU5mcUFLNko3NTAtMWp4UTVR?oc=5",
         "source": "finance.biggo.com",
         "timestamp": 1796331418
       },
       {
-        "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline - NVIDIA Blog",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MV2l5ZXpJaTNDS1pUM29rdXM2S053RmM4MkdQXzl5djFmX00wRGJRZmNqcmF2NXZmc0tiZWRNV0gwY3BjVnJFR2ZvMEh0RF8taDk1SzhUa3M0YmphekFpdkp5ajZBVkRaRzk5SDhtWVpkSWlSVkNRSElsVzV0ZkE?oc=5",
-        "source": "NVIDIA Blog",
-        "timestamp": 1796320075
-      },
-      {
-        "title": "Qualcomm at NeurIPS 2026: From research breakthroughs to AI you can hold, wear and drive - Qualcomm",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT3dTSS1NWUxkNmxhNUhwbjJxekc2RS1qNU80RWM4cTFHT3ZrYmJPaTI3aERfX3pqVkVhNE1RQnBkb0FjM21pdHdnY1hWSzJZYVlLMVM1NkxZMXRfY05OTUt6MTItRDhPdkR4UEFPX3BCMGhhU2FJYlM1Y1FObXM3SQ?oc=5",
-        "source": "Qualcomm",
-        "timestamp": 1796317200
-      },
-      {
-        "title": "Genesis Molecular AI Expands AI-Driven Drug Discovery Collaboration with Gilead Sciences - Pharmaceutical Executive",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEptb1hsWTNHTnMwWFUtMG1QaXUzYXhhOHRjdVlHYzdpNkxHWUJXV3lIdEk2N0FDZE5aa1YtWFJmenJQc1ZpQ1kxcU11NUFaSUJNbWF0SldBUFRqMkxwOG9MaDFzT0tHYXQ3ZjVoTW54Uk1aNFRWVWVyMGM2Z3VKOVBkbmM5YVdvd2ZZdTlaam05bXJjcFVjQzVHbzQ?oc=5",
-        "source": "Pharmaceutical Executive",
-        "timestamp": 1796308987
-      },
-      {
-        "title": "Gix Internet: Quantum X Labs Aligns with U.S. Government's Push for Quantum-Resistant Cybersecurity, Demonstrating Encryption Breakthrough Using IBM and IonQ Technologies - The Manila Times",
-        "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNdnctN0puTXJfZDhrVTRRR3VwLVkxaGxpVFJNQ0xYZ0RTZjcwY1pWLUNRNmM2Qksteml2Rmo1WFdjZEtFYjRDWElSNWlUWm1TM3Bvcl92QllfNU9laDFoNHBUSFh2dEpzOEdEc1pRamc3dGtjWmU0WXRBY1RDZFpKcktfRTZlN2tVbEZweXdIb252bXdLWlM2RjNpYWtuaHZtaFFxMzltZXBYR24tSl9sbGNHS2tlVzlkZDVfaGZFSnYtWnRvTUllN1FuVG96ZWVNRmZQWWxsNGplSFNEM0MtRTIyU21maHpVZU50RE1ibTZlbnA4TUtCdEhWNkhrdHB2VldQYVhzcVVBbE52bTRTcFpfR0xzZEQ5akVKd1QwSGh4YnFxbWl1MWdZblVSSHFwZ2wxTF9aZDBxQTZPeWxQcUdkQXRPeGZHV3lOeDlMUUNWLVBBb2JfNXBTQdIB4AJBVV95cUxQalFSUnc5N3BEQ3NhUFVhOWlSRjVieXJSWmpsSmxHREd6ZS16Z2lNaWpld3FCVnZ3SURXUjNTTFFjbVoyZnBCLWtqZ0U2S093X0FGdElELUhQYmxMcTJvaFA2RnhDb3BFNmdyVC13SGxVZmhOYXQ1NW1QanlKeEg5SWFoTU50Rm5ta285TFdRT3dWNWxQMmxzLVp4cndNU2lpanMzMUJCazZUQ0lSbU1TZExWd1E0clU2WWV5dkMyeE9nUjE1MmxrWXNfN2Zhbzh4a0J5MjdSYU5MVHVGTGdZWUh3ajRMT1piWGtKcEZGS1F2UGFxTVhXRTlrdV85UDhHMnlVa1oxQXhPeF9kYzE5NGJmY3A4aWFWLXBDSDdpTmxHRWcyY2tNbEJKLTdpTmloRFZ2NWVFS2N6RF9aN1F4bktub3hmam9YWElzZ3dGcmVIYW9LVVJLRGlveTV5aWRu?oc=5",
-        "source": "The Manila Times",
-        "timestamp": 1796307061
-      },
-      {
-        "title": "Amii and Mitacs Collaborate on Advancing Breakthroughs from Lab to Real World - Calgary.Tech",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRWVyTGVxUVh6dUlrRWZHWjUxVjRVMDNNRlpldlVJQ0xCeWFLNTk3MzlEbEtGanhGTHdzc01uYkR5eUsybGVlSS1aMXN2V25vNGVtVEpRQ2dHaFNLeFVUdW0tWENEcVFtZGs4MWpCVFBxYVZoQ2dma0hXZDBRVDRUSFUwZjg1eW8xTGtFNw?oc=5",
-        "source": "Calgary.Tech",
-        "timestamp": 1796300003
-      },
-      {
-        "title": "Notable advances 2026 - Nature",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XTTB6NXNlbTJOXzd0U1lTNmlZUmpkQmYzaXhBeWxMcEJuN3RpczBUZHFpQ2FRZGVNcUxhc0xPSjg4bmluQ0UxZVhJaDVEWmZZT19FTFBVMWpNeU1tTmJv?oc=5",
-        "source": "Nature",
-        "timestamp": 1796296018
-      },
-      {
-        "title": "Quantum Reinforcement Learning Could Train Faster Using Just 303 Parameters - Quantum Zeitgeist",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZFNkSF90ay1qWGZycUdxcEpScmVtcWhBYm03STZjaGhRMHctSXE4Z0c1QklreUVFUURQcGRPeTlNdVVDb2dvbDg1WHRuWjljX0szbWFVckJQLVRQOHdBclpsZWFrX0RqSlJmbUd6RHJocmtRT29LYkVQdXJOaHdNdmpGQ3BQXzJUMThSal91MTM5a3laZXBZ?oc=5",
-        "source": "Quantum Zeitgeist",
-        "timestamp": 1796290963
+        "title": "Researchers at ETH Zurich trained AI to make a robotic hand with uneven fingers move and walk on its own in a quirky experiment in robotics. #dwdigital - Facebook",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVllJU2hseVdjTnhFcE5kZ0dGZnNJTXNUMU9PeTlOUl90a0l1U3B1czd5S29xZ3kyTW1lOE5FOFJLeDBrWnJNd3R2UEswN043WjF6WFFBWHRiRzhZZjVOS0RkMlZGbmY3blpjcmY5cjE5X3NUM01PZS10MDZraHVuX1EwM0hJVlpkMHNCMWowUnhYc2lmMlAwNFpzeWxfdHBSNERmT1BGWnpKOURhSDdaY0ZCQU9sQ01SOWlFdlJxb2VONFBVaWM3aUVxY2hCR1lWNWpkUjlMdw?oc=5",
+        "source": "Facebook",
+        "timestamp": 1796325634
       }
     ],
     "policy": [
       {
-        "title": "Fear AI could break encryption sends investors chasing quantum-safe assets - Reuters",
+        "title": "An antitrust exemption for major AI companies? Rep. Lynch says he's open to the idea. - WGBH",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVXoxY3BYT1FkVEdnR3lEMElGN1ZPODB3cVJyX0h0MzNoTXVNZEI4VnlDb3QtVUxQQ2lKNExtUm9pT3ktTFFNekVqTXNKVm90dm9pZ0lTNHNQam92QnBNYXhjTVdLeU5tUGV0RVk2N0NLb3diWFpkNXFlejlWVmtsMGNwYXg3aE9VRnZ5YkRvVTZScTZzWENYR2dOYXE0UGRNSjhNVk1YZVlVcDJ0NXNnenVXdXlkR1VOcDlDanotN1UwZw?oc=5",
+        "source": "WGBH",
+        "timestamp": 1796404181
+      },
+      {
+        "title": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait. - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbk9kY2VzbjY2WXJOaDBtNHppVmgwalMtR0ZKR3F1UkN4ZmlSajk5dUFCakYyeEFxcXR1bTBlSXA2ZkNQcERmbGdhRlhwdldhWlFUVTBwUUFDOTlBWHJvUlBRc0dBbEIxSHRfX3JsOVJOa24tbTdXczIxOFktLTR6SGhMNmRtRnI0Ym5pOFNNSHlaQQ?oc=5",
+        "source": "The New York Times",
+        "timestamp": 1796401082
+      },
+      {
+        "title": "A view from DC: Everyone is talking about recursive self-improvement - IAPP",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaUhQWVh0ZHZybGVGMmV5X0V6Z1FqN3hzSW9sU2w0MllJM2xPTGxPSGRBWlJWTVhsSzBITHo4Mzc4M3Z0UFVubHQyZ3hkMEVMVmpVLXo1OUNXbDAzT1pnZlRaanozVE9vczZiV28zdXZ0ZVZ4a01KSjhHcWRFdDVuSnZvY3YwM0NubzYtNHEtN19WcGJpN2c?oc=5",
+        "source": "IAPP",
+        "timestamp": 1796400851
+      },
+      {
+        "title": "House to Examine U.S. Readiness for AI-Driven Encryption Threats - Legis1",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FTHdSVXhMcjFBdEhiUkxEUUhGcjFsd3FlWUY2X0tzb25VY3JZSlRaVHl2QnN6MmdLQmE5Z3dIWW9KRjFaQ05VSEdlbGx4b25nQ1lhUWNDcFcwVExXbHNxcUVXN1BfdS1ncXFJNG1iQWhFYnlYWGgtVzBR?oc=5",
+        "source": "Legis1",
+        "timestamp": 1796399780
+      },
+      {
+        "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Reuters",
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
         "source": "Reuters",
-        "timestamp": 1796371882
+        "timestamp": 1796397347
       },
       {
-        "title": "Bill Gates says AI should be next Congress’ ‘highest priority’ - Politico",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPNGJtMWwzcU1GUW5rU3NGRWR4YW5OTkhnRzhubDIzYW9tNGIxRGZZcWpHcE1FVENGZzNESjJxNU1ZX0c0SFNwOWxuMnNKQTRiclkyRTZKbFBzS3FpRElGa3pRZnRIMWhaM2VqRjBwT0g5ZTJFc3RHOWVnb3c?oc=5",
-        "source": "Politico",
-        "timestamp": 1796371260
+        "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’ - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXVCc1VUZEw2eWJabDhxaXMySmRhckExVTBvYm5SZ0MyR2FMcl9wdHJTeWRySVI5LTFOOUp4R3BlSExhdnNFbWxmem02bHJUUlpxWG1FUF9TVGlMOHpBd04wTU1YNTdGSGc5YkxwaXJOWHhyMkR1cnpjMFdGMGFQWE9vX2ZLV1E2eThHTFpkb1NxYVF0cDVuTzZlMmxHel84RmM2TGRzMA?oc=5",
+        "source": "The Guardian",
+        "timestamp": 1796396880
       },
       {
-        "title": "Bitcoin hits two-year low over AI encryption fears - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11cHUyTVNrUjJLQ1N2c241LXZIZmFMSDBnR0NQd1lhc2s0UXZkanJ5Y0gzR1BDNHYteGdxVl9SMEtpemN1MFY2UkFybVotbUdsS2dNY1h1Z2l0aXc?oc=5",
-        "source": "BBC",
-        "timestamp": 1796370317
+        "title": "My open letter to Congress about AI | Bill Gates - Gates Notes",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmJIWHdlMnI2Q29VT2paLW83NC1fWVdSeHhwQlp2MWltcnM1YWZ3U3NqUTJvSjlmTlY5QWRMTXN4SGxqOS1OVi1RVU8yd3pLbWVqLXZKMHJPVURrZWx6dUJzc0EyQmk5TjQxNEJyeGQ3MWt0SkJfZnRKaHp0a0tuS0lOaFVxTzJF?oc=5",
+        "source": "Gates Notes",
+        "timestamp": 1796396600
       },
       {
-        "title": "On AI: Building itself? Soon? - Yale Daily News",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMbGtXWlFQZHZVZU1sMFlPeEttUi1QZUExaE1xQ2g4ZjM0Ml8xSWc4STFONTN0NFpvRG95emJ6dGQzNVF5Vng3b3RWa09ESEtwTmVNUjFkeXR2QkVxOWFkZDZyRWxqQ0pEY2lpUWdB?oc=5",
-        "source": "Yale Daily News",
-        "timestamp": 1796367974
+        "title": "The strongest AI bills yet - Transformer | Substack",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLTk4SGt0X0JZSjg4cVBlbFRMWUltcWFNbExneG40U3hFY0czLVhrbk91b0lCM2MyWEVHbVBQbEctbUZZT3lwV1hZUkgzaWY3c0FUMVphRFY2ZC1nZ0NDVW5CbG9STnNBUzd5QXVGX3U5a1V0aFZrZkVINU5kWFhia3IybjEtemdsYnBGRU0tVlpTWl9n?oc=5",
+        "source": "Transformer | Substack",
+        "timestamp": 1796396534
       },
       {
-        "title": "AI has ended the assumption that an obscure OT device is a safe one - Help Net Security",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUmEwV2JabnFic0JBMUU4THBvS1MtR21WWkRFQzg4eEc5US1IcGo0TzJ4VXlKMm5udkRjLTVzYl81S1NNdEQtM2pWVkJaWjhNelctRkQtc0N1SXpuWTVYZmZ6bWZXc0JqeGt3bkI1R2t5X1gtQl8zN0Y0M09xYzhjeE1iSUI?oc=5",
-        "source": "Help Net Security",
-        "timestamp": 1796362257
+        "title": "Bitcoin Is Pushed Near a ‘Death Cross’ Amid AI Security Fears - Barron's",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBob29INzNFWnZQUml6X0YwUnNxNmtsMUdVOHdmLVYwR1ZHODN4aXByZV9ZOFpGcTBSWWhTQlNuZHNuSnhILU02MUhNTVZpRTJLemJnYmNYOEU5ZFFUV1VLUHBWdGRLQmxQS2k4Xy03aW0xaF9rN3d4bDBn?oc=5",
+        "source": "Barron's",
+        "timestamp": 1796396340
       },
       {
-        "title": "Good Governance Speeds Up AI Maturity - Boston Consulting Group",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSFNqOGFXbjczVlQ3eWpHOUJmdWlGUlRBdUdwd0ZBTU1hdUdGc3RYMU5LZG90bVFIVHFxWGM4c0tpUGNnLWRyTEs1RGgteFVWTElVZEd5Z1l1OWt3VHVfNFVlbzdMN3Y3N1ktVmUzZlZwUmVERllTYVZGamNXaE5xT1pJNA?oc=5",
-        "source": "Boston Consulting Group",
-        "timestamp": 1796361959
+        "title": "NSA warns quantum computing, AI capable of exploiting current encryption systems to access sensitive information - American Hospital Association",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZW9BNG9IdTZlYlk2YUpKa3hKZ3ZrbktBU3hHaWtkNmF1aGlEc3ZtUVo3MjMtY2didDB1b1RoS1o3bmtsNlhhMkdya2h6QVlQcXduNk1VZmpRV0U5SjI1NkRlQThKVnZKNTdNOGE0aTYzUjdGSEhpMUpuT2RjVXdGWTdVSFlEdE13amFFdGhvblV5X0p4b01kYnpGaktwWmJfRElpM0dVMzRHbVFFUU5BMllBSmptYXVFVnQ3cDJ2eXhiQm5ydGtIcVVsVTgtdnBMY0JGUw?oc=5",
+        "source": "American Hospital Association",
+        "timestamp": 1796396073
       },
       {
-        "title": "AI enforcement efforts continue with New York Attorney General unit - Hogan Lovells Cadwalader",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZFJiXzJ6MTUxMXRqLWkzNEFaOUJFam03NkZVU3NjSWd0VWxxRFJIUDNRSmhxSV85aUQ1Wmd0aDdBeXdnNk9wS1ZOMWRZVk1QWElrd1dINXJGTjdWN2pKU1EtbjUxQ3hpMWwxcnk4MEJ4czZyakppSE1KZHFyY2NQZjV4SGJqVXlYb2N6bmhaQW0tTDhGVlNxVDJ6T2VmREIxOTdYbFhn?oc=5",
-        "source": "Hogan Lovells Cadwalader",
-        "timestamp": 1796359035
+        "title": "UN chief urges talks on global AI safety framework, warns of historic shift in power - Welcome to the United Nations",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUWtzY0dKMDdscjBNZGxhTWpyLUdsZWJpUjRZSUhUa2hJTVozNXl2NldjRUcyUGZzVTdNcXd6WWFWQ1pBNWNCMmVydkZ0YmNkZTdORWpLaUdLZGo4REJuVnd0ZWFYeV9SSzF1WWcxSWN5bERRZHNjdjRpX1JEdnRkVE8ybUk5SE9PWE1jY1lvcVh0ZEQ0QjlkX1JzdWVaYlVTTkh5WWYwamh6YlRMV1E?oc=5",
+        "source": "Welcome to the United Nations",
+        "timestamp": 1796395026
       },
       {
-        "title": "Tech companies issue warning on AI threats to encryption and cybersecurity - PBS",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU2ZHeWV1dk9JZC04MEotcUpkQ0ktU2VOdnIyYWxyajAyR2hwcS0xTVFXTW1pRHNlajJVbmVCb1haMDJLdTdDYkN2Y2ZSMGRyb21FT3BJbjIweGxNLWZjZ0pJZ1BoTGtldGthZFE1dlVlamYwblppWG1YX05qTzdRSDRiSVBwLXVKZjhyZ2FTekNNRU1pZXEyZWVDaERMZ09jdlZwX0FMMmFvM1NV?oc=5",
-        "source": "PBS",
-        "timestamp": 1796341200
+        "title": "Transforming healthcare with AI: Advancing personalized medicine and patient outcomes - News-Medical",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQlNIZ1RfdU1VbHJPTm9iRGl2cFZkZTdFS2Z4QlYxY3pxbGhfYnhiNjktWWxrZUZZcVVYci1LWm1WZkJHZVZCVkc0b29tLUFSYVdBZHlBYjcyV2VMVTNfY3BfcFNTZkZ6S0xvYXNlX3YxSkdoci1CQmVhejdySW9xWTdSUzcweU8tUUFRWExwNGU2bkNtam1UQ0NhZEUydkJPSTM3N2dkUlVFb1RDS1pJVlItMm1Jd003STUyX0gwTHVNeDh4enA1enFEbmM?oc=5",
+        "source": "News-Medical",
+        "timestamp": 1796393520
       },
       {
-        "title": "Amazon Pulls AI Toys Over Child Safety Concerns - Newsweek",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObUZoRDFIU21Udm5yQ2VvR1U4Ymc1d3JsQmZrSEltRmdEOWJLWDdFQm5lWTNqUHhDaDVjaEFrN1RHY0FZZGROaWFmQUR0VVh2RVNpREVFVEhjYmIzZGN6X01kcU95WlpwTzFfTjV1QW1mcDE0eHJpMWpvVjE4U2xOY3hMUFpfSDk3?oc=5",
-        "source": "Newsweek",
-        "timestamp": 1796336400
+        "title": "NY RAISE Act Takes Effect Jan. 1: Who It Covers - Best Lawyers",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1gwV1FwQWk4VXpxUGppd3E1aFN0QTVhNjJtZFN2dDA2YnVxTm9TT014VWVoZ1JyVFQ5bjRPQkF3MmZDUWJjYkYyUFE3ZDhudGxQU0xTNmg0WG84TFJMS3ZJVnhHeFV5b0pocTA4djZRaGV5ejlwZDBBVG02c3oxQ3FZc085UFdybFFhU2gzalE2VVE?oc=5",
+        "source": "Best Lawyers",
+        "timestamp": 1796393125
       },
       {
-        "title": "States could use AI to keep their own AI policies up to date, researchers say - StateScoop",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVVNzb1F2RlFiMlNWN2FfTy1OVnFJT1Z1ekpReTlFS09zNVRRVjllLWtDTXRIQW9ObmdxVW1VejloRVRBRDM5TXE2YmVPVjFjaXl6R1NWdlhJdE5MWGFNYmZMUlMybkhTS3lZb1hsRXZEYmU2ZnJRajAxaDh6aXY2V0YySEc3T2pUYTZkaG9uaFlSZWEyRGhSQXp1b2I4S0JodkE?oc=5",
-        "source": "StateScoop",
-        "timestamp": 1796334157
+        "title": "Bill Gates wants new Congress to make AI a top priority, pass sweeping AI laws - Axios",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2JTVi1MTjlhR0VQTlV6eDJEYUN5ZWFvdzNKNGxEUV9tdlF1N09kXzg5dmN0bVhHSlEyNmFxeWVaTHVKcGtNUDcwUHZzVl9LQ3hpY19xSzl1MGdFcDZLLWJzM2R1aUtrOXNseWpPb0htSXdScnBjSWhaMjNKNVN0WEpjaFpBZw?oc=5",
+        "source": "Axios",
+        "timestamp": 1796388975
       },
       {
-        "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex - Ars Technica",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdG95M3FjZmtyajBVQTY2Q3lpdmVVdHdtYml3UF9ZNkZwX3c2c3NVdnZOZHRTR3E3X1Y3MkFpdWhMTW1SRkZ2eHJwcm1NM3FzaTZsVjhscEotNjg2Yk5xc0tkQldZSnloWE5Ka2pVSTU4RUc2Zmp4dVdnRm4yNWNUaUk5ZTFIVWhGYVJ4T1IwLVBxcmFKdm16NzBjRXhKOFhERlh0Z2YzNkhtejROaWVn?oc=5",
-        "source": "Ars Technica",
-        "timestamp": 1796333910
-      },
-      {
-        "title": "Amazon Unlists Most AI Chatbot Toys Over Child Safety Concerns - KQED",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZVlmanhmSFlTNWZVYTdWc0VwYzgtZkZGQjlNNHM0cllHRGtkVm5ibmFVZHNSR3NlSExQZ3F0NnVuTk9IZTR2aEtpZEc5Qm1Ra0NOX1FNc2U0aHBtTWRTZ2V0QlFMd2NZNWRDODhZOEZrbGhZTjJLSGhfUnFjRmtCdEg1bjB6X1lkUVZ2U3VVRW05VUkxRVNRVk40QWNDZw?oc=5",
-        "source": "KQED",
-        "timestamp": 1796333062
-      },
-      {
-        "title": "AI safety researcher calls for ‘speed limit’ on development - The Hill",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY3BEbkc4VHM4RUZhNkY0blBrWDhSOTZMd0tiaGxIM2FocG9DdEgwNUgxOVhsUnZyTFI0aE9OeHhMQ0E5S0tsd2xoRndYdnRUVWF1a0xhUEVpNm1Kc0hJOTdBNUtwbVhuWTA0QnpkR0R3bVBCY1pyOFFTTG5BOUJYWTNBcE1sdE04RlRwaWhDOVg5RDBQVndSLWNvVW5hQkJwc1ZyajJNb9IBrAFBVV95cUxQZVVCV1Utdi1hTVJOQV9zZHhtdE9LbTctT21hQXd0TTd0alFfM3RkNUFLRzZoNGFTbVdGdmFiV0p2aWNlRmxtalVxTHBFV1otZEFtd1RSQ24xZWtnMks4U0pMVkFhbkljSlVTZjhjMlNFbktHWmMtUUpzRjVXTGhUYnFZOFNkMHQtalZTTkZMdmllX1Y5ZTJmOFNlc3p6NWRBajRaUFNHOGVmU0M2?oc=5",
-        "source": "The Hill",
-        "timestamp": 1796323560
-      },
-      {
-        "title": "Answering the call for AI oversight - Brookings",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRNjNnTG96WGZ6Sm0zOTl5YndKd29FX2hMRDdJTjJRRFU2cmU2cVk5TkprTUpTVEZmN3JXdDU1WmFUbWZHUzdlS29Qel84OXZqLUtONXpJejN5NXdxNGpPOEZZTU8tNXVESXd4ay0zMzZUNzlPM1UwaUxPbw?oc=5",
-        "source": "Brookings",
-        "timestamp": 1796317107
-      },
-      {
-        "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027 - Cloudflare Blog",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vQWx4ZUs1eWx2d3FVRXNrdmdpU2FpR3pOejl5TEJsclMzXzdUVzg0bnNVWEJxb2VWcmNfZFZ2dk5NNGxNTVU5Xzc5a3hMSVdYVE5YSVRNSlBaLXNhaWc?oc=5",
-        "source": "Cloudflare Blog",
-        "timestamp": 1796300248
+        "title": "AI Giants and US Agencies Issue Rare Joint Security Warning - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHFJU0NwVWtlb3ZsUUlZQTNQWFFXV1loYUR0bkstTWVLc1lLcGk1QTNodzl1MlVLUEI0ejBBZHhFZHhza3pzajJwZUt5bVNKV3U3TmVWeEY5SW4wZ09aSGtYS1Y3bEpCUFVONXBacFhobGVtdGlqamtRNkRFRElvNl9sc0R0TFR4cmF2SE5TQnplMC1qVDEyUXJYLXEzQy1FX09GM0RHVDloa2VWUXZNV1hKQkpLWEs2V2dIdQ?oc=5",
+        "source": "Bloomberg.com",
+        "timestamp": 1796383906
       }
     ],
     "business": [
+      {
+        "title": "Gaurav Munjal’s AI startup Magic reportedly raises $11 million, led by Peak XV - Superpower Daily",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVGl0T3U4dVk0Y3o2SDZhYTNvY0drOXFDaU0tRlU0OWVNNm5LNDN1N295X1BqZkFRVW1fY1d4WVdIQzQ5a2Rxb3pEUU5tZE1QelEyNkJzUUs2RjllNGEyNjYtbXFNMmZqUkFIT3p1eEFhMFJvOU1uOE9MbFVVY0I0RkhtY2ZuYnZrLTdjdF9pU05kcmdmOXJPYXlzTTNtc2JNU29oQmJJZF8wQUtXVkZJ?oc=5",
+        "source": "Superpower Daily",
+        "timestamp": 1796397502
+      },
+      {
+        "title": "Slovenia's Sunrise Robotics Raises $40M in Series A Funding to Expand AI-Powered Factory Automation - AI Insider",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcVhENWdCY3ZXNmF6bG9sSTdKX2VsYnZ2NEZYSEJVTjdIbFpBd1JFdmhqcUkyWGJiaF9EbTFyTjExX0FUY2ktU0VadHJGdHFJSVBIZTFGcEU0eS1FQmlmZVV0dFp6ZzIwTDZtUnlHdkdaSVJCNEQ2czMxZGtYM2ZIRkRld2ZYU0xpLTM1MUR6MjVJc1VFLWI3c1dFZFRtUkNOWEp0NUNJTk8wa0E2ZjMxRVlvVmZpMHBQZ1lTVVdSWVJIci1LeE9nNkgwZHZHUDNR?oc=5",
+        "source": "AI Insider",
+        "timestamp": 1796395176
+      },
+      {
+        "title": "Fabric Buys PlushCare to Pair AI with Ongoing Primary Care - Unite.AI",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeGFuY3JQUnJXMkVxdkYwODM5VUhYaDhYY1Y3dk92ZmI3NmdXRk80M1ZocTM5MHYtU0lxTXJ5NGZCdnFYRjUxd3NmTkRNS0JLejdNako5d3JWT29oTVJacXRmSGNtQVBPdXluak5mb01VV2doanRxZFFOZmZpRWZuay1DOS1DODA?oc=5",
+        "source": "Unite.AI",
+        "timestamp": 1796390642
+      },
+      {
+        "title": "Construction groups ramp up startup investing as AI data centre deals skew the totals - Global Venturing",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeWJhYlptMlU4am5NRGN5SU1mVThhVlRIQ1hkVWV6eElYOHZDSGhoMVAzS3pqWThOdWdxUW5FeURROEhRa1k3VnZQMnc2S2dpdm45UHFUN1I0Yk9ZcW5wWmkyblRYVHk0eGpJbmFna3F6WjFqa2xLamd3bDhBMG84QVdTeFdBd1FSY2ZjUXNqdXVBSVI1OTVpbV9VUVpmVVg4NHh1NVJLQWN5dVdGeFZNaWR6WVh6U09MdWh4dUNqczhWRlhzQkltYzQ3aVlzNzUy?oc=5",
+        "source": "Global Venturing",
+        "timestamp": 1796382973
+      },
+      {
+        "title": "Think Venture Capital Is Only for Wall Street Insiders? Think Again - Kiplinger",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb3g0bXNodjFoZGZ3dDhIbjlYajBQa1F0U1c2OHc4YTVFSHplYXBrRm9mekF3TzdNcEJDZDB4S1BGa0UxZXhiVGktZTNZd1ZUaGlxZVRVX18tNGNBQXBoZVVkcTFMLVpHenJPbjJvUW5HLTVBUEVucmZCdXpuVGJPRGt0S2FKSXE4cUpLYkdIT2FQb0E?oc=5",
+        "source": "Kiplinger",
+        "timestamp": 1796382000
+      },
+      {
+        "title": "Funding Wrap: Astrobase, Ripik.ai, NeuralGarage raise fresh capital - ET Entrepreneur",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc1Y4OXQxVGFHak5JZU1oY21weHRtRkVOSkJiWXFDQVBnZ2ZLdlJlMm1mMUtZbG5lWFU0d01sUl9WTFBJaXBmWVI3RmRYaFNvcnZXSEhYdG5sTjFkWEU5djdVVUhXM3BnTWtTdGNubEN2YjFOOXRiQXUtUl81WE5zTVhnYWpLYlpCYXdQOEZhQjhQZWZEckZoOTZhN29NRmhpRTg1aTRxNHMxMEc3aUNJSHoyNUZKc0NQTDlXTlljVVdOY1c2Tm5PM3BRY1p6OG1Uenl30gHYAUFVX3lxTE9JSEEwMEtfbHFyZjMyc1B1OHZsNFVWaHp4dk5HTTJMLTNJdVpoYVVOeFBIMnFQbUNrZWJKVGFpV00tOWZIZGUwRm52bGFRZ3RGeWx0Q3Q0R2RVU0lYSXhsVzhGZWc0V2NjM0lKczlCN1lvUzAtRWI3M0Yzb3JycUN4YkNzbjVVd093bHB4aW9obEdtSVU5Rm5vSmhickotTGNla3ZaVGw0VDVCUUhoQmtmQ0xBbFl5MjdYN2g1UElydlFqNzVGTWxwUUdVQklXSXhQZ1VIV2dYRg?oc=5",
+        "source": "ET Entrepreneur",
+        "timestamp": 1796376838
+      },
+      {
+        "title": "KERNEL Raises $60M Series B Led by Lightspeed to Build the Best Infrastructure Layer for AI Agents to Use the Internet - AI Insider",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOUFocjgwRlpvdEZKWDBBMTFPWGwzUHozalVNNDI0dE45YmtkV09wcXhrMFp4MmJRcHF4Z2hwSnU1N0t3R3NUd3BhQk1PNFkzUnBPbUs2cmV5Qjc1VDNrZmc1dG43M0tEY0lyYVVfbkV4Tm9yY0h0VThNN0hrSWt5bWpwaDJaU0lIQVZrNzBSdC1yZDBibW5DakZQcHNhUjZMNE53VlotZ0N2dTZFS1JFV1NZRjAxOTJweWJPLTltQ0xjLTBDekhfWGNrRG51azZwNmZZYWQtOExXM0VQa2ZRMnR3UnA3WmdZeVBr?oc=5",
+        "source": "AI Insider",
+        "timestamp": 1796372611
+      },
       {
         "title": "FoodMarble Secures $8.9M Series A to Build AI into Its At-Home Gut Health Breath Tests - AI Insider",
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX0J3cER3dUFTNWZ2VzNrTWtlQng3QjhScEt5M1Vob1BZc3VuNHV0U3M2LUxSNnhMWDdpTDk0VDA3YlFoeGZCYTE5OWU4SjljbFJLYmwwQVVzWFM2Uk9mSXlyNnZiVWRaTl9kMUNzSW1MdEtySlhQU0YzQkVpcEJpWHN1UFg3VENQN1o3MEg1TXQxdHlFZlJCaUU0eTdmZ0pMclNfVUVKNnBxWlYycWNKbktLSWF5cnVMUlJSRWlRM28?oc=5",
@@ -482,16 +615,22 @@
         "timestamp": 1796365288
       },
       {
-        "title": "Funding Wrap: Astrobase, Ripik.ai, NeuralGarage raise fresh capital - ET Entrepreneur",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc1Y4OXQxVGFHak5JZU1oY21weHRtRkVOSkJiWXFDQVBnZ2ZLdlJlMm1mMUtZbG5lWFU0d01sUl9WTFBJaXBmWVI3RmRYaFNvcnZXSEhYdG5sTjFkWEU5djdVVUhXM3BnTWtTdGNubEN2YjFOOXRiQXUtUl81WE5zTVhnYWpLYlpCYXdQOEZhQjhQZWZEckZoOTZhN29NRmhpRTg1aTRxNHMxMEc3aUNJSHoyNUZKc0NQTDlXTlljVVdOY1c2Tm5PM3BRY1p6OG1Uenl30gHYAUFVX3lxTE9JSEEwMEtfbHFyZjMyc1B1OHZsNFVWaHp4dk5HTTJMLTNJdVpoYVVOeFBIMnFQbUNrZWJKVGFpV00tOWZIZGUwRm52bGFRZ3RGeWx0Q3Q0R2RVU0lYSXhsVzhGZWc0V2NjM0lKczlCN1lvUzAtRWI3M0Yzb3JycUN4YkNzbjVVd093bHB4aW9obEdtSVU5Rm5vSmhickotTGNla3ZaVGw0VDVCUUhoQmtmQ0xBbFl5MjdYN2g1UElydlFqNzVGTWxwUUdVQklXSXhQZ1VIV2dYRg?oc=5",
-        "source": "ET Entrepreneur",
-        "timestamp": 1796361896
+        "title": "Panthalassa Raises $250M Series B Plus to Speed Ocean Node Deployment - Unite.AI",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc3pzSHlzSU90RzFzX0psNVkyMklNOUVkS1ZQWUVPUDl6ZXFXczUwVmMxbW5Ld0xoaWFscndxdk9vTFFVWlVQQUVBRW9oaUpWVHExNjg4T1EzcW9abXhsd2VkdzZnODdKNHpxS0ItZ2s4ZVpLdkY5TnYxUWFvYVJxa3Eyb3lId3JnQ0tIV0pneHJDNVpz?oc=5",
+        "source": "Unite.AI",
+        "timestamp": 1796362141
       },
       {
         "title": "Anthropic Set for December Nasdaq-100 Debut Under Accelerated Rules - Unite.AI",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUTNvdU5sQkNOWjJBRnA5Nk9UU0g0Zm5ZYktER0prRzVMR1ppZ3JvUDROdWVuWk1OZ21jYVpidzNWTlZpN0FRdW52bFFDekxteG5UNUlmLWpzaGNxZVZ0ZUpwOERzNXFFeFltck5OLXJ4VGhDc1AwWHZZR0xkYTl5S2NtMGxaU0c3NlRaRzN1Qlk5S28?oc=5",
         "source": "Unite.AI",
         "timestamp": 1796350690
+      },
+      {
+        "title": "Patent Filing for New Enterprise Development Using Artificial Intelligence - The Des Moines Register",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVnRLZExLODdmdGNRR1lUNjdnMi1oRWRGR0hEVDBvMmtVdnphOVJodkd3SEdtZVZjX1dQN0xiOUVJY3oxZnRxQVVyamQ2QVRjd1VOMWJSelRqck1UMlZTb1Q3WkctSTF5WmJPc2ZqMHRVM0p6c21kSGxYX1FtS3Y0eHl3Zi1sZDFwZFNmMzBVdERQaTF4WTBkR29JVFI5T3NqcW1vNlNZSHd6eFZ4Tm9rWG9BeHpHbnBjbnNnbElFTHd4QVpUVnVJSWR2ZEhOam1wbkE?oc=5",
+        "source": "The Des Moines Register",
+        "timestamp": 1796333896
       },
       {
         "title": "Cognition Raises Over $3B at $78B Valuation to Scale AI Agents - Unite.AI",
@@ -504,83 +643,77 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fMXhPYVFlZjRObHZNTHdLVXFOLUtZUzNOY1k1SDFLT2xIX3MwMGJHdkZVQzZlY1ZnV3EtZTU3UlN4UndwSUczZ2tjWHBTOGo3SWpV?oc=5",
         "source": "Wowtale",
         "timestamp": 1796321797
-      },
-      {
-        "title": "Method Security raises $140 mn at $1.4 bn valuation for AI cyber defense - Beinsure",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVkZJMk1MbWp0OTJyaENhazhLdEJLdGZDT0E2N0VRSktEejFlMXMySThuQkY3Q0I2RzhvMmN2emFuQjBHSnVVZVNVUnhoNlR1Yk5RN3U0QV8wZTc3bUpLWkFDX0xwVVlnLUlWMVpablk2bmlwbXRCUXdhRXlyVTBnWThjdXdMVjdaRWlaSlhwdXpoVzQ?oc=5",
-        "source": "Beinsure",
-        "timestamp": 1796316610
-      },
-      {
-        "title": "Fly Media Raises $10M to Expand AI Character IP and Open Miami Office - Unite.AI",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcWlVSWZnV0hwSGRnM2FNeXhRZUlaZnlRbjlnem9wYURhOW5ORVZOYVFKZlFPVzR5ejdyZGJPWjJvSWZaU3RITmhELVE5WnBGLUJsN1JUU2JLb2NYcE5yVXRwZnpGTmRzTFF4azNkVTdJbDhHY3Q2Y29xT2FBczBjc2ZWLTFiU1RwUVNwZWRqLUFzVlhy?oc=5",
-        "source": "Unite.AI",
-        "timestamp": 1796313423
-      },
-      {
-        "title": "Pangram Raises $50M Series A to Expand AI Detection - Unite.AI",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeFVBSXl5SVdMTnBRRkx4cGJQTnBRcUtST2t1RmcxXzA0aHZkRFZwRzBzOVRHdEw3NDVvejFQcndZTGpEVUI2VjRjUExJT3BFVmhBamlIUUQwZjEtNGVqMVN4RXRCT1p5a0FkVzRYeklWUTByanVrVVkxdHFvRjJXWkMzazNKbURoWjVOVGYtOW5TVHNO?oc=5",
-        "source": "Unite.AI",
-        "timestamp": 1796312943
-      },
-      {
-        "title": "Market Chatter: Nvidia Backs New Funding Round for AI Startup Baseten - Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNelFwZmlPSzEyOVhBM2hiQTFsVmJqVmVYWkVwcmF5RmwybnNoWnpxT0tIa3R0UFU3U0FaWmtCX0FiOFRpLXlBYmJpWkV1ME5xS3ZPR2I0aGhVUFo4Zm1EaDRRMHlUNEJ5V2dxWjhSRjNWdXVKalN4US1sNjZ2WXVOc3lrSjZueS1aVUVKaFY3ZzlPNmtpQkR6LUU2eXoxMU00NktvYU5IQQ?oc=5",
-        "source": "Moomoo",
-        "timestamp": 1796312063
-      },
-      {
-        "title": "Hiverge Raises $40M to Scale AI Algorithm Discovery for Enterprises - Unite.AI",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWmhNNno5UEVfeDlKQzJlOUdPRUc4NzRXV2NtUGFfdHNocTZ6cEFtT0FJWTN1Skx6YmJ4ZWFSQlBkc3pMNFo0TnpFQ2F3OHgzdW91NjlGYjB5NWszUDY5MDhnWjBFejBsZWFSRGNjdjlCTnl4NF95YmgtZXZHTTRLUk1zUlNWRlBBenliN0pfRlJRdw?oc=5",
-        "source": "Unite.AI",
-        "timestamp": 1796311022
-      },
-      {
-        "title": "Nvidia-Backed Baseten Raises $3 Billion to Help Firms Run AI - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbUpnS0dVZ3NlR3pnZ2J4WDEyT0dXTi12VG1lMVNqX3BQWDV6LWRScW42dDRnOTNTbThRX2pnX0JmSXJ1NDBxcGpUVUZaOHptMGlWZHBKbS1WU05nSGY5YlVXb0dJMkNtRXJtaVVsb2JGSjJUQTEzYXZnbEtxelBWNDM1X3RDREZjLTJleGFMZkNGS1dHb0EyVEozRnp4TWMyR0VWMEZNRzFIdW1NLXNJ?oc=5",
-        "source": "Bloomberg.com",
-        "timestamp": 1796310023
-      },
-      {
-        "title": "CYREBRO AI Raises $25M Strategic Investment for Service-Provider Shift - Unite.AI",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaTFndEI0dG95TEJ3UnhFcVdkcGJCVEQ3X3kxaE1HbUhBc01RZDFjRDlkTDRzUHFSb29JSHVxaG0wM0dLX1g2VVVQOW82QTJrcGxUUVhtR2JWczFVRWV5SGZMcVRuUkJEWVVka3BEOFFMcUdFSDhSa09CLUdLUlZfOUxDNHZrX1Z3MXdtR1JqQjQ2V3BUa1E?oc=5",
-        "source": "Unite.AI",
-        "timestamp": 1796308083
-      },
-      {
-        "title": "Alike Emerges from Stealth with $5.5M Pre-Seed to Coordinate Swarms of AI Agents - AI Insider",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGlRQVh3UGV4N0YxNnQwUTctbVBzZzV3NGhWLUFOYnVTVlRTVmU2UHdlTTdQdEpFMkp1UUo1UDhzT0g2YW5KM0s5V1hKWmpETURjVEZ3RmIxYWg0RzNRM3BqZDYyeHJTNGNpRUQ1ZzY2blJOVE9IeGpMTkhBbnAybzB6aEdqc1pYYnQ2Y0drdW10Zjh1bVhoYmFCS1RHRHBfZTBIMWxyRVFZTk54dFYxekI2aGota0ZY?oc=5",
-        "source": "AI Insider",
-        "timestamp": 1796289967
       }
     ],
     "creative": [
+      {
+        "title": "From stand-up to virtual singers, AI is reshaping entertainment in China - ABC News - Breaking News, Latest News and Videos",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaVU2RUVrai1vdmZOOG1xODdub2tSVFNEQXZhU0hudUUwME9Ib01URk1EZS05TEU0N3YtX3R6UUxuNXZteWZUY2NkRDBESWpNV1RLS1NyVlh1dENmcTc2WmZzdGFTRGpXYmJEZ2YtZ21xNGxwckhQQkY2MGZZSTBDemNYTWE1dGR1X0dLOEIydlBLelFwOXRjZmhjUTJsWFg5UGtiYmE0aTXSAa4BQVVfeXFMTkJCVEs4UkhteWl2Ml9RcXdlNFdfaF9icThhQUxJWk9SbFY3T2dDVFVJeFpHcnVjWjRCTFo1b0tQbXlnVHdJWFRTLTN5YV9FQ3pZTUFwM3FyM0ptdUVWYlN5R2g5VVVMc2k5c2RSQkszYzctSktEMlVqZV9BbU1XMDN5el9GcmJ1MFlCWFJIQ1Y3RVlYY0tSUXNwZ3JhU0pkQkZNa0xZQjJPRllyMlNn?oc=5",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "timestamp": 1796370129
+      },
       {
         "title": "AI transforms China's entertainment industry - BGNES",
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdGFhMEFyOW9vY290VHBPRXg2WHdkYy0zeF85MlpYTG52a0hYaHRJYWp6NFZCclJuSmloZ0EzTkd1UVFhQ2ZQQU1UbzVXazMxMnNXaElYTzNrQUFzY184NnBYNGpxRjdMN1FsMWhWUVRJX0lpa2Roc21PYnAzZ1hybUh3Nldsdw?oc=5",
         "source": "BGNES",
         "timestamp": 1796347801
-      },
-      {
-        "title": "From stand-up to virtual singers, AI is reshaping entertainment in China - ABC27",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZWFzalA0LVFiS191ZEVEQnZmOGxwbWQ4Z3EtbEdHeHA5MVk1M0VSdmR0Vy1XV19keThFVUwyTEs5cUVvUDRVcUdfV1oxTWJEMDZWZUFYT0c1NHRvVlBvQXNxTnFScXhfeldQOFd1dGRvVUtkREVkcXFid3RhQVhyMHhEZE5WdVJnWlpXSlQxdWw2ODFBa2pURTVZeHpZbUZzeEhDdXpxY3hvSUh0QmZlazhKZllsSTVianVhatIBvAFBVV95cUxQZWFzalA0LVFiS191ZEVEQnZmOGxwbWQ4Z3EtbEdHeHA5MVk1M0VSdmR0Vy1XV19keThFVUwyTEs5cUVvUDRVcUdfV1oxTWJEMDZWZUFYT0c1NHRvVlBvQXNxTnFScXhfeldQOFd1dGRvVUtkREVkcXFid3RhQVhyMHhEZE5WdVJnWlpXSlQxdWw2ODFBa2pURTVZeHpZbUZzeEhDdXpxY3hvSUh0QmZlazhKZllsSTVianVhag?oc=5",
-        "source": "ABC27",
-        "timestamp": 1796328006
-      },
-      {
-        "title": "Pollo AI Avatar vs Vidnoz: Which AI Video Tool Is Worth It for Creators? - Yonkers Times",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPemZVMzVhVmE2am5pVV9xLTEtM0RUUEpGaVU4dFBFblU0UnZiNVJCUlhmUVR1V0g5Vi1Qd1ZRbmRqQjR4SFZNWUxCUXJMXzlTVjRFXzlxcGZXMDhOZnNpLUxQQjJLYTFzN0NPWjlaUElUZkJQSUwtandKN1ZqcVcyc05jdDB6aGc3NVZJY3ZudDkzSWtyNC1XTTU4cVU?oc=5",
-        "source": "Yonkers Times",
-        "timestamp": 1796303582
-      },
-      {
-        "title": "Chinese Large Model Boom: Top Silicon Valley Elite Professionals Rush to Book Return Trips Back to China - 36Kr",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yVUkwalBHMmNoNGQ1R2J2MzVMSnNGX0pOV0hOT0tTck43UWxFaUQ0ZThRTWJTVVBmdlgzU3dRSXJxeU9ZTkF5RWl3azVKNnBjc1FR?oc=5",
-        "source": "36Kr",
-        "timestamp": 1796286217
       }
     ],
     "hardware": [
+      {
+        "title": "DCF Poll: Beyond NVIDIA, Where Would You Place Your Next AI Bet? - Data Center Frontier",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZXAxN29BS1h1M1R0Qm4wODZKQ3hkaXBfMS13bGlOUFVSYzkxY25BbENwZGtWQjk0bmhKZnluNlhzcTFHZzNkRXFLUTdsOVJkVFlpZWhXOUwzVXhvZWR3UmRJczMxRXlqZ3U1am9nMlpPVUZEMjJtSHp0WmRLSzBjSWFhRzNiZWd5RmhEdTV0X21SYUdUM1VaUk12Ym9IVVVKa3Y0SUktbHZmb2FudnVsdFJ0MUg4TmFDOGVZSnZMMTU4MUlFaUVN?oc=5",
+        "source": "Data Center Frontier",
+        "timestamp": 1796396442
+      },
+      {
+        "title": "Jensen Huang is ‘Too Big to Fail;’ What About the Rest of the AI Industry? - Public Seminar",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PMHVJWktlZTdfS2djSG0xMWo0N0c2Y1RuUXRwTk1EVlRYSXJUR1FETlJQQ1ZmLUN5bkV4WGJhcG0xQkE4NFlXOUNKNG9OUmdzYXE5WGVKcFZoT2hwbHV1Z0d1YzdSZzhmVHJZ?oc=5",
+        "source": "Public Seminar",
+        "timestamp": 1796394600
+      },
+      {
+        "title": "AI is becoming energy aware - TechTarget",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1djhJU1Z4R2d0d0hmenBSZzMtVTRZd2IzTWh2bWNYSV92cEkzU2RwZmlZZTlIRFNIVm5jTDE1QlFTdFBKV0pfQlk5bmlGYXh0LW9BQ3BqdEs1R0hhMTRkMHpEY3I5MWc0Ukt1Ym14Ni1paGh3Rnc?oc=5",
+        "source": "TechTarget",
+        "timestamp": 1796394170
+      },
+      {
+        "title": "Citigroup, ING, UOB Tighten Asia AI Data-Center Loan Checks - AI Weekly",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnc1MlU5WmJXZnZqR195MUN3TW5LZG42a1ZYX3l3M01vSVFWRUsyNEhZOHNNZjdVcXlzcjhyVjYwZDAzcF9iZkYyc2gzZHJzdHZQMHUzcEdCUlM1SFRwV3ByTGhNYkdNdjhOenpLaHhuSkNTT2J2LWZMMVV3OTJRNjRxUDFrdm5HcThpdw?oc=5",
+        "source": "AI Weekly",
+        "timestamp": 1796393464
+      },
+      {
+        "title": "NVIDIA expands U.S. manufacturing and workforce development - Engineering.com",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcF9UTzJ1Z2NLeDNHQ3YyY08zQ2NRWElIcExPclQybmF3RGpjUUVfd0lUTWlCT19DX2tReWx4YnJ4LWwwTXZ2NVJ5VUZwSkNfR09FdXd3aFE3SkZzblEtZmtUV2pVSWFJNFhVSFJsWkg2eEZ3ZmNhOFRBZDRkb081M0N2b29aR3pxalRqeUh1Z1g?oc=5",
+        "source": "Engineering.com",
+        "timestamp": 1796383033
+      },
+      {
+        "title": "AMD vs. Nvidia: Risks and Benefits for AI Investors - SmartAsset.com",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xOVk1ZlZCODhsR3N0ZTBWcXdSOHV2MnRiVzEyV3RpZzM5VEZNYzY1ZUxOekN5d0tWQXdTUXI2Tkp4V2pEbmZzYTZSSmRmY08zdjBTOGxZbnBwdw?oc=5",
+        "source": "SmartAsset.com",
+        "timestamp": 1796381867
+      },
+      {
+        "title": "AI Data Centres in Asia: When Your Customers Trigger a US Export Licence - Watson Farley & Williams",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSGw3VmlvclZQVElKNy10WUtPa3l5RGNWd0dLRmktVU5vSDJ1THY0TmR3X2xfT3ZNak1ubGkyWVVLV1NRQ20zOW0wd2owUkRaaHlDTlJTQ2g5X29SYjliaHhHbnNaTm1JQ0pic0FWN3Rld3YxWXNhTWg1Tko3eUo4YnNNOUdhSUJuby1iRkpCczVMTU1nNXpYWHBDZEd0ODZWVFVz?oc=5",
+        "source": "Watson Farley & Williams",
+        "timestamp": 1796381372
+      },
+      {
+        "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUI3WHFYX0pvTFJkaC1pcmkwSF9Kd25LX09DdVdlb2tCMG5abjhKYnFHbUJaS3pRSnJoejVxUi0xM3lMU3c0VzFmbW5tZnlhQVpyMFFDVllVdFlfUUxoM25ycnVUWU11djRoWVJXWjRLNTVQOHpfOEcyVnZvcC1MNjE4bGtUZXZ1cm9pdnZ3WkxzOW43TlpQSjFwNk1iY19PWjdZWTUxWlp4WVh0TV8tLVdJbGpSWXZJTDMwYm5lZ0dUdENqNFpEVg?oc=5",
+        "source": "Reuters",
+        "timestamp": 1796380861
+      },
+      {
+        "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR19IcmVyeXc3UHNqeEpoRnZYczJPYU1WY0k0cjVXNXkzWmVXbmFsSkljRlM0YWpPcm5HZWFDOE1mdnZqc0FnQkhDU3lqOWVxdDVMLVU3SGdhMWlRVUlPWGpKVjBGWXFzZGRxZTNHS2tsUkxfWnlEZUlIYVNObDR3NmhPY2FZNU5GQmJFUjFhMXMzX2ZuX1NERnlB?oc=5",
+        "source": "Yahoo Finance",
+        "timestamp": 1796375622
+      },
       {
         "title": "Senators Accuse Jensen Huang of Misleading Congress on AI Chip Smuggling to China During Second Grueling Hearing - AI Insider",
         "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU1hUSU9qN2U3aWxaOW1ITWFjdV9zcVd3WnpnVU54VkprODlqWUZGNUVyUmIzRmFhc09YUHVWS0lQRXRncUw3QjhINWdRTzdTR2MtT3hlczFTR3VZU1NkZnByWVNwc1dPZU0zMnJRRm00c092M2l3WklkSk5KMGVtallfdEl1dnNBUWZqR3QtaDJTQ0N3ejJHRE5Ra1R0SElBekI5VmpaeDVQdHVHa2EwVDVacVFmNm1FbTJMMElZUGR3d190RTg5TDY1NXV1aDhaU01ialZjaEZYa1ZuQnQ2NFVGd0w?oc=5",
@@ -594,10 +727,10 @@
         "timestamp": 1796370551
       },
       {
-        "title": "China can't buy Nvidia's best AI chips — so it rents them - ABC News & Headlines – Australian Broadcasting Corporation",
+        "title": "How China bypassed Nvidia chip restrictions and why the US is closing in - ABC News & Headlines – Australian Broadcasting Corporation",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdVIyS2FOcFU3aWx5QnJXaVlNeGNhSUp5VjFvUFBfcjgxcmVOZjZvd1dYajdMLTljQlJHYmdvR0hOOW1YbGs1ZTJVbGlmLXhvRUd3Y1lvS1RyVWxnWThpdUdHZ1NPS3pKZjMyUS0xWmJ0ck80ZEh4eFc2cEIxVWw4RjZ6WGNsdEtxSEhjZ2ZnamF0THJQakQxMTVNMWhiNUpaR0YzQQ?oc=5",
         "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-        "timestamp": 1796360061
+        "timestamp": 1796359692
       },
       {
         "title": "US AI chip controls disrupt Southeast Asia’s data centre boom - ThinkChina",
@@ -606,525 +739,471 @@
         "timestamp": 1796357054
       },
       {
-        "title": "2 Million GPUs, AI Factories and SRAM: AWS’ re:Invent silicon shakeup - TechTarget",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSzE0QnRBeHlkSlhJcTBYLXBpaFhDc2c1NHFSYWdCYzhtSlJHbEM2TnRlYko0dHZad1AyLXBHSmttMHY2WkpmX0FOT1lnSWVvSFd6OUtvaVVyMDZZZFpNN0dEMGtXemN2RG1tSGpGQlZUS1hZZEdaMm1lLUFLNXV0WjZvSHJiZFZlSG5Ma21iZDVuYmtYbzRKTlV6SUlvN3pqNU52Z1VaYnM?oc=5",
-        "source": "TechTarget",
-        "timestamp": 1796353518
-      },
-      {
-        "title": "Some AI Devs Are Realizing They Rented Way Too Much Compute, Want to Resell It - Gizmodo",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORU9XamNBd0JYbUNYVldxbjJpd3pMXzBkVXlzZ050NkFxRGQ5T2tndEx3UmJyUTliUkhuQTlkSzVyNEtqQ3ZhZTcwYlY2VTFIRlVrVWFwd1hrbEhUek00OHlmUGl0MW9NQlJnZ3pLdzI5OU1xVmNZRTl6TU1yb3RwMGVDc0RvNUQ5SDhYR0UyNXo4OTlGSVVDWmdQbmZaazktN1VpQV9ZUlVkNnJm?oc=5",
-        "source": "Gizmodo",
-        "timestamp": 1796347540
-      },
-      {
         "title": "Nvidia Pitches Data Centers as 'Grid Citizens' With Power-Sipping AI Platform - BigGo Finance",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YQVAyS3FiX21aQ1pjM1FhRG5FR1hBR3BZanE0aW9VYndvNHN6N2RlbDN6VG85UzFrTVNpektDMjRlTTJXWklvSmlrVWlZekg3S2YtTDFzV3ZhMFA2c3ZJcHo4WndBQ3lEZ0c1ZEhNa3AxanhDSmc?oc=5",
         "source": "BigGo Finance",
         "timestamp": 1796343900
-      },
-      {
-        "title": "SpaceX's Orbital Data Centers Gain Momentum, But Doubts Persist - Bisnow",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVFRLdTNyZ3EzMENCRWNTYVZ2NF84Z0lwZmN1dll6TkU3OEZNR3Q4YTJDX01VS19TMkl0SFFiN0RQZHlmOEptZW9lSGc1LVN1Y1BpbzFtWGlHNEdOcUhxejdtbnR3bFRFX1M0SF9famt0dEZmd3JfczhhQnlvVTJQMTUzRFl0RGRkZ3pfTjltZFF5c01lZlVlWGI5a1V3TVh5QWtGSXEtalUyX0dpRm15WHRCeVk?oc=5",
-        "source": "Bisnow",
-        "timestamp": 1796342821
-      },
-      {
-        "title": "SpaceX and Nvidia Are Co-Developing a Supercomputer -- Here's Why That Should Excite Investors - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX2Q1Q0lzbHNyXzV6X09YZGx3TEhtV053cEJ6bHZzRTd2bUZsLV95YjVWVk9tNUlBZjhCRDdfZzVRbHIxMnJDNVk3QUZmTDdKRzZlYzlFY2tHVnFYMjVpRUs4OFc0UF9UZXdRWklpdkZoaC1PeGpWdV9UaUZIRGJ0MFM5UXNLdEFHdWNHZl9XME1HaXZ5NmR2VzlmTXNtOGZ4R1YwQjdVSFc?oc=5",
-        "source": "Yahoo Finance",
-        "timestamp": 1796334376
-      },
-      {
-        "title": "Nvidia wants to give 72 AI GPUs a ride to orbit with SpaceX - Digg",
-        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5kUF9teWFRc0JEczhFV1B2Qk5LUHFfdkdEaVlvVzdNMGgxMDZsamN2Nk4zR1lqdGYxX2c5XzhOT3M5UW1k?oc=5",
-        "source": "Digg",
-        "timestamp": 1796333972
       },
       {
         "title": "The most important indicator in AI hasn’t turned red yet - TechCrunch",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcHNoMDF5ZGJ5bWhHbWhNQlRoTjc3S1d5R0lJeWFzQi1TRFZ5TVV0T1NZQ3pTZ3RZZ3BjZWpsYUV0ZVZIWm9POHdnQk03VV80VmwzZHlJWGhPOHA2UERXUnlpX25IX3lTdFhCa3QxZG5MZXpYTi1LN1JrbHNZUGV4bmQ1SmxHTEdmajlYOXlMeU9lLVFK?oc=5",
         "source": "TechCrunch",
         "timestamp": 1796327995
-      },
-      {
-        "title": "Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027 - Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVVBdHdBZC1SNkphUGlqY3VRSzlxTThaQWpqSDlLUlV2Mm92UzlRRGhVSGdjU1p5c2Q5RzdaUnZNdlY5WEhKbEhGNW1vY0VKdElQWGJ2VnlxNlEtMjB1UF84SF9iQ2lUNzZkX25wQ1JmYUpMdHE2UE9ZV1BUV2ZpbmIyWjFRQktWV2FVc3pfQk1PRkJGNnlrSDRrY1JWNTJjdjhCdTBTdjlnT1FVMUFJd3pod21mdw?oc=5",
-        "source": "Nasdaq",
-        "timestamp": 1796321520
-      },
-      {
-        "title": "Siemens, NVIDIA and STULZ unveil AI data center blueprint - Engineering.com",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNENOeXJYcUJmUEtwODA3TlpzNUl6UFNmVXJyN01DelRicnlJMUtJOC1CTDBoV0hGbkVodUVoX05TbU9ld3UwU1RwSkxpWnNWNThLMFpMZ05qY3N2d1hyS3lNQldzRWxBYUZZQjRqbExISVhzcXZxeU5QM1FXX0VLNDFGYmRRbVhWVzRMd1RB?oc=5",
-        "source": "Engineering.com",
-        "timestamp": 1796311932
-      },
-      {
-        "title": "Uncovered: Nanomaterials to cool AI chips - Chemical & Engineering News",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnlIZXphX3MzWHRxWUJiREluSzdxcEdkSjV2cU1tdHRLWUZaby1xcEdYVDlTVmhNUkRyaGZPMTZXZmlYb3liVFVaa0stNFNNdnlRRmVwQVhLYXI0ZXp6bzZkZ2JDSHB3bVRTN2ZFZm0xWm5USjRMNzBWZVpBQjU0dEJqb1I4ZEU0TGJyclQ1ZUo0M0pId09lS0U1TldaN0pD?oc=5",
-        "source": "Chemical & Engineering News",
-        "timestamp": 1796310182
-      },
-      {
-        "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wUDhiMml4UDBBaTZ2bm1GVnBucU9DZGFCQXRMOGM5Mlg3QWFOTWJrN1pubHdWclhYRzh2Q3dMdkpnNFNDWE1xN2IybElQZ3I1N0FLajU3dGZKY3hLSHdyVGRrdVI1WDFrOW12dVdzQlU2emQtQkHSAXtBVV95cUxNeU84RHByY3ZEZmN0aTMyNjJLZExGbnRJMU5XSVFqdUQ1cVJKUTAwVVExUHBqNkpiaEl2T3FTTmlDd3dMQlM0eU9IQzhmdFZzb1phWl9Jd054RF9KVkFmOC02ZkI0dTFoODdoUnFBSE9RUlZXWTFBeEdQQlE?oc=5",
-        "source": "CNBC",
-        "timestamp": 1796309300
       }
     ],
     "community": [],
     "global": [
       {
-        "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
-        "source": "Bloomberg.com",
-        "timestamp": 1796371441
+        "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXRuTjZ3WXdKMGs5YlZVQkFZQnA3RExQRjFvT0FOSEFrT3V6dFE0MVJkT1VpQkpoWkFWOUNXMEt5RWZyMlpieDdBWFFVbF9haFp1SDJ0TUdRZV9QdmY4WDdHRk1HeFdDeW9yNi1CQy16UTZZcXlfVmtGclVVY0pDU05pcEN1c2hGaGY3R3ZqU081WHpodWxJ?oc=5",
+        "source": "The Guardian",
+        "timestamp": 1796400180
       },
       {
-        "title": "Global markets plunge due to new crypto security fears, AI profitability concerns - Anadolu Ajansı",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWWh2aDJnZ3ZfcElpakJ1T3lhY2FGVU9tRzdOaWNUVEJxbXFhZmZlQmEycEtxYy1VMFJHaUNCV25rVTlyQU9pRGM1cGQzZTdyTExzZ0twdGxOQmlTMmRIdDgydDNYYjhBeEg0TlprNDRoQkNEUHFlMDhrdjQxcWRNNWUySVJVQnBHc2dRMFF6c01NR0thQjRTTzlvNXFtUTFXUjFmUW9vQWtpT2JwWlhPb2FiR1FEVXNBbmZRbENB?oc=5",
-        "source": "Anadolu Ajansı",
-        "timestamp": 1796369599
+        "title": "AI training corpus grows to 6.5bn tokens: ministry - Taipei Times",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aTWxUWDNlc2h3TTJ1Q0JXZFdTamY3eU9td284dEtua1hwaVpNSGgzSVBiVGpkUmowVkMtMEdfNFMxeVZTSjVkY0xXRTh3RFZTZXBDQ1NFQTBkeG5zNjJlb2ViNlg5OHV3ZUlJT0d0RTRZY0QtOWx4aVhB?oc=5",
+        "source": "Taipei Times",
+        "timestamp": 1796400000
       },
       {
-        "title": "Notebook from Paris: OECD Meetings on AI - Frankfurt Kurnit Klein + Selz",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZcWZwSm94TUYtN09wTWlKVGJISnJkeGNmTm5tckF6ZUlEMTd3SXg3VDFHT0N4cWZpR25EWWw1MnRlQmE2VlJQQllIMlk4ZlJ6OUVvdmZuTlQydklYVGxqN1BxOXMwdjNoN3hNTG9RemZDM3FzMEozZw?oc=5",
-        "source": "Frankfurt Kurnit Klein + Selz",
-        "timestamp": 1796363498
+        "title": "Trump Heads to Arizona to Highlight Jobs Tied to AI Boom After a Week of Bruising Nvidia Headlines - The Well News",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUlgyRVNubTVIalY0akhtb1p6UUhwVTZnTEFMWjZKM25QZzRvTGVnTm83dTl3WXVXSVoxMEZaOFBqekJXX3BaTEVlQXEzM1ZJa2ZrNlZuSXJuVlJ0enIxSEQ5REFkdGpPRndXTEc3ZnNGRlI1TXdRT3BTVll6SC01QmVhaGlXZDF5MnVHbE44ZTJMczFscXptcGt6WGdOaTdrd1pubG1GNWxoYlNnZTI3cFJlUEp5cUlackhmNzU1andXZjR6QkVUVVNPWVktY2tpSEJubTIxdEVyU1JXbFVJb2FWZFpxLWVG?oc=5",
+        "source": "The Well News",
+        "timestamp": 1796398977
       },
       {
-        "title": "Pardee Center launches AI Governance & Data Initiative with Discussion on Technology, Competition, and Public Trust - Boston University",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbTJFMWhSNTJVLTV6dWI4MmV6VFpaVVZaYWlwSGI1SHR4dE9iakl1Sl9mV2QybFNPSVJzSVQxVWxDaVQyZG1nckhPUHhjb3RZWGtETXdLVUMyTUVwWWt4M1lXZGJKa2xRa2hNellINGF4bWVwR05HNmw4X2NWZG91dk1kNEo1WlRPUHIwUjJ1MWZ6VGROZkRDSGN1RGVrSGJYa09qb0RzcExpNHZhRVF6THUwWHNhU2xrU3VxR1phTTVGcS1JUjBkRVVGSFFkeDUxMWlNdEVlcTVQRXdsdnVkMFRNbDdwbjZNc3c4?oc=5",
-        "source": "Boston University",
-        "timestamp": 1796361481
+        "title": "Nvidia CEO Jensen Huang Faces Bipartisan Scrutiny Over AI Chip Exports to China - WJR-AM",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3NJZlBVNUtPR1ExcDZUVVVOOUo0aldzckN3aUVsZ09vQkI3Z2pOdko0SFhwVmNJYUwyTXhIZGFBYUVQOWN2clE4QTdtYjczdjFyeDhtbnFYcHlBMGc0MzlNQ09BV1hZZWdiM2drVHpmR3E1aFh1OWN3VktMd3Z3UFV6Yk5qYm1nTXo3dnB3SlBZODhJam0tS1RYOG5HSG01ZjVQdVJESDRkOXc5V0NqbA?oc=5",
+        "source": "WJR-AM",
+        "timestamp": 1796398814
       },
       {
-        "title": "DeepSeek may keep its most powerful AI models closed-source for safety - South China Morning Post",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMzNYcndublhHZHVhZUstTGJUNDMtWW51WlJfTFpXd0ZjcllaZXlUakM4bmFZbkZSQTZIQ0txc1lUX0lrd0tGSVh6QWxDY3E1M0NDNTN1R3lOMURNbGJnNUpmanZwQ1A1UDdCQkJfOUZQVTlmdF9kVWFkejFhdzR5OXJqNlh6bFpoTVVrd3YtZ1Rsb3Jwd2FWejlSV3NtbDFHSTBIbWp5c083VzA0WnQzU2I2ZHNSakNKTGZBLdIBvAFBVV95cUxQMzNYcndublhHZHVhZUstTGJUNDMtWW51WlJfTFpXd0ZjcllaZXlUakM4bmFZbkZSQTZIQ0txc1lUX0lrd0tGSVh6QWxDY3E1M0NDNTN1R3lOMURNbGJnNUpmanZwQ1A1UDdCQkJfOUZQVTlmdF9kVWFkejFhdzR5OXJqNlh6bFpoTVVrd3YtZ1Rsb3Jwd2FWejlSV3NtbDFHSTBIbWp5c083VzA0WnQzU2I2ZHNSakNKTGZBLQ?oc=5",
+        "title": "Ro Khanna Calls for AI Regulation and Taxation to Protect American Jobs - INDIA New England News",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0lQREVZLS1nNlBXNnhYY0o3bW5nT2RnaW1mM1BITnNTWFQ4R2ZndlRhQTlIU0tQbEg3WEVNTHpha2p5eTQ0c09KTnFValZ3TXhvejgzS3NUVFRSblVwSng3T1kwSnN3cFNxNklDRXhpalBHNXR1SmliV3dDM0x3RlNsTTJwN3hWMWdmYjFvWXplMUhjOFpSMkpQS0w4YWNKVVE?oc=5",
+        "source": "INDIA New England News",
+        "timestamp": 1796398297
+      },
+      {
+        "title": "Jensen Huang scandal puts US-China AI relations in focus - NBC Bay Area",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd1JoTUR0ZzZhRFhsQUhVYkkwS2xOX0dPblg1dmRVMmdVQjZMQ2xSdjFTazc1dGNZRDRFVTR0VG9WdXU4bkM1MmVVcVVocVdOWVVpRE5TUzR6OWRRbDhnbHNieXhxN2NZUjZhRjNLdUZ2V1ZZa1dwMGFiN3pjaWp0TEJobGd2VU1nY1k3WmxtenVEX0nSAZsBQVVfeXFMTUpoU0FjOFoyb0hCREpIWjlRXzU5Tjk2VUdPRFI1T0lHX3BMNktiemM0SFphMWltM1k4eF9lQzlueXpLV2hIT2dfX0Z5cGhNeFZhZHdSQTNDc2oyaGU2ZXk2Sy1ZdU1PVkpCZ21fYVlWcElJd1BSUC1sOFJ5MV9Nek1INkF1eG5waFBZOExja0VhS3BWdzktWjlqVlk?oc=5",
+        "source": "NBC Bay Area",
+        "timestamp": 1796397993
+      },
+      {
+        "title": "Global AI DevOps Market Analysis Report 2026-2030 | Capitalize on 22% Growth with AWS, Microsoft, Google, IBM, and Oracle - Supply Chain Digital",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyalAydklvS0d5VmRoekNBenNrYlZLWnV5dzJyU3FvM3NXRlJlVkJ3S2xlRF84c1JIMkpOUXRpZHhMWFVYbHNzM1hscGFrVUlJeDVkLWhuT0xuaV8ta1pyQnhn?oc=5",
+        "source": "Supply Chain Digital",
+        "timestamp": 1796395368
+      },
+      {
+        "title": "UN chief urges talks on global AI safety framework, warns of historic shift in power - Welcome to the United Nations",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUWtzY0dKMDdscjBNZGxhTWpyLUdsZWJpUjRZSUhUa2hJTVozNXl2NldjRUcyUGZzVTdNcXd6WWFWQ1pBNWNCMmVydkZ0YmNkZTdORWpLaUdLZGo4REJuVnd0ZWFYeV9SSzF1WWcxSWN5bERRZHNjdjRpX1JEdnRkVE8ybUk5SE9PWE1jY1lvcVh0ZEQ0QjlkX1JzdWVaYlVTTkh5WWYwamh6YlRMV1E?oc=5",
+        "source": "Welcome to the United Nations",
+        "timestamp": 1796395026
+      },
+      {
+        "title": "China: MiniMax Introduces 2.74tn Parameter Model M4 - AI Magazine",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWFZ2TGFlc2xicnFVNDJuU24zOXRNbGhseDR1djlrY1NGN3JrWnh0R1BLdWoxNUZ6NnhUaGNDaDlhRnV5TnA3bV94MnVuTzUwWDM5TXNaVU9rOHJDQm41VmthNmlOYUZWeUJHSk56TS16OUlqV2pRVkdUX01HMmpiVVpkQVpoTFRCZ3AyZjBnMkdHT3FST1VkZ0pJLXBibjhORVNMMmh1alhxRG9w?oc=5",
+        "source": "AI Magazine",
+        "timestamp": 1796394067
+      },
+      {
+        "title": "My open letter to Congress about AI | Bill Gates - Gates Notes",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
+        "source": "Gates Notes",
+        "timestamp": 1796393601
+      },
+      {
+        "title": "Alibaba opens Qwen-powered AI research system to global scientists - South China Morning Post",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUDNtT0c2aGVUMkpfdTF4TjhqaWF2aUlmMjRCRWliVDROMUJ2ekxVTk4xU2F5SDZ5TDkyOTNTeUIwcTJxVDQ3cWszQk5KaTR4NzBZZllfOVR4RUI5VXlUVTF3RnVYSkdoMUllamEzc1pEZERwdkhqQU5pRlR6eDVxZ0tqM21ndXlWckNvdE5OQkZDcFdPUDJMLWxwS2hVOHdFVzh2XzByOE9nSVNhcl9nbWxnNzd0eG0yb0F2WUlTSlRZZHA3al9ZODJMUdIBywFBVV95cUxQUDNtT0c2aGVUMkpfdTF4TjhqaWF2aUlmMjRCRWliVDROMUJ2ekxVTk4xU2F5SDZ5TDkyOTNTeUIwcTJxVDQ3cWszQk5KaTR4NzBZZllfOVR4RUI5VXlUVTF3RnVYSkdoMUllamEzc1pEZERwdkhqQU5pRlR6eDVxZ0tqM21ndXlWckNvdE5OQkZDcFdPUDJMLWxwS2hVOHdFVzh2XzByOE9nSVNhcl9nbWxnNzd0eG0yb0F2WUlTSlRZZHA3al9ZODJMUQ?oc=5",
         "source": "South China Morning Post",
-        "timestamp": 1796360417
+        "timestamp": 1796391016
       },
       {
-        "title": "China’s AI labs can’t agree on what safety means - The Strategist | ASPI's analysis and commentary site",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYWExVFV2LTVyZXMxOThYa1VnOUxuVVF4NUk2bFVwOFRWSVo0MlF1emVqR2FGQkRkV085ejlyaXdEQXBvRkp6Q0hmTXFldFh0V3NIbVNnZldfWktnekZaTVBoQ09zckR0Y1E1VEE3ZE9DNjdtSmNSTWF5aGF0WE1Iejh4c00tZnZ4?oc=5",
-        "source": "The Strategist | ASPI's analysis and commentary site",
-        "timestamp": 1796359435
+        "title": "Letters: Does the Nvidia scandal put the spotlight on an AI war the U.S. is already losing to China? - San Francisco Chronicle",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbmFmWnpqYklkYmJvdXQxamZNTTVCQXp3RkpIQWVfbTdVbUFvZTlRQTB4YjhPYlh1bjFLMkJ6bHB2aGswUkdMMW52aF9oVTI2MWZjWDNLWDl1S2xMcGpfalZ4bm80WWE0dUw4VVozZzk1MkNuYjhDZFBoWGJ5VnJyWWxKSVR1WU5kSHFzVDlMbndhTW9RdlRNdy15ZVNmdw?oc=5",
+        "source": "San Francisco Chronicle",
+        "timestamp": 1796386329
       },
       {
-        "title": "Fact Check Team: Nvidia CEO Jensen Huang faces questions over China ties, AI chip sales - KATU",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTTRHVlFId0tpYmV5MkU5dHEwSl8tQm9vU3ZlVXZZbk5HTUNPcldpX3loZExoMXpYLXptWFF2YnZKVlhONzQtb2pmcGF5c2xMUzN0MUdMd21TdEFxWGVyMTZwdkZQWG0tYVdyak5hTmpwMHBSR2QyT1E3UjVSRFI2ZXZzaU9DbzZJTmN4OExyM2dMLVMxMTZfQzZ4VHhzcWJlMk1NN3I5aDNTUHJzZ0N6STJ4UlhyVnJSV0QteDNjT3JMUmlJNEF6RGFkbU5EV2tzOXh5UDgxV3FkQzk1aVE?oc=5",
-        "source": "KATU",
-        "timestamp": 1796358067
+        "title": "China’s AI industry may be helping to destabilise Western economies - The Conversation",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVG81N1NYZC15a1RCVm8wZjBpZTM1c2VqWld0dmVWVUhfY3JidG1RdGZUbTU3M3oxUlB3TzlWcWNHSGlOMV9WQ0h1UTRfaDAzVEtnZHFvblYwVzVSa295SktrYXl2dHg1YkcxTGx3U3ZDUHFMM0hFb2Fac1U3X0gzaUo0V1RjaWdVVzZRcFFIUkhoYWdPaXcwLXhqcVplQlBvV1pz?oc=5",
+        "source": "The Conversation",
+        "timestamp": 1796381746
       },
       {
-        "title": "AI chips export controls: What are they and did Nvidia’s Jensen Huang violate the rules? - WRAL",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObk9JNjI0NjY5VE9pVDUtVUM4aGNMM1ZoZDlrTHlPdW9EM1VEVnZuMm5hcGNYcXRUaHhzYkdKN011ZzdPMV9sMjdmdmVPTEZDS2NNSGotZjZ1NEZiRk9hNW9zcE50bXdHcmcycEpZY2diVy1MeEM3UEZ3WXJob3YyLUl6U2NkdzFKMmRiQ1dLemY?oc=5",
-        "source": "WRAL",
-        "timestamp": 1796352053
-      },
-      {
-        "title": "China's central bank to assess AI impact, keep policy supportive - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENLOWRXU1NkRUpHZGxDUjF3Qi11V25SeVljd0pFVS0xdVBocnZwaWpRcnNZMVRRZkRKekh4eGlPTmVUY0JncENKRG5xZnE0X2VQR2QzbXJSR29fbldybmhPTTl3eGFqR3p6SkRIWjhEUmVsdFZTcy12RTBDb1p6TnByX2Rmbl9pRElKZDUtZjFBM0RPblA4dkxiRnZuTXZ1TzdQeW9pbVktVVIwUnVySlRuLUNxbDd3Q1Rkdm5R?oc=5",
-        "source": "Reuters",
-        "timestamp": 1796348659
-      },
-      {
-        "title": "From stand-up to virtual singers, AI is reshaping entertainment in China - Bozeman Daily Chronicle",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPT3c2dGkxQTQ3eFZSelprbHJXOUpzYkF1MkY0aEFLUnpubTNoVGdKWlBZT1RhZk9YeGVfNnpGYkdFTko2QzVvYl94MEhqUDd3WTBfelJ1czlJU2ZsUmRHMUhmLW5ZUTVBeWlOaHVnWUp1Mm5xeWhtVTlHSjZQZGc3WlRCaDFIXzVicmVJdHhQQ0VxSWtuTVdsVHpHY0ltVlRxcG53TS1DM1dZMFVwWlp4anAxRnExQmQ5SmJ1alBDYXgxOVRrQjBjMkg0MXItRGpRUGxzX2ZxWUpKaGdoQnAzeXhGRXFYRW82X0I2RkpRZU1Wa2pWNGM2QkhfRVFadmd2bzFN?oc=5",
-        "source": "Bozeman Daily Chronicle",
-        "timestamp": 1796346006
-      },
-      {
-        "title": "From stand-up to virtual singers, AI is reshaping entertainment in China - The Killeen Daily Herald",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVzllbFRURS1rSVRTYTEtTlUzOGhVMjVzUGlIaFpiY2FmRVU5T0tZY2ZzOElNR0VNa1NzTDZ0RjdwZVhuSDkyY190X2FWU29taEQxUTdGaHVEN3RnM2h4a3kzdXl0dVp3Nm9wQi1BUDBjZVZ3ZE9OYWxGQU0wUWJhY3AwY2JkdGFpcWRiVTFGTVo1S2wzb0RQU3BWb3ZKVEFBREJJYnRqZlNLUW9hNVoyVmR6VlUxT2FHRnBQWko0VXltRTgzQUV0dUplZUpQMVdwVWZXMzNwRFBpaFFiOU9qSGFHeEdoQQ?oc=5",
-        "source": "The Killeen Daily Herald",
-        "timestamp": 1796346006
+        "title": "From stand-up to virtual singers, AI is reshaping entertainment in China - ABC News - Breaking News, Latest News and Videos",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaVU2RUVrai1vdmZOOG1xODdub2tSVFNEQXZhU0hudUUwME9Ib01URk1EZS05TEU0N3YtX3R6UUxuNXZteWZUY2NkRDBESWpNV1RLS1NyVlh1dENmcTc2WmZzdGFTRGpXYmJEZ2YtZ21xNGxwckhQQkY2MGZZSTBDemNYTWE1dGR1X0dLOEIydlBLelFwOXRjZmhjUTJsWFg5UGtiYmE0aTXSAa4BQVVfeXFMTkJCVEs4UkhteWl2Ml9RcXdlNFdfaF9icThhQUxJWk9SbFY3T2dDVFVJeFpHcnVjWjRCTFo1b0tQbXlnVHdJWFRTLTN5YV9FQ3pZTUFwM3FyM0ptdUVWYlN5R2g5VVVMc2k5c2RSQkszYzctSktEMlVqZV9BbU1XMDN5el9GcmJ1MFlCWFJIQ1Y3RVlYY0tSUXNwZ3JhU0pkQkZNa0xZQjJPRllyMlNn?oc=5",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "timestamp": 1796370129
       },
       {
         "title": "Congress Moves Closer to Adopting Tougher China AI Chip Curbs - Bloomberg.com",
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObHF0LVBzY0NUZGlXVTQyS3g0TS03UzE5bFdFNmdmSnRlZjZjRTg2NG9DUEtqZUR5SjR0U3BpNmUybzFqcTdrOWRBblItUUV1eEEySEtNV0t5a2MybmtRcWdDc1ZyR1RteGpyZlIzdk9sNk1aUVZMRURPOHdzeElmX0cwRlFxUG1Ic2ZuNVdpaGhaVVVmdjJXSkd2UG1XeElPX21QTjdsNm9vLWdJeldsNDRR?oc=5",
         "source": "Bloomberg.com",
         "timestamp": 1796345700
-      },
-      {
-        "title": "Indiana Sen. Jim Banks presses Nvidia CEO over AI chips, China and Iran - WPTA | 21Alive | Fort Wayne, IN",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc0MzUXJBbUY0cEJvYXZicnBPMzFTTjBxNzJmZ1VzeDFhOTF3aFV1VWNFY0N3ZkVhN0pJQ09NZ1VyMnZKZ0l1SmJNOXRWYTFIbmtpWGp4Ny1JOUNTRHlSRWpsQTdJY1FpaXM5cnV5SjNMOXVGQ3VvYW9HclZWS3kzZXRaZ3oyWHNLT0doZUhQYldkMi1nQXBqZmF4VTZtUWRjaVRFeUJzUlU?oc=5",
-        "source": "WPTA | 21Alive | Fort Wayne, IN",
-        "timestamp": 1796344500
-      },
-      {
-        "title": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time - The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QVWpRUTF1Yk5rSk9Md2FhRmR4d2g3QVBpRnZMb05ycnR6TFMzOFhHOWhHVk55SmdiQ1l2MzlkV2U4Y2FXWHNWalZuZHFlVzIwNXQ0TFA4VkY1bnJidGpKRDhDS3d3MTRwVHVDZFp3NV9sTFFhMTBkUGZhbkpmQQ?oc=5",
-        "source": "The New York Times",
-        "timestamp": 1796333126
-      },
-      {
-        "title": "Chinese AI models help find encryption flaws as global security fears mount - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjc0MmRaTGdnTW1LTDVHWWxvQUdxcml5Q1lUV25RV19PMnF4aHdxZ1dpbXFpQTNvMGYxOHhBeFAyYjlfU3d0ZnZIY1poR0JDSmE3dFV3b1BMY1g4ZzdET1VGMGVURzE2XzdMN21ENDJJbkhQV3I1b2NhcWk4SnY3V053RW1HRURVNDhuTElRVUk0b0Z1Wms3Tzh5Q3RqZXdnN244T1I0OVRoeHBJUjN2MFhNVGFzRFFnLTFZOFdSYlFQLXc?oc=5",
-        "source": "Reuters",
-        "timestamp": 1796317320
       }
     ],
     "all": [
       {
-        "title": "The AI opportunity for the euro area and the ECB - European Central Bank",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNnZiQjEtdHF2eHk4bm9Wa2FZeHhDVWtkZm42RXFWVTJ0UkRlQTdlczdlNHN5aU5vU3JzRkNwOFc5NHpTa1RlUmxvZS1qcFpvNGpJSmJSVXdoeTVzUXBmMWgwT2V3SVN4cXVYeUxpMDVfSmZXdHRick12b2lVaU02QmhxMU51aXdMSUE?oc=5",
-        "source": "European Central Bank",
-        "timestamp": 1796372132
+        "title": "An antitrust exemption for major AI companies? Rep. Lynch says he's open to the idea. - WGBH",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVXoxY3BYT1FkVEdnR3lEMElGN1ZPODB3cVJyX0h0MzNoTXVNZEI4VnlDb3QtVUxQQ2lKNExtUm9pT3ktTFFNekVqTXNKVm90dm9pZ0lTNHNQam92QnBNYXhjTVdLeU5tUGV0RVk2N0NLb3diWFpkNXFlejlWVmtsMGNwYXg3aE9VRnZ5YkRvVTZScTZzWENYR2dOYXE0UGRNSjhNVk1YZVlVcDJ0NXNnenVXdXlkR1VOcDlDanotN1UwZw?oc=5",
+        "source": "WGBH",
+        "timestamp": 1796404181
       },
       {
-        "title": "FoodMarble Secures $8.9M Series A to Build AI into Its At-Home Gut Health Breath Tests - AI Insider",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX0J3cER3dUFTNWZ2VzNrTWtlQng3QjhScEt5M1Vob1BZc3VuNHV0U3M2LUxSNnhMWDdpTDk0VDA3YlFoeGZCYTE5OWU4SjljbFJLYmwwQVVzWFM2Uk9mSXlyNnZiVWRaTl9kMUNzSW1MdEtySlhQU0YzQkVpcEJpWHN1UFg3VENQN1o3MEg1TXQxdHlFZlJCaUU0eTdmZ0pMclNfVUVKNnBxWlYycWNKbktLSWF5cnVMUlJSRWlRM28?oc=5",
-        "source": "AI Insider",
-        "timestamp": 1796372040
+        "title": "What a fireplace screen taught me about artificial intelligence - McKnight's Long-Term Care News",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3MwY2RfbUZhWEJyZ3Atc3FDM2hCdWFHNmNVcGt1eDY2ekZWU19mYWVlam1BRWRiNGZqcG8ydU5taU8xNlNIM2VXSkVMdm0tTWJONmhvSVNXMWtSaXlrZTZuU21ranF6b1p1YXB6YVBFbU9CVG1TeXVOQUljem50R0NwZmRKRUF3ZjVRZE4wbkd5eVR6M1ZTXzJScWdvV0t3QlZfaEpwNDlxVW9qMWVn?oc=5",
+        "source": "McKnight's Long-Term Care News",
+        "timestamp": 1796404025
       },
       {
-        "title": "Fear AI could break encryption sends investors chasing quantum-safe assets - Reuters",
+        "title": "Cloud Security Alliance: Pre-approve containment rights for defensive AI agents - AI News",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN2N6Uk1qRGdBaFpvczh3U1hHRW9Ra2Nwb091WWZ2NEpLaS0xaEJUdUczQUlhbEtKU0hKLWw1T2dma1Bid0ZXOVFGNTVNZDBRU0pRQ0U0YlE5dW1UX21BYWxKMU84azZOajlsWVlnRWtjU0NBZkdEZ3J3NEdvT2lrai1uUnNKUzlyWi1UNlJFTnY0ZEtJQVRjY25yLWJoMFdkY2FqR3Fnb3U5SXNiVUxNMlNkY010aHZ6bU44RktGNlRyVERGNWRB?oc=5",
+        "source": "AI News",
+        "timestamp": 1796403748
+      },
+      {
+        "title": "Agentic AI Hits Production at 74% of Enterprises, and 42% See Headcount Cuts Ahead - BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xZl9YTVhrVjJYVXhmSlNXaTJFN2NWNkZXV2FtdlNMQllFV19sQmVMRDJIUEd0cnQ4T1NYLTlqYTZlcGs2TjlhZkdiemw5ckJOQVZVTkdXOFJCcVBaQmsyVWFRRDY5UzRydHNkcmRiY1h2ck5xZ3c?oc=5",
+        "source": "BigGo Finance",
+        "timestamp": 1796403300
+      },
+      {
+        "title": "R Systems appoints Vikas Basra as Chief AI Officer - IT Brief Australia",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdm0zbTY5LWxINjg2bGM1b1RtbDEwZEtlNDVHTnJTYXNQX0J2d1RjeGZDb0lBSkZTM3hmWUZoQ0xwcnQtOWR0Z0xpRkY3eFNmNDRpTnZDNEFJazNqQ0RwQ29MUUpXTDZnb21uUkh6TmI0T01NQnpkcEs0YXd0NU9iWThyVmhmQQ?oc=5",
+        "source": "IT Brief Australia",
+        "timestamp": 1796402700
+      },
+      {
+        "title": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027 - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdklwUU11WDRaMlJFUFN0eFpJdWZFUnhyc2laWmJXOVdoUjA3ejh1a3plc19VbTNReHRwR0ZVM2lnaHJ1U0ZtZ0duTXFYb24yY1ZnZDN2MjVuMC1kTE9Idm83UjRCN0dLLWdWcUpQUUFtcjE5ejdtU1NOclRKeDA0VGtkTl9ZYUtwcGtPRmpBeDc0Z0JINmtqckloMHJoQQ?oc=5",
+        "source": "Yahoo Finance",
+        "timestamp": 1796401203
+      },
+      {
+        "title": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait. - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbk9kY2VzbjY2WXJOaDBtNHppVmgwalMtR0ZKR3F1UkN4ZmlSajk5dUFCakYyeEFxcXR1bTBlSXA2ZkNQcERmbGdhRlhwdldhWlFUVTBwUUFDOTlBWHJvUlBRc0dBbEIxSHRfX3JsOVJOa24tbTdXczIxOFktLTR6SGhMNmRtRnI0Ym5pOFNNSHlaQQ?oc=5",
+        "source": "The New York Times",
+        "timestamp": 1796401082
+      },
+      {
+        "title": "A view from DC: Everyone is talking about recursive self-improvement - IAPP",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaUhQWVh0ZHZybGVGMmV5X0V6Z1FqN3hzSW9sU2w0MllJM2xPTGxPSGRBWlJWTVhsSzBITHo4Mzc4M3Z0UFVubHQyZ3hkMEVMVmpVLXo1OUNXbDAzT1pnZlRaanozVE9vczZiV28zdXZ0ZVZ4a01KSjhHcWRFdDVuSnZvY3YwM0NubzYtNHEtN19WcGJpN2c?oc=5",
+        "source": "IAPP",
+        "timestamp": 1796400851
+      },
+      {
+        "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXRuTjZ3WXdKMGs5YlZVQkFZQnA3RExQRjFvT0FOSEFrT3V6dFE0MVJkT1VpQkpoWkFWOUNXMEt5RWZyMlpieDdBWFFVbF9haFp1SDJ0TUdRZV9QdmY4WDdHRk1HeFdDeW9yNi1CQy16UTZZcXlfVmtGclVVY0pDU05pcEN1c2hGaGY3R3ZqU081WHpodWxJ?oc=5",
+        "source": "The Guardian",
+        "timestamp": 1796400180
+      },
+      {
+        "title": "AI training corpus grows to 6.5bn tokens: ministry - Taipei Times",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aTWxUWDNlc2h3TTJ1Q0JXZFdTamY3eU9td284dEtua1hwaVpNSGgzSVBiVGpkUmowVkMtMEdfNFMxeVZTSjVkY0xXRTh3RFZTZXBDQ1NFQTBkeG5zNjJlb2ViNlg5OHV3ZUlJT0d0RTRZY0QtOWx4aVhB?oc=5",
+        "source": "Taipei Times",
+        "timestamp": 1796400000
+      },
+      {
+        "title": "Fetch.AI Opens ASI:One API to Developers With Access to 3 Million Agents - Cryptonews.net",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Ba2ZkdlJTMXB1anlMZ2I3NWhXeDBWbERJT01IeHRfeGNXNzFLYVN2S3FPU1JvT0pBaXJVR2FaUHVlaGIyREt1UnlhUmNfTHpJWVprc2xtZDREQQ?oc=5",
+        "source": "Cryptonews.net",
+        "timestamp": 1796399929
+      },
+      {
+        "title": "House to Examine U.S. Readiness for AI-Driven Encryption Threats - Legis1",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FTHdSVXhMcjFBdEhiUkxEUUhGcjFsd3FlWUY2X0tzb25VY3JZSlRaVHl2QnN6MmdLQmE5Z3dIWW9KRjFaQ05VSEdlbGx4b25nQ1lhUWNDcFcwVExXbHNxcUVXN1BfdS1ncXFJNG1iQWhFYnlYWGgtVzBR?oc=5",
+        "source": "Legis1",
+        "timestamp": 1796399780
+      },
+      {
+        "title": "A decades-old math problem solved with AI - Penn Today",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObFJ4eS1pbEpZcE92Q05sWDRhT3BuR2FyQ0k0em9adnBVMmFvc1VGRE1kNUp2dTRKNW1FLXdsN2U1RlJNODFPUGxtUDdWWFdKb3BhendTaXVkT2ljTWJlbzJUYnFoLU1qQ1FDV0hPWVZacVFheFZFX3o0dEVLb194Z0hn?oc=5",
+        "source": "Penn Today",
+        "timestamp": 1796399251
+      },
+      {
+        "title": "US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVFJfU2JkaDFtV1VCdnFSNjdKTDYya2VhNzRWN1VWYUdoNGpZYVJ2Vmcwc08wNDFrQWl5MFdPQlQ0b0NKNHNLdjQ2ZTRHdGIzbkp1a0Mycl9OT1dvdElOTVUtWV9WYlF6RVU1dkJ4d09IaU4zNnpXUnp4WVF3T09VSW5oSEZuN3d2Y19UdXphUml4dVpqMXBxdmVyMFN4T1NjWXJwY2k5UGtPZjRqbTdxRGdQckpMMkdY?oc=5",
+        "source": "AP News",
+        "timestamp": 1796399160
+      },
+      {
+        "title": "Snowflake Commits Billions to Azure in Expanded Microsoft AI Partnership - HPCwire",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmI4M1R6b2E0WlpwVXM5U3ZvM1h5N3RjSHJaQ1ZtWHJkOGVQVW85VnhnOFpkLVU5TTNZNjlTSEhMY2lQRHRGUDgxck1EVXRBT2duMmhkSHV6c0FzX2dTVWpMYk5SZEZoUEFOTWJFZlg2STZQTGJKNFNwaGlEY3hpZE10NzNHdEYzMVJQZlVRN1lBWjlnSzJmTkxvQzJDNFBMYjhYaV9sWTFWR1pEaXhvemZaMWpzbzRNVXFGRkhtaw?oc=5",
+        "source": "HPCwire",
+        "timestamp": 1796399064
+      },
+      {
+        "title": "Trump Heads to Arizona to Highlight Jobs Tied to AI Boom After a Week of Bruising Nvidia Headlines - The Well News",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUlgyRVNubTVIalY0akhtb1p6UUhwVTZnTEFMWjZKM25QZzRvTGVnTm83dTl3WXVXSVoxMEZaOFBqekJXX3BaTEVlQXEzM1ZJa2ZrNlZuSXJuVlJ0enIxSEQ5REFkdGpPRndXTEc3ZnNGRlI1TXdRT3BTVll6SC01QmVhaGlXZDF5MnVHbE44ZTJMczFscXptcGt6WGdOaTdrd1pubG1GNWxoYlNnZTI3cFJlUEp5cUlackhmNzU1andXZjR6QkVUVVNPWVktY2tpSEJubTIxdEVyU1JXbFVJb2FWZFpxLWVG?oc=5",
+        "source": "The Well News",
+        "timestamp": 1796398977
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang Faces Bipartisan Scrutiny Over AI Chip Exports to China - WJR-AM",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3NJZlBVNUtPR1ExcDZUVVVOOUo0aldzckN3aUVsZ09vQkI3Z2pOdko0SFhwVmNJYUwyTXhIZGFBYUVQOWN2clE4QTdtYjczdjFyeDhtbnFYcHlBMGc0MzlNQ09BV1hZZWdiM2drVHpmR3E1aFh1OWN3VktMd3Z3UFV6Yk5qYm1nTXo3dnB3SlBZODhJam0tS1RYOG5HSG01ZjVQdVJESDRkOXc5V0NqbA?oc=5",
+        "source": "WJR-AM",
+        "timestamp": 1796398814
+      },
+      {
+        "title": "Ro Khanna Calls for AI Regulation and Taxation to Protect American Jobs - INDIA New England News",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0lQREVZLS1nNlBXNnhYY0o3bW5nT2RnaW1mM1BITnNTWFQ4R2ZndlRhQTlIU0tQbEg3WEVNTHpha2p5eTQ0c09KTnFValZ3TXhvejgzS3NUVFRSblVwSng3T1kwSnN3cFNxNklDRXhpalBHNXR1SmliV3dDM0x3RlNsTTJwN3hWMWdmYjFvWXplMUhjOFpSMkpQS0w4YWNKVVE?oc=5",
+        "source": "INDIA New England News",
+        "timestamp": 1796398297
+      },
+      {
+        "title": "Jensen Huang scandal puts US-China AI relations in focus - NBC Bay Area",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd1JoTUR0ZzZhRFhsQUhVYkkwS2xOX0dPblg1dmRVMmdVQjZMQ2xSdjFTazc1dGNZRDRFVTR0VG9WdXU4bkM1MmVVcVVocVdOWVVpRE5TUzR6OWRRbDhnbHNieXhxN2NZUjZhRjNLdUZ2V1ZZa1dwMGFiN3pjaWp0TEJobGd2VU1nY1k3WmxtenVEX0nSAZsBQVVfeXFMTUpoU0FjOFoyb0hCREpIWjlRXzU5Tjk2VUdPRFI1T0lHX3BMNktiemM0SFphMWltM1k4eF9lQzlueXpLV2hIT2dfX0Z5cGhNeFZhZHdSQTNDc2oyaGU2ZXk2Sy1ZdU1PVkpCZ21fYVlWcElJd1BSUC1sOFJ5MV9Nek1INkF1eG5waFBZOExja0VhS3BWdzktWjlqVlk?oc=5",
+        "source": "NBC Bay Area",
+        "timestamp": 1796397993
+      },
+      {
+        "title": "Can AI replace the crowd for ideas? Research finds human experience still matters - Tech Xplore",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lVjRnY3V6LVVkNkJoTWJ0VFh4RnpySHhTYkltd2xlQVowMnZNUEJ6dEFqN3RtdDVzODFiOG1VdXJCSDFIcG1ReXNUcU44Z00xNW1wRVUwRk96QVZvYkk2U3YtSGdmOHVEUUY2NkFB?oc=5",
+        "source": "Tech Xplore",
+        "timestamp": 1796397601
+      },
+      {
+        "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall - Investor's Business Daily",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5",
+        "source": "Investor's Business Daily",
+        "timestamp": 1796397540
+      },
+      {
+        "title": "Gaurav Munjal’s AI startup Magic reportedly raises $11 million, led by Peak XV - Superpower Daily",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVGl0T3U4dVk0Y3o2SDZhYTNvY0drOXFDaU0tRlU0OWVNNm5LNDN1N295X1BqZkFRVW1fY1d4WVdIQzQ5a2Rxb3pEUU5tZE1QelEyNkJzUUs2RjllNGEyNjYtbXFNMmZqUkFIT3p1eEFhMFJvOU1uOE9MbFVVY0I0RkhtY2ZuYnZrLTdjdF9pU05kcmdmOXJPYXlzTTNtc2JNU29oQmJJZF8wQUtXVkZJ?oc=5",
+        "source": "Superpower Daily",
+        "timestamp": 1796397502
+      },
+      {
+        "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Reuters",
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
         "source": "Reuters",
-        "timestamp": 1796371882
+        "timestamp": 1796397347
       },
       {
-        "title": "Senators Accuse Jensen Huang of Misleading Congress on AI Chip Smuggling to China During Second Grueling Hearing - AI Insider",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU1hUSU9qN2U3aWxaOW1ITWFjdV9zcVd3WnpnVU54VkprODlqWUZGNUVyUmIzRmFhc09YUHVWS0lQRXRncUw3QjhINWdRTzdTR2MtT3hlczFTR3VZU1NkZnByWVNwc1dPZU0zMnJRRm00c092M2l3WklkSk5KMGVtallfdEl1dnNBUWZqR3QtaDJTQ0N3ejJHRE5Ra1R0SElBekI5VmpaeDVQdHVHa2EwVDVacVFmNm1FbTJMMElZUGR3d190RTg5TDY1NXV1aDhaU01ialZjaEZYa1ZuQnQ2NFVGd0w?oc=5",
+        "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’ - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXVCc1VUZEw2eWJabDhxaXMySmRhckExVTBvYm5SZ0MyR2FMcl9wdHJTeWRySVI5LTFOOUp4R3BlSExhdnNFbWxmem02bHJUUlpxWG1FUF9TVGlMOHpBd04wTU1YNTdGSGc5YkxwaXJOWHhyMkR1cnpjMFdGMGFQWE9vX2ZLV1E2eThHTFpkb1NxYVF0cDVuTzZlMmxHel84RmM2TGRzMA?oc=5",
+        "source": "The Guardian",
+        "timestamp": 1796396880
+      },
+      {
+        "title": "My open letter to Congress about AI | Bill Gates - Gates Notes",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmJIWHdlMnI2Q29VT2paLW83NC1fWVdSeHhwQlp2MWltcnM1YWZ3U3NqUTJvSjlmTlY5QWRMTXN4SGxqOS1OVi1RVU8yd3pLbWVqLXZKMHJPVURrZWx6dUJzc0EyQmk5TjQxNEJyeGQ3MWt0SkJfZnRKaHp0a0tuS0lOaFVxTzJF?oc=5",
+        "source": "Gates Notes",
+        "timestamp": 1796396600
+      },
+      {
+        "title": "The strongest AI bills yet - Transformer | Substack",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLTk4SGt0X0JZSjg4cVBlbFRMWUltcWFNbExneG40U3hFY0czLVhrbk91b0lCM2MyWEVHbVBQbEctbUZZT3lwV1hZUkgzaWY3c0FUMVphRFY2ZC1nZ0NDVW5CbG9STnNBUzd5QXVGX3U5a1V0aFZrZkVINU5kWFhia3IybjEtemdsYnBGRU0tVlpTWl9n?oc=5",
+        "source": "Transformer | Substack",
+        "timestamp": 1796396534
+      },
+      {
+        "title": "DCF Poll: Beyond NVIDIA, Where Would You Place Your Next AI Bet? - Data Center Frontier",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZXAxN29BS1h1M1R0Qm4wODZKQ3hkaXBfMS13bGlOUFVSYzkxY25BbENwZGtWQjk0bmhKZnluNlhzcTFHZzNkRXFLUTdsOVJkVFlpZWhXOUwzVXhvZWR3UmRJczMxRXlqZ3U1am9nMlpPVUZEMjJtSHp0WmRLSzBjSWFhRzNiZWd5RmhEdTV0X21SYUdUM1VaUk12Ym9IVVVKa3Y0SUktbHZmb2FudnVsdFJ0MUg4TmFDOGVZSnZMMTU4MUlFaUVN?oc=5",
+        "source": "Data Center Frontier",
+        "timestamp": 1796396442
+      },
+      {
+        "title": "Bitcoin Is Pushed Near a ‘Death Cross’ Amid AI Security Fears - Barron's",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBob29INzNFWnZQUml6X0YwUnNxNmtsMUdVOHdmLVYwR1ZHODN4aXByZV9ZOFpGcTBSWWhTQlNuZHNuSnhILU02MUhNTVZpRTJLemJnYmNYOEU5ZFFUV1VLUHBWdGRLQmxQS2k4Xy03aW0xaF9rN3d4bDBn?oc=5",
+        "source": "Barron's",
+        "timestamp": 1796396340
+      },
+      {
+        "title": "NSA warns quantum computing, AI capable of exploiting current encryption systems to access sensitive information - American Hospital Association",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZW9BNG9IdTZlYlk2YUpKa3hKZ3ZrbktBU3hHaWtkNmF1aGlEc3ZtUVo3MjMtY2didDB1b1RoS1o3bmtsNlhhMkdya2h6QVlQcXduNk1VZmpRV0U5SjI1NkRlQThKVnZKNTdNOGE0aTYzUjdGSEhpMUpuT2RjVXdGWTdVSFlEdE13amFFdGhvblV5X0p4b01kYnpGaktwWmJfRElpM0dVMzRHbVFFUU5BMllBSmptYXVFVnQ3cDJ2eXhiQm5ydGtIcVVsVTgtdnBMY0JGUw?oc=5",
+        "source": "American Hospital Association",
+        "timestamp": 1796396073
+      },
+      {
+        "title": "Global AI DevOps Market Analysis Report 2026-2030 | Capitalize on 22% Growth with AWS, Microsoft, Google, IBM, and Oracle - Supply Chain Digital",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyalAydklvS0d5VmRoekNBenNrYlZLWnV5dzJyU3FvM3NXRlJlVkJ3S2xlRF84c1JIMkpOUXRpZHhMWFVYbHNzM1hscGFrVUlJeDVkLWhuT0xuaV8ta1pyQnhn?oc=5",
+        "source": "Supply Chain Digital",
+        "timestamp": 1796395368
+      },
+      {
+        "title": "Slovenia's Sunrise Robotics Raises $40M in Series A Funding to Expand AI-Powered Factory Automation - AI Insider",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcVhENWdCY3ZXNmF6bG9sSTdKX2VsYnZ2NEZYSEJVTjdIbFpBd1JFdmhqcUkyWGJiaF9EbTFyTjExX0FUY2ktU0VadHJGdHFJSVBIZTFGcEU0eS1FQmlmZVV0dFp6ZzIwTDZtUnlHdkdaSVJCNEQ2czMxZGtYM2ZIRkRld2ZYU0xpLTM1MUR6MjVJc1VFLWI3c1dFZFRtUkNOWEp0NUNJTk8wa0E2ZjMxRVlvVmZpMHBQZ1lTVVdSWVJIci1LeE9nNkgwZHZHUDNR?oc=5",
         "source": "AI Insider",
-        "timestamp": 1796371536
+        "timestamp": 1796395176
       },
       {
-        "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
-        "source": "Bloomberg.com",
-        "timestamp": 1796371441
+        "title": "UN chief urges talks on global AI safety framework, warns of historic shift in power - Welcome to the United Nations",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUWtzY0dKMDdscjBNZGxhTWpyLUdsZWJpUjRZSUhUa2hJTVozNXl2NldjRUcyUGZzVTdNcXd6WWFWQ1pBNWNCMmVydkZ0YmNkZTdORWpLaUdLZGo4REJuVnd0ZWFYeV9SSzF1WWcxSWN5bERRZHNjdjRpX1JEdnRkVE8ybUk5SE9PWE1jY1lvcVh0ZEQ0QjlkX1JzdWVaYlVTTkh5WWYwamh6YlRMV1E?oc=5",
+        "source": "Welcome to the United Nations",
+        "timestamp": 1796395026
       },
       {
-        "title": "Bill Gates says AI should be next Congress’ ‘highest priority’ - Politico",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPNGJtMWwzcU1GUW5rU3NGRWR4YW5OTkhnRzhubDIzYW9tNGIxRGZZcWpHcE1FVENGZzNESjJxNU1ZX0c0SFNwOWxuMnNKQTRiclkyRTZKbFBzS3FpRElGa3pRZnRIMWhaM2VqRjBwT0g5ZTJFc3RHOWVnb3c?oc=5",
-        "source": "Politico",
-        "timestamp": 1796371260
+        "title": "Jensen Huang is ‘Too Big to Fail;’ What About the Rest of the AI Industry? - Public Seminar",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PMHVJWktlZTdfS2djSG0xMWo0N0c2Y1RuUXRwTk1EVlRYSXJUR1FETlJQQ1ZmLUN5bkV4WGJhcG0xQkE4NFlXOUNKNG9OUmdzYXE5WGVKcFZoT2hwbHV1Z0d1YzdSZzhmVHJZ?oc=5",
+        "source": "Public Seminar",
+        "timestamp": 1796394600
       },
       {
-        "title": "Universities Urged to Upgrade Cybersecurity in Face of AI Threat - Inside Higher Ed",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ01sN0hlX0RGZ3VYM3gtUm9GYVpWalIwMXpENXh4WHFNcGZQakJkaG1wQjhnakttenhfZVhfLVNxczRkMVpZTWJaaUcySTZBSFlha0w5d3UxcmhoMzBzOVFzLTdlb3I2YlJBemJzMi1lWkdXS253U1lhdDd3MDFYcV9sdl9lTDU0VXBEeE5QQjFkZ2tXM3JJOWk5VUQ0a2Q0dG9CT0xfaUgzUktNS21YTXNXb3pudTN1T0NnMTA5dzk1U1ZCYmc?oc=5",
-        "source": "Inside Higher Ed",
-        "timestamp": 1796371200
+        "title": "KROMA: How a Hackathon Team Built Color-Blind Shopping on YouCam API - www.perfectcorp.com",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOGVENmVrRUVxeWVHYXpNZFBqRmc2X1lkUlRfRDFLcWxBUGNUWURnY1hhWjdJcUZNRjNydUt6NkFydnIzMHlzRF9hZXhXaXJHNGRseGdVSTBfVDNKX25hdWxuYW90aFRiUzB4dlpqRXAwNXpKZDBCcnBoUUY1d1dqSXRPcWlaM3RLb0lxRnNTbExRRnBJY3c?oc=5",
+        "source": "www.perfectcorp.com",
+        "timestamp": 1796394359
       },
       {
-        "title": "From renting out computing power to planning the external sale of chips, Amazon’s (AMZN.US) AI ambitions are striking directly at NVIDIA’s core! SemiAnalysis breaks down the dual-track strategy for AI training and low-latency inference. - Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWmR3R3FsTDNzSndma20zdFE1X0xudjk0UVBOYzlnU3h2Qk9UUGRhN3NiQWxJZGdmX1JvUnY0SFhPc0V4ZlBNNHVlcVdRaTgxaXhLZG5weFJnUGdXZmJ5dmd3YnBJa1M2bjZuc3pDVXF5aEJqVjB5Rzl5b1A1Ml9yd0hTcDlfMVNBU3hrb2FUOG5kSG1pVndGczY3SkFlZFVoWmtwNzdablZmUQ?oc=5",
-        "source": "Moomoo",
-        "timestamp": 1796370551
+        "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players - Check Point Research",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcktNX05xRDl5ZXVlU0xaTnRPTG9tdW5xYU9DLWlYUWJHNTZxVWp4TUhXN1pkOHRFYU9TOHY3ekFRQ2h2Mnc2ZUtGYVp0bjY2blpVUEkyOGN4bVRXV3dNNGtQal9Jd244NkYxaWcwSUN3ek5EZ0FrYWpGT2FpdFNUZnY0empvZ0xLYjJQSkp2QWpwc0pidXFST0Z3M1JQQkQ4Vkx2ODF0Q0FhZUV6YnUweXlpNERxNUtPdS1uUC1JbFc?oc=5",
+        "source": "Check Point Research",
+        "timestamp": 1796394175
       },
       {
-        "title": "Bitcoin hits two-year low over AI encryption fears - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11cHUyTVNrUjJLQ1N2c241LXZIZmFMSDBnR0NQd1lhc2s0UXZkanJ5Y0gzR1BDNHYteGdxVl9SMEtpemN1MFY2UkFybVotbUdsS2dNY1h1Z2l0aXc?oc=5",
-        "source": "BBC",
-        "timestamp": 1796370317
-      },
-      {
-        "title": "Indian Government Leads $27M Seed Round for Sovereign AI Startup Soket - AI Insider",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGM0SW9UT0ZPSTJlZTdqZTNWNmNRSWtmd2FDdUFYdHIwa0g2a2VhYU05VzRHbVlzemxEbDEwQjlVaU1QcDJVSXZhZkF2THVoWERIWVBWcmFpWUc4LXJZY3ZuelM1SkRic0RGOGVyd01UNEhWM3R2SWN0UVNDMGlpWG9TajNnUEtlT3hteEgzWTR4SFlDaVhSTm9sRGx3M2I2RExHRWNnWVBuRTg?oc=5",
-        "source": "AI Insider",
-        "timestamp": 1796370224
-      },
-      {
-        "title": "From cloud training to local inference: edge AI for healthcare and life sciences with OCI and MLflow - Oracle Blogs",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRDRzaE43QmNfNGxxTVhaNXNZTmVaaDVGWFREUzRtN3NCYzJkLXZPT2hSbnd3U0J4N3kxVmVMY3htUDl5V3A3d2UyMV9DZXU3M290ZWt5NGtNNEptQl92d0lQWUYzREp0SGFzSE5aVWhYTC1qeG9zclMtdjNxTUFBYXZwdWlkRnNYeFUwMXkwRQ?oc=5",
-        "source": "Oracle Blogs",
-        "timestamp": 1796369997
-      },
-      {
-        "title": "Global markets plunge due to new crypto security fears, AI profitability concerns - Anadolu Ajansı",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWWh2aDJnZ3ZfcElpakJ1T3lhY2FGVU9tRzdOaWNUVEJxbXFhZmZlQmEycEtxYy1VMFJHaUNCV25rVTlyQU9pRGM1cGQzZTdyTExzZ0twdGxOQmlTMmRIdDgydDNYYjhBeEg0TlprNDRoQkNEUHFlMDhrdjQxcWRNNWUySVJVQnBHc2dRMFF6c01NR0thQjRTTzlvNXFtUTFXUjFmUW9vQWtpT2JwWlhPb2FiR1FEVXNBbmZRbENB?oc=5",
-        "source": "Anadolu Ajansı",
-        "timestamp": 1796369599
-      },
-      {
-        "title": "Does AI help young workers learn—or just work faster? - Technology Org",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVHVmeHk5SkdPQXpVYTA0bEJtdE1OWGY0QlFhdDd5ZjJta3hZRjVNcndnc281UWtZa1VDSmlnWEVmTm40amU0YU1oWGN0b3VuUUl4RkZuZ29NZjVLSkVtdktLVW13SlVYSUhBRlByTjl5RllCVEJBd0lqZ0tiOUJkTmtlX3BGYmZ3Rm01UzlNM2hpVWV3bWc?oc=5",
-        "source": "Technology Org",
-        "timestamp": 1796369400
-      },
-      {
-        "title": "Choose to get smarter with AI tools - The Daily Texan",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vVWx3NTNFR2xpbTRpcjZMTVE3UlpBZm9RV2Ywbm8xc0pjUmRuQjNEeEJlMkNaUElQSmg0RER1NjZxdEpHZnVCeEJMWUpCOVFhdTMyWk5XcFFnQ2JHckpiRnRPM2k2c3ZrbGxhQTNKMlNwLWlYcEV2dlpuV2xGUQ?oc=5",
-        "source": "The Daily Texan",
-        "timestamp": 1796368710
-      },
-      {
-        "title": "On AI: Building itself? Soon? - Yale Daily News",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMbGtXWlFQZHZVZU1sMFlPeEttUi1QZUExaE1xQ2g4ZjM0Ml8xSWc4STFONTN0NFpvRG95emJ6dGQzNVF5Vng3b3RWa09ESEtwTmVNUjFkeXR2QkVxOWFkZDZyRWxqQ0pEY2lpUWdB?oc=5",
-        "source": "Yale Daily News",
-        "timestamp": 1796367974
-      },
-      {
-        "title": "An AI singularity - Yale Daily News",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQVmh6MDl4QUtUYW80RXRqX0JyTzNjWndtTzlLRllSR0FFZzM0Yk5qRGFFTC10aWZVbHA0UHJUYTc1VXBsT2dHc0hqVUNXcDR6MGs0N3h6TnIydVJWNEU3RTNR?oc=5",
-        "source": "Yale Daily News",
-        "timestamp": 1796367059
-      },
-      {
-        "title": "Bill Gates Warns Of Anthropic, OpenAI And Elon Musk's 'Unprecedented' Power - Forbes Middle East",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZEt1czlNS092VkJlNXZsa3YwTEtmYVVlellqRmg3c2pEcEtNVE81OHo3T0tRYm16YVNsM0pWNzNBbHFzaUZRZElpUlhjV2lJWU1QTHlkaXZJaGVQNjA3NFlXSDRBanRNU2c0cVFCZnBtd2NfNGdNN0xaVDJpRVhGankzcU51LXZLRUZFV21GZzB6akdRSXU1OVdfRmFwZ3ZVdDRxMzNmWXV3UEpxcXJlb0VkU0x4M2pSeDVvcVRzQkxzLVB4bHZaNmxQdnk?oc=5",
-        "source": "Forbes Middle East",
-        "timestamp": 1796366170
-      },
-      {
-        "title": "Startup Roundup: Ecosystem, Mergers, Acquisitions and Funding News this week - Local Samosa",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeThqUk1sVHdJUjhNRW5TVlZEZS1acm1mbWNUNlltNE1fS1VsdWlmMlRkZkpqakV3Y2x5T1VLUFBySDJneHc0RGdIV1YxUlh5TVZ0WUJYS1pvYS14OFF1T3NZYWRRYm92WFkwMWlEMkJQbG9od2NGdXpmNm9XSnF1UzVpc2k3VHRGWDVwaTRn0gGOAUFVX3lxTE95OGpSTWxUd0lSOE1FblNWVkRlLVpybWZtY1Q2WW00TV9LVWx1aWYyVGRmSmpqRXdjbHlPVUtQUHJIMmd4dzREZ0hXVjFSWHlNVnRZQlhLWm9hLXg4UXVPc1lhZFFib3ZYWTAxaUQyQlBsb2h3Y0Z1emY2b1dKcXVTNWlzaTdUdEZYNXBpNGc?oc=5",
-        "source": "Local Samosa",
-        "timestamp": 1796365288
-      },
-      {
-        "title": "Hanoi to honor global scientific breakthroughs at $4.5 million VinFuture Awards - Báo VietNamNet",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbldtYURsWWhWSHM5NGZJa2tPVlNlUjc2aGNIN1JCeHVTYThxNll5ZFhNYXJ4S01zQ3dvMmN4T3FzZ0o2bDBUWVhoZzg5OUtLTzZQbHdhTnJZUk1RZXQzMVktcnk5RFVxX0UxcG9qaDAyTV9uVmJmLV91MVJXbmljdjUwS1dJZWJYazRwNFdLSEpFRmVsMjM3ZXJLYjgwVkxfbkM0M1VqWU5YS2RFQS1QTnNsNExvaHM?oc=5",
-        "source": "Báo VietNamNet",
-        "timestamp": 1796365080
-      },
-      {
-        "title": "AI: AI’s Math Breakthroughs Knock on Encryption’s Door. AI-RTZ #1290 - AI: Reset to Zero",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tNC1Cb0hCU0VybTVtdkMxVTgzcjM4WG5WenF6R0N1Q2dHeDQzUjZMUjlfQ1l0ZnpGM1RpU2VoY0c1QmR6SWpDZ3JmUmk1UTFUd1NuRWM3QXg1cnBNc3Q0b0lZUHZZY0t3MkVpamp3VWNzWW9ycVRGVS1CWQ?oc=5",
-        "source": "AI: Reset to Zero",
-        "timestamp": 1796364170
-      },
-      {
-        "title": "Notebook from Paris: OECD Meetings on AI - Frankfurt Kurnit Klein + Selz",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZcWZwSm94TUYtN09wTWlKVGJISnJkeGNmTm5tckF6ZUlEMTd3SXg3VDFHT0N4cWZpR25EWWw1MnRlQmE2VlJQQllIMlk4ZlJ6OUVvdmZuTlQydklYVGxqN1BxOXMwdjNoN3hNTG9RemZDM3FzMEozZw?oc=5",
-        "source": "Frankfurt Kurnit Klein + Selz",
-        "timestamp": 1796363498
-      },
-      {
-        "title": "LTM opens Gemini Customer Experience Centre in Bengaluru to drive enterprise AI adoption - ET Enterprise AI",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOc2hKaU8wZUxFNXdNNVZvdlpaTWZ4VF9XRldETENIYnZtRERXU3RpWGJVWmJjbl9rcTJ4QnhSdkZSaTRqalA2ZWNiWkoyZWpCTFNmUlo2ekVnb2h1aUtpSlpHUktKeFE5OTRXUlVQZDlYWjlIaFV5bkdtRXBJTWN0SEFDek9yeHB3Mkc1enFmWnNoekpRa1VoNVMzZG5qNURqRngyZTFyWE9kS2dYV0Z1cldCN2hTcm1XZFJXeHQyZlg3SWZRX3owRTdTRVJjSlc3Vy02OGpjU2luaDNCOGdIWUYyY2RaRWV2aFExeDFlME9lb01w0gH6AUFVX3lxTFA4STlOTDQ3S0xGTG81ZkpoenB3UUloQVdvbDZnS0lEYkhRMjJ6aHFFNG0xQUwzcVF4YnUyeDhGRVQ5MHhFc1dLRmFuSkZXbVVUdi1hMzdLUV9BMUdIcUYycEpwNWhYQm9KTmoxWmdQaEpFS1FmZjF2MHJyWEI4Y0YwN0lGdFI0c3VBdVV0ZlQzVUI4bFJSUHYtODBNYkZIOFFqb1pmdmZGWTBjSXZxM3pzdVNiZXRpeXhJMHh5aDZBV0czTnl0d0JCOUhQWHhlUVRWRmlQaHM3VUM3ZUQzTmo5Rzl4OU9YNVRqb2NMMkNfZklfT2VrWjhwaUE?oc=5",
-        "source": "ET Enterprise AI",
-        "timestamp": 1796363368
-      },
-      {
-        "title": "Amazon CTO sees AI agents, brain-inspired computers and new medical breakthroughs reshaping technology - Capital FM Africa",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnNtV291Z01fOWdkN0hkZ0g1NW1fM21HRTd5cUxxbjZVeVk2dmtZVHpTd1FGejViMC01OHVWT2gxdElfb3h1UDRaamZJdEVSWVFlblR3ckFHTUp3Ui1CcmY1ejFvVmNRelFpR213bUR2LTdlNWw2cG9ER2l4dGt6UmFnNkk0c1BJUFZ4cVY4NjB3dW9haDFtaGhXRXJRei1ycmUyTWloWTRSaU1aZXhacjJmY3A2T2Y2YTZGSnNzZVhGSnhIaUE?oc=5",
-        "source": "Capital FM Africa",
-        "timestamp": 1796362326
-      },
-      {
-        "title": "AI can unlock cash tied up in operations to fund next wave of automation: McKinsey - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU1VhLTVMblhXcGM0aUt0MTNxTW9kMTFBTWVzWHBTazRCS1BkbEs2ZEFGYWJOR3dzaHpGamFkOFdodllOWGppRnpxa2JEcU00MjY3MGhHU3Rlc0FwLXRUMVlEVGRXUWJHWXFhWDJEcGdTd09NNUFDVHpOSS1VSlkwbDBQRHE2aGZOZTdtME5YTmd5Tm5ySzk1VkMyM2NPRGVaS2Nsb0FnOWZob09IS3MtWGhjX0ZPTXlQUzd1X21TTDA5VThvd0I4YmNZdENMdWJLU1ppWGJlb3hNd1pZYlFUMWlzTVd4VEJGVFJ0VThHeVZVSDRadnJZ0gH8AUFVX3lxTFBMQ0lKb1Y1b0JXeTRKUW1xeG5CTm1UckhRZVRnTk9QaEZKRC1mVDV4dHJ2TlpsRGFoS3gzb09YbGFQeWRXaHRKaFFIQjdUeVNxd2NjVzlCWkw2S0pRTGVVREtncmx2WFZQNjgyTk9lNlNVVnNNNHNpa3F1Mmdhc0IyMXJpVDBhNnREWEt1bXE5OVRPTXduNlNKWi1wSHNHcXdGc3ZQNGdTNEwzMnJkMWdvUmtnRG1yMU1KWVRFQWFQOWMzel9wRzBzSnJfUHFaR2I0RmQtWDFSdGliWW9rcGg4NGw3bVFVN0stMFlfbVNmS3FucEJnUXU0Q0ZYRQ?oc=5",
-        "source": "The Economic Times",
-        "timestamp": 1796362263
-      },
-      {
-        "title": "AI has ended the assumption that an obscure OT device is a safe one - Help Net Security",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUmEwV2JabnFic0JBMUU4THBvS1MtR21WWkRFQzg4eEc5US1IcGo0TzJ4VXlKMm5udkRjLTVzYl81S1NNdEQtM2pWVkJaWjhNelctRkQtc0N1SXpuWTVYZmZ6bWZXc0JqeGt3bkI1R2t5X1gtQl8zN0Y0M09xYzhjeE1iSUI?oc=5",
-        "source": "Help Net Security",
-        "timestamp": 1796362257
-      },
-      {
-        "title": "Good Governance Speeds Up AI Maturity - Boston Consulting Group",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSFNqOGFXbjczVlQ3eWpHOUJmdWlGUlRBdUdwd0ZBTU1hdUdGc3RYMU5LZG90bVFIVHFxWGM4c0tpUGNnLWRyTEs1RGgteFVWTElVZEd5Z1l1OWt3VHVfNFVlbzdMN3Y3N1ktVmUzZlZwUmVERllTYVZGamNXaE5xT1pJNA?oc=5",
-        "source": "Boston Consulting Group",
-        "timestamp": 1796361959
-      },
-      {
-        "title": "Funding Wrap: Astrobase, Ripik.ai, NeuralGarage raise fresh capital - ET Entrepreneur",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc1Y4OXQxVGFHak5JZU1oY21weHRtRkVOSkJiWXFDQVBnZ2ZLdlJlMm1mMUtZbG5lWFU0d01sUl9WTFBJaXBmWVI3RmRYaFNvcnZXSEhYdG5sTjFkWEU5djdVVUhXM3BnTWtTdGNubEN2YjFOOXRiQXUtUl81WE5zTVhnYWpLYlpCYXdQOEZhQjhQZWZEckZoOTZhN29NRmhpRTg1aTRxNHMxMEc3aUNJSHoyNUZKc0NQTDlXTlljVVdOY1c2Tm5PM3BRY1p6OG1Uenl30gHYAUFVX3lxTE9JSEEwMEtfbHFyZjMyc1B1OHZsNFVWaHp4dk5HTTJMLTNJdVpoYVVOeFBIMnFQbUNrZWJKVGFpV00tOWZIZGUwRm52bGFRZ3RGeWx0Q3Q0R2RVU0lYSXhsVzhGZWc0V2NjM0lKczlCN1lvUzAtRWI3M0Yzb3JycUN4YkNzbjVVd093bHB4aW9obEdtSVU5Rm5vSmhickotTGNla3ZaVGw0VDVCUUhoQmtmQ0xBbFl5MjdYN2g1UElydlFqNzVGTWxwUUdVQklXSXhQZ1VIV2dYRg?oc=5",
-        "source": "ET Entrepreneur",
-        "timestamp": 1796361896
-      },
-      {
-        "title": "Pardee Center launches AI Governance & Data Initiative with Discussion on Technology, Competition, and Public Trust - Boston University",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbTJFMWhSNTJVLTV6dWI4MmV6VFpaVVZaYWlwSGI1SHR4dE9iakl1Sl9mV2QybFNPSVJzSVQxVWxDaVQyZG1nckhPUHhjb3RZWGtETXdLVUMyTUVwWWt4M1lXZGJKa2xRa2hNellINGF4bWVwR05HNmw4X2NWZG91dk1kNEo1WlRPUHIwUjJ1MWZ6VGROZkRDSGN1RGVrSGJYa09qb0RzcExpNHZhRVF6THUwWHNhU2xrU3VxR1phTTVGcS1JUjBkRVVGSFFkeDUxMWlNdEVlcTVQRXdsdnVkMFRNbDdwbjZNc3c4?oc=5",
-        "source": "Boston University",
-        "timestamp": 1796361481
-      },
-      {
-        "title": "DeepSeek may keep its most powerful AI models closed-source for safety - South China Morning Post",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMzNYcndublhHZHVhZUstTGJUNDMtWW51WlJfTFpXd0ZjcllaZXlUakM4bmFZbkZSQTZIQ0txc1lUX0lrd0tGSVh6QWxDY3E1M0NDNTN1R3lOMURNbGJnNUpmanZwQ1A1UDdCQkJfOUZQVTlmdF9kVWFkejFhdzR5OXJqNlh6bFpoTVVrd3YtZ1Rsb3Jwd2FWejlSV3NtbDFHSTBIbWp5c083VzA0WnQzU2I2ZHNSakNKTGZBLdIBvAFBVV95cUxQMzNYcndublhHZHVhZUstTGJUNDMtWW51WlJfTFpXd0ZjcllaZXlUakM4bmFZbkZSQTZIQ0txc1lUX0lrd0tGSVh6QWxDY3E1M0NDNTN1R3lOMURNbGJnNUpmanZwQ1A1UDdCQkJfOUZQVTlmdF9kVWFkejFhdzR5OXJqNlh6bFpoTVVrd3YtZ1Rsb3Jwd2FWejlSV3NtbDFHSTBIbWp5c083VzA0WnQzU2I2ZHNSakNKTGZBLQ?oc=5",
-        "source": "South China Morning Post",
-        "timestamp": 1796360417
-      },
-      {
-        "title": "China can't buy Nvidia's best AI chips — so it rents them - ABC News & Headlines – Australian Broadcasting Corporation",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdVIyS2FOcFU3aWx5QnJXaVlNeGNhSUp5VjFvUFBfcjgxcmVOZjZvd1dYajdMLTljQlJHYmdvR0hOOW1YbGs1ZTJVbGlmLXhvRUd3Y1lvS1RyVWxnWThpdUdHZ1NPS3pKZjMyUS0xWmJ0ck80ZEh4eFc2cEIxVWw4RjZ6WGNsdEtxSEhjZ2ZnamF0THJQakQxMTVNMWhiNUpaR0YzQQ?oc=5",
-        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-        "timestamp": 1796360061
-      },
-      {
-        "title": "China’s AI labs can’t agree on what safety means - The Strategist | ASPI's analysis and commentary site",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYWExVFV2LTVyZXMxOThYa1VnOUxuVVF4NUk2bFVwOFRWSVo0MlF1emVqR2FGQkRkV085ejlyaXdEQXBvRkp6Q0hmTXFldFh0V3NIbVNnZldfWktnekZaTVBoQ09zckR0Y1E1VEE3ZE9DNjdtSmNSTWF5aGF0WE1Iejh4c00tZnZ4?oc=5",
-        "source": "The Strategist | ASPI's analysis and commentary site",
-        "timestamp": 1796359435
-      },
-      {
-        "title": "AI enforcement efforts continue with New York Attorney General unit - Hogan Lovells Cadwalader",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZFJiXzJ6MTUxMXRqLWkzNEFaOUJFam03NkZVU3NjSWd0VWxxRFJIUDNRSmhxSV85aUQ1Wmd0aDdBeXdnNk9wS1ZOMWRZVk1QWElrd1dINXJGTjdWN2pKU1EtbjUxQ3hpMWwxcnk4MEJ4czZyakppSE1KZHFyY2NQZjV4SGJqVXlYb2N6bmhaQW0tTDhGVlNxVDJ6T2VmREIxOTdYbFhn?oc=5",
-        "source": "Hogan Lovells Cadwalader",
-        "timestamp": 1796359035
-      },
-      {
-        "title": "3 US Industrial Stocks Built for the AI Infrastructure Shift - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd3BhSDNXRDNPMTllTTlqNnFIWEN6NlJYTHpsaGFudWxKTHhLdlZPeTNTTWd6Z3ZoMEdLNERCY2tRQ1JtX29jX0JSaEFSYkpYNTVOSmR3bEQ4VERiTjZwVHV5VWZWUzZKT3E1U3JDRndKeThMOExCdUxMTjZkZEt5T2lhQ1BqRDdteFdHUVNLRlVydXFoMEJz?oc=5",
-        "source": "Yahoo Finance",
-        "timestamp": 1796358900
-      },
-      {
-        "title": "Fact Check Team: Nvidia CEO Jensen Huang faces questions over China ties, AI chip sales - KATU",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTTRHVlFId0tpYmV5MkU5dHEwSl8tQm9vU3ZlVXZZbk5HTUNPcldpX3loZExoMXpYLXptWFF2YnZKVlhONzQtb2pmcGF5c2xMUzN0MUdMd21TdEFxWGVyMTZwdkZQWG0tYVdyak5hTmpwMHBSR2QyT1E3UjVSRFI2ZXZzaU9DbzZJTmN4OExyM2dMLVMxMTZfQzZ4VHhzcWJlMk1NN3I5aDNTUHJzZ0N6STJ4UlhyVnJSV0QteDNjT3JMUmlJNEF6RGFkbU5EV2tzOXh5UDgxV3FkQzk1aVE?oc=5",
-        "source": "KATU",
-        "timestamp": 1796358067
-      },
-      {
-        "title": "US AI chip controls disrupt Southeast Asia’s data centre boom - ThinkChina",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNelZ4TTdOakhpYXZfbzBYMnotRHlCUnFWN1FkTUdCQ3BUT2Q2ZVV6RUFGcUhVRU1jUi1vTW9XUmRiSS1IZFVQdDBuMjNfcDE3SEZzcWU5dXh6TkYwMWgxSUxGc1JMNmE5a2ZNU1laRkpieDdmYkV5T25aSFhsVlVJclhfbDBuY3p5T2dEYmNaT0NrRGtTc3A3UkRR?oc=5",
-        "source": "ThinkChina",
-        "timestamp": 1796357054
-      },
-      {
-        "title": "F5 to Acquire AI Agent Security Leader Zenity - Quantisnow",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON3RGWFlqc1E1YzFENjFZYXZaNWRWbldmdmFKYXRnOURqd2xQcHZuckxyZ2syVXBreGtGQjJrS1B0aVNBb2ZRanE1bXVDQ19zSGNhUzlFVnVRdDNTMk9HNVBvTHhBUHd3Q1loRHZPQUlYZFRiU0EtTVcyMUpMV3JCOGVLQmNVY2JRUks5b2lWZWxGQQ?oc=5",
-        "source": "Quantisnow",
-        "timestamp": 1796355476
-      },
-      {
-        "title": "2 Million GPUs, AI Factories and SRAM: AWS’ re:Invent silicon shakeup - TechTarget",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSzE0QnRBeHlkSlhJcTBYLXBpaFhDc2c1NHFSYWdCYzhtSlJHbEM2TnRlYko0dHZad1AyLXBHSmttMHY2WkpmX0FOT1lnSWVvSFd6OUtvaVVyMDZZZFpNN0dEMGtXemN2RG1tSGpGQlZUS1hZZEdaMm1lLUFLNXV0WjZvSHJiZFZlSG5Ma21iZDVuYmtYbzRKTlV6SUlvN3pqNU52Z1VaYnM?oc=5",
+        "title": "AI is becoming energy aware - TechTarget",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1djhJU1Z4R2d0d0hmenBSZzMtVTRZd2IzTWh2bWNYSV92cEkzU2RwZmlZZTlIRFNIVm5jTDE1QlFTdFBKV0pfQlk5bmlGYXh0LW9BQ3BqdEs1R0hhMTRkMHpEY3I5MWc0Ukt1Ym14Ni1paGh3Rnc?oc=5",
         "source": "TechTarget",
-        "timestamp": 1796353518
+        "timestamp": 1796394170
       },
       {
-        "title": "US administration officials met with signers of AI accord on Thursday - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmlCZHBmU05kcnBVeU9TNXhCem93Si1feHRMN1FtN2JIRlVjbW1vTVROTzQ0MkVtVjhFMkl3S1Y5ZG1oX1RWZTN6aWR6bmZCNVFLbWNmODRzdHR4dXUybzUxR3YyYVRVSnFYZWFKQndEb2tiME1WQ1ZXTVZ1RV91LXNLbUNiM0FYZVpTQ09JWkZoMktQZHI3TDhHYkRxUW1BeHFsTFNDSmg?oc=5",
-        "source": "Reuters",
-        "timestamp": 1796353515
+        "title": "China: MiniMax Introduces 2.74tn Parameter Model M4 - AI Magazine",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWFZ2TGFlc2xicnFVNDJuU24zOXRNbGhseDR1djlrY1NGN3JrWnh0R1BLdWoxNUZ6NnhUaGNDaDlhRnV5TnA3bV94MnVuTzUwWDM5TXNaVU9rOHJDQm41VmthNmlOYUZWeUJHSk56TS16OUlqV2pRVkdUX01HMmpiVVpkQVpoTFRCZ3AyZjBnMkdHT3FST1VkZ0pJLXBibjhORVNMMmh1alhxRG9w?oc=5",
+        "source": "AI Magazine",
+        "timestamp": 1796394067
       },
       {
-        "title": "AI chips export controls: What are they and did Nvidia’s Jensen Huang violate the rules? - WRAL",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObk9JNjI0NjY5VE9pVDUtVUM4aGNMM1ZoZDlrTHlPdW9EM1VEVnZuMm5hcGNYcXRUaHhzYkdKN011ZzdPMV9sMjdmdmVPTEZDS2NNSGotZjZ1NEZiRk9hNW9zcE50bXdHcmcycEpZY2diVy1MeEM3UEZ3WXJob3YyLUl6U2NkdzFKMmRiQ1dLemY?oc=5",
-        "source": "WRAL",
-        "timestamp": 1796352053
+        "title": "My open letter to Congress about AI | Bill Gates - Gates Notes",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
+        "source": "Gates Notes",
+        "timestamp": 1796393601
       },
       {
-        "title": "10k1M.ai Automates Video Production from Planning to Editing with a Single Corporate Document Upload [Seoul AI Hub 2027] - IT조선",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tWmIwZkFUeGVLZGNHMFZkNm9ZWXJTa2tsNTQ1c29ScldrUldVeDM0SXJUM0VxWC15ZWxqVkpoZlRVdm1nN0VpcW1Jd1htRUoxcHpZT2FiYW1hRHZMbVdRRkQxZEpVcm53OU1FOHpHRFl1d2tG0gF0QVVfeXFMTW1aYjBmQVR4ZUtkY0cwVmQ2b1lZclNra2w1NDVzb1JyV2tSV1V4MzRJclQzRXFYLXllbGpWSmhmVFV2bWc3RWlxbUl3WG1FSjFwellPYWJhbWFEdkxtV1FGRDFkSlVybnc5TUU4ekdEWXV3a0Y?oc=5",
-        "source": "IT조선",
-        "timestamp": 1796352000
+        "title": "Transforming healthcare with AI: Advancing personalized medicine and patient outcomes - News-Medical",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQlNIZ1RfdU1VbHJPTm9iRGl2cFZkZTdFS2Z4QlYxY3pxbGhfYnhiNjktWWxrZUZZcVVYci1LWm1WZkJHZVZCVkc0b29tLUFSYVdBZHlBYjcyV2VMVTNfY3BfcFNTZkZ6S0xvYXNlX3YxSkdoci1CQmVhejdySW9xWTdSUzcweU8tUUFRWExwNGU2bkNtam1UQ0NhZEUydkJPSTM3N2dkUlVFb1RDS1pJVlItMm1Jd003STUyX0gwTHVNeDh4enA1enFEbmM?oc=5",
+        "source": "News-Medical",
+        "timestamp": 1796393520
       },
       {
-        "title": "Anthropic Set for December Nasdaq-100 Debut Under Accelerated Rules - Unite.AI",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUTNvdU5sQkNOWjJBRnA5Nk9UU0g0Zm5ZYktER0prRzVMR1ppZ3JvUDROdWVuWk1OZ21jYVpidzNWTlZpN0FRdW52bFFDekxteG5UNUlmLWpzaGNxZVZ0ZUpwOERzNXFFeFltck5OLXJ4VGhDc1AwWHZZR0xkYTl5S2NtMGxaU0c3NlRaRzN1Qlk5S28?oc=5",
+        "title": "Citigroup, ING, UOB Tighten Asia AI Data-Center Loan Checks - AI Weekly",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnc1MlU5WmJXZnZqR195MUN3TW5LZG42a1ZYX3l3M01vSVFWRUsyNEhZOHNNZjdVcXlzcjhyVjYwZDAzcF9iZkYyc2gzZHJzdHZQMHUzcEdCUlM1SFRwV3ByTGhNYkdNdjhOenpLaHhuSkNTT2J2LWZMMVV3OTJRNjRxUDFrdm5HcThpdw?oc=5",
+        "source": "AI Weekly",
+        "timestamp": 1796393464
+      },
+      {
+        "title": "NY RAISE Act Takes Effect Jan. 1: Who It Covers - Best Lawyers",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1gwV1FwQWk4VXpxUGppd3E1aFN0QTVhNjJtZFN2dDA2YnVxTm9TT014VWVoZ1JyVFQ5bjRPQkF3MmZDUWJjYkYyUFE3ZDhudGxQU0xTNmg0WG84TFJMS3ZJVnhHeFV5b0pocTA4djZRaGV5ejlwZDBBVG02c3oxQ3FZc085UFdybFFhU2gzalE2VVE?oc=5",
+        "source": "Best Lawyers",
+        "timestamp": 1796393125
+      },
+      {
+        "title": "Department of the Air Force redesignates Chief Data and AI Office as Chief Data and Super - Air Force Reserve Command (.mil)",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbFJOQmZLQnRQV3hiQ1VUYjNJV3BtSG00X3FHbU1pZ2VYREtyc2NOelZzRXlMVVZpNGlidlFiekNNTTBUeFVubmZSNDd3cDdHN2d3QmEya1oyM0UtTDJqcXZ5d3VNcFhSTl9CbU9iU01xbTZOYlVqN0RUcHM0R2pENWhHTWhRTnVvRkF1ZFhRVVVoVWhMd2hmRmVNU2MtNzU2ZDhsUDRBUTNHZWI0RjBTNkF6X3lWdVJsOG12dVRuRk1kX00?oc=5",
+        "source": "Air Force Reserve Command (.mil)",
+        "timestamp": 1796392862
+      },
+      {
+        "title": "Mistral Unveils Crashtral, an AI Model That Simulates Frontal Car Crashes in Seconds - Technology Org",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZVNMV0Z5RGN4QTl5MTBEUHE4MW1reGNMTHNjeEhvV2F6T0pRYmNnWVFwbG9ySHZFeVcyRm5ZMFBqcmFQb1Q5YlFkWHo3R0JUUmtnUkFDZHAtby1BN2tmVDVSeEM5SWdCSzY5ZDJnSERlUlRMbEtIM1dRU0c2ZXRzWk1BMG5LTFlGeHhiZ0N1MkZEM0k3UnpGSzRjVUZzZTVkMFpzX0l3T3d6aHNIbkM0?oc=5",
+        "source": "Technology Org",
+        "timestamp": 1796391660
+      },
+      {
+        "title": "Alibaba opens Qwen-powered AI research system to global scientists - South China Morning Post",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUDNtT0c2aGVUMkpfdTF4TjhqaWF2aUlmMjRCRWliVDROMUJ2ekxVTk4xU2F5SDZ5TDkyOTNTeUIwcTJxVDQ3cWszQk5KaTR4NzBZZllfOVR4RUI5VXlUVTF3RnVYSkdoMUllamEzc1pEZERwdkhqQU5pRlR6eDVxZ0tqM21ndXlWckNvdE5OQkZDcFdPUDJMLWxwS2hVOHdFVzh2XzByOE9nSVNhcl9nbWxnNzd0eG0yb0F2WUlTSlRZZHA3al9ZODJMUdIBywFBVV95cUxQUDNtT0c2aGVUMkpfdTF4TjhqaWF2aUlmMjRCRWliVDROMUJ2ekxVTk4xU2F5SDZ5TDkyOTNTeUIwcTJxVDQ3cWszQk5KaTR4NzBZZllfOVR4RUI5VXlUVTF3RnVYSkdoMUllamEzc1pEZERwdkhqQU5pRlR6eDVxZ0tqM21ndXlWckNvdE5OQkZDcFdPUDJMLWxwS2hVOHdFVzh2XzByOE9nSVNhcl9nbWxnNzd0eG0yb0F2WUlTSlRZZHA3al9ZODJMUQ?oc=5",
+        "source": "South China Morning Post",
+        "timestamp": 1796391016
+      },
+      {
+        "title": "Synopsys Turns Failed Chip Simulations Into AI Training - AIM Media House",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcEpTZllkVEl6R085cTI4LVBLLTNSRnRSME00WFpFbFFKTTYxWmNpR09sNkJqN0tfUGJic21tS0NKelVmcWJiMUpxWm5Lb1BXNW9ySG9Zb3cxM3RPTVBMWVEydHgxeVRfaW43S0d3LTJkQW5qYWNBVGhuVlhfU0g3OEJNNW5KQTRqUEVWOG5aZFZIOVdMaU9sZHhiRQ?oc=5",
+        "source": "AIM Media House",
+        "timestamp": 1796391000
+      },
+      {
+        "title": "Fabric Buys PlushCare to Pair AI with Ongoing Primary Care - Unite.AI",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeGFuY3JQUnJXMkVxdkYwODM5VUhYaDhYY1Y3dk92ZmI3NmdXRk80M1ZocTM5MHYtU0lxTXJ5NGZCdnFYRjUxd3NmTkRNS0JLejdNako5d3JWT29oTVJacXRmSGNtQVBPdXluak5mb01VV2doanRxZFFOZmZpRWZuay1DOS1DODA?oc=5",
         "source": "Unite.AI",
-        "timestamp": 1796350690
+        "timestamp": 1796390642
       },
       {
-        "title": "Selecting the right infrastructure for enterprise agentic AI - SDxCentral",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDdVamtEdHNoeDZySnl2YkdqQzRQZm5KVC10Ni13VXAxMDgxOGlvNUh6RWh6UjRMVVk3dVc2SzUwR0dxdUh6QWVnczdIZENDYnVob0N6VW8xQVVEbHR5dnJRTGhZMG5fTDRLN3dMa1gwMjkzeDZ3TDdwUWtWOXQ1c0VtUkJTaXg0M01vNTZsZVplNmdYX2Y0MUlubGxvMGNkNVE?oc=5",
-        "source": "SDxCentral",
-        "timestamp": 1796350607
+        "title": "Tech giants agree to 10 rules for AI development after meeting with the King - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2cWVNQ3dKRmxHeUMyTWdkNjdlWnhUV2hEZ3NLNlEzZUNSUE9yNk54bU1XYXRFbGV4LS13UHlKMEZ5UGJfRTdIdGl4N1h6clBDaTRrWUpsZnQ3LTQ?oc=5",
+        "source": "BBC",
+        "timestamp": 1796390240
       },
       {
-        "title": "China's central bank to assess AI impact, keep policy supportive - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENLOWRXU1NkRUpHZGxDUjF3Qi11V25SeVljd0pFVS0xdVBocnZwaWpRcnNZMVRRZkRKekh4eGlPTmVUY0JncENKRG5xZnE0X2VQR2QzbXJSR29fbldybmhPTTl3eGFqR3p6SkRIWjhEUmVsdFZTcy12RTBDb1p6TnByX2Rmbl9pRElKZDUtZjFBM0RPblA4dkxiRnZuTXZ1TzdQeW9pbVktVVIwUnVySlRuLUNxbDd3Q1Rkdm5R?oc=5",
-        "source": "Reuters",
-        "timestamp": 1796348659
+        "title": "AI Named A Store In 9% Of Shopping Answers – Black Friday Questions Made It 64% - Search Engine Journal",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONl9BV3hYWnB2WU9TU2wzZkh0cHNVd0luZEpRbDNQYU1lVUQtQlFRZzUxZUExekhGNzRfTmlicFJTNWhkdnFqUjBiRWNhLWxxaXVEeG5QYVlIWmtFam9vTVNka09oZW1pZEhTMnkxWHVDSmMwR2VWUjkwZTFPbVpsX3hDdHlvSXJUQUZtSVRsMWM0c1F5bENLYThjMWFBT2VIdXVHXzN3ZlpnWGlL?oc=5",
+        "source": "Search Engine Journal",
+        "timestamp": 1796389200
       },
       {
-        "title": "AI transforms China's entertainment industry - BGNES",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdGFhMEFyOW9vY290VHBPRXg2WHdkYy0zeF85MlpYTG52a0hYaHRJYWp6NFZCclJuSmloZ0EzTkd1UVFhQ2ZQQU1UbzVXazMxMnNXaElYTzNrQUFzY184NnBYNGpxRjdMN1FsMWhWUVRJX0lpa2Roc21PYnAzZ1hybUh3Nldsdw?oc=5",
-        "source": "BGNES",
-        "timestamp": 1796347801
+        "title": "Bill Gates wants new Congress to make AI a top priority, pass sweeping AI laws - Axios",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2JTVi1MTjlhR0VQTlV6eDJEYUN5ZWFvdzNKNGxEUV9tdlF1N09kXzg5dmN0bVhHSlEyNmFxeWVaTHVKcGtNUDcwUHZzVl9LQ3hpY19xSzl1MGdFcDZLLWJzM2R1aUtrOXNseWpPb0htSXdScnBjSWhaMjNKNVN0WEpjaFpBZw?oc=5",
+        "source": "Axios",
+        "timestamp": 1796388975
       },
       {
-        "title": "Some AI Devs Are Realizing They Rented Way Too Much Compute, Want to Resell It - Gizmodo",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORU9XamNBd0JYbUNYVldxbjJpd3pMXzBkVXlzZ050NkFxRGQ5T2tndEx3UmJyUTliUkhuQTlkSzVyNEtqQ3ZhZTcwYlY2VTFIRlVrVWFwd1hrbEhUek00OHlmUGl0MW9NQlJnZ3pLdzI5OU1xVmNZRTl6TU1yb3RwMGVDc0RvNUQ5SDhYR0UyNXo4OTlGSVVDWmdQbmZaazktN1VpQV9ZUlVkNnJm?oc=5",
-        "source": "Gizmodo",
-        "timestamp": 1796347540
+        "title": "Can Quantum Computing Break Bitcoin? Experts Warn Of Security Risks - Forbes Middle East",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSS1yM2Y0eXFjdzF6OEJvVUxVVDdLekNYTVAyV1VaYnhiZy0zaDRCQnpyV2JwVmhsOHlsb0RVMWVZcWlpT0w5eHgwMW8xRzZWR2Iyc3drOHNnSXNoaW9mMWNheE5tZDJQa0tPeFBuVjRET29TVnNpREo3Q25IcDdkQTdSX3dQUDdMaDVYX19weWF2ZlVDbThPd2dXempTYzZvczUxSHZfWGItck1LWFhzTFFJMW5ZeW9OaEdZdHNDdjczNWs?oc=5",
+        "source": "Forbes Middle East",
+        "timestamp": 1796388685
       },
       {
-        "title": "From stand-up to virtual singers, AI is reshaping entertainment in China - Bozeman Daily Chronicle",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPT3c2dGkxQTQ3eFZSelprbHJXOUpzYkF1MkY0aEFLUnpubTNoVGdKWlBZT1RhZk9YeGVfNnpGYkdFTko2QzVvYl94MEhqUDd3WTBfelJ1czlJU2ZsUmRHMUhmLW5ZUTVBeWlOaHVnWUp1Mm5xeWhtVTlHSjZQZGc3WlRCaDFIXzVicmVJdHhQQ0VxSWtuTVdsVHpHY0ltVlRxcG53TS1DM1dZMFVwWlp4anAxRnExQmQ5SmJ1alBDYXgxOVRrQjBjMkg0MXItRGpRUGxzX2ZxWUpKaGdoQnAzeXhGRXFYRW82X0I2RkpRZU1Wa2pWNGM2QkhfRVFadmd2bzFN?oc=5",
-        "source": "Bozeman Daily Chronicle",
-        "timestamp": 1796346006
+        "title": "Letters: Does the Nvidia scandal put the spotlight on an AI war the U.S. is already losing to China? - San Francisco Chronicle",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbmFmWnpqYklkYmJvdXQxamZNTTVCQXp3RkpIQWVfbTdVbUFvZTlRQTB4YjhPYlh1bjFLMkJ6bHB2aGswUkdMMW52aF9oVTI2MWZjWDNLWDl1S2xMcGpfalZ4bm80WWE0dUw4VVozZzk1MkNuYjhDZFBoWGJ5VnJyWWxKSVR1WU5kSHFzVDlMbndhTW9RdlRNdy15ZVNmdw?oc=5",
+        "source": "San Francisco Chronicle",
+        "timestamp": 1796386329
       },
       {
-        "title": "From stand-up to virtual singers, AI is reshaping entertainment in China - The Killeen Daily Herald",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVzllbFRURS1rSVRTYTEtTlUzOGhVMjVzUGlIaFpiY2FmRVU5T0tZY2ZzOElNR0VNa1NzTDZ0RjdwZVhuSDkyY190X2FWU29taEQxUTdGaHVEN3RnM2h4a3kzdXl0dVp3Nm9wQi1BUDBjZVZ3ZE9OYWxGQU0wUWJhY3AwY2JkdGFpcWRiVTFGTVo1S2wzb0RQU3BWb3ZKVEFBREJJYnRqZlNLUW9hNVoyVmR6VlUxT2FHRnBQWko0VXltRTgzQUV0dUplZUpQMVdwVWZXMzNwRFBpaFFiOU9qSGFHeEdoQQ?oc=5",
-        "source": "The Killeen Daily Herald",
-        "timestamp": 1796346006
-      },
-      {
-        "title": "Congress Moves Closer to Adopting Tougher China AI Chip Curbs - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObHF0LVBzY0NUZGlXVTQyS3g0TS03UzE5bFdFNmdmSnRlZjZjRTg2NG9DUEtqZUR5SjR0U3BpNmUybzFqcTdrOWRBblItUUV1eEEySEtNV0t5a2MybmtRcWdDc1ZyR1RteGpyZlIzdk9sNk1aUVZMRURPOHdzeElmX0cwRlFxUG1Ic2ZuNVdpaGhaVVVmdjJXSkd2UG1XeElPX21QTjdsNm9vLWdJeldsNDRR?oc=5",
+        "title": "AI Giants and US Agencies Issue Rare Joint Security Warning - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHFJU0NwVWtlb3ZsUUlZQTNQWFFXV1loYUR0bkstTWVLc1lLcGk1QTNodzl1MlVLUEI0ejBBZHhFZHhza3pzajJwZUt5bVNKV3U3TmVWeEY5SW4wZ09aSGtYS1Y3bEpCUFVONXBacFhobGVtdGlqamtRNkRFRElvNl9sc0R0TFR4cmF2SE5TQnplMC1qVDEyUXJYLXEzQy1FX09GM0RHVDloa2VWUXZNV1hKQkpLWEs2V2dIdQ?oc=5",
         "source": "Bloomberg.com",
-        "timestamp": 1796345700
+        "timestamp": 1796383906
       },
       {
-        "title": "Indiana Sen. Jim Banks presses Nvidia CEO over AI chips, China and Iran - WPTA | 21Alive | Fort Wayne, IN",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc0MzUXJBbUY0cEJvYXZicnBPMzFTTjBxNzJmZ1VzeDFhOTF3aFV1VWNFY0N3ZkVhN0pJQ09NZ1VyMnZKZ0l1SmJNOXRWYTFIbmtpWGp4Ny1JOUNTRHlSRWpsQTdJY1FpaXM5cnV5SjNMOXVGQ3VvYW9HclZWS3kzZXRaZ3oyWHNLT0doZUhQYldkMi1nQXBqZmF4VTZtUWRjaVRFeUJzUlU?oc=5",
-        "source": "WPTA | 21Alive | Fort Wayne, IN",
-        "timestamp": 1796344500
+        "title": "WPTG receives order worth over SEK 21 million within AI-Factory - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRDlwN1RDUHhIZmRPeUFtY1FQWjdZbmthakoxelFURWR0SHVXWmxTM1RPelRhcXFjMFFoRGZGNDhzdXR2SGtOaE92VTZ2SjFDSmdoVVVpNXQ5NmZial80OFNYdmpLU09lY0pMbG1FSG52aFE4WGk1Mk9NSDJnejI3YnBPNEtlOGJHQzdnTUR0eVZsOGlva2l5NDNIUkZkanYxTmcxczVyVG1xSEkxVUR4a2pQeHRZNy1oYTlsZ05GaGg2dFpPaTRYbA?oc=5",
+        "source": "TradingView",
+        "timestamp": 1796383800
       },
       {
-        "title": "Nvidia Pitches Data Centers as 'Grid Citizens' With Power-Sipping AI Platform - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YQVAyS3FiX21aQ1pjM1FhRG5FR1hBR3BZanE0aW9VYndvNHN6N2RlbDN6VG85UzFrTVNpektDMjRlTTJXWklvSmlrVWlZekg3S2YtTDFzV3ZhMFA2c3ZJcHo4WndBQ3lEZ0c1ZEhNa3AxanhDSmc?oc=5",
-        "source": "BigGo Finance",
-        "timestamp": 1796343900
+        "title": "Nokia: How Autonomous AI is Driving Network Cyberattacks - AI Magazine",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX3dZcGhyZzdWcTJremR5QkVoVjdmZmdaRzRSdjV4LTd3NzUxZEF5cFZvYmhTcGNvOWhxYVRleTduNXhXREJEalRjVVd5empOdUlfWnM4RGJBRXBJOTRqcHQteW9xbmZUSkxnanI0RUVLNWVpR3NkYXZ2UUZfVWJWUUdqcktKUUNTSFA0cUNsSXpRbnl5QWVYQVZVQXpybzhk?oc=5",
+        "source": "AI Magazine",
+        "timestamp": 1796383575
       },
       {
-        "title": "When A.I. Relies Too Much on the Past, It Can Miss Emerging Risks - Koreabizwire",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY0VrVE9kTkpfa3MtNGhaZmYzNkg2Sko3QXNGMVhuRFNlWTZhNTRXaW5fLVNmaUNRQTN1ZVNNdnFaMDd0NlF1TGF0RGRrZG5VSUVHQThIRlZlZENoRm5qeXdKckRjQVQzSFJMdEl1Snd3VGtKWVdYa2lfdENkSkhNNUIyd1cydlFBZnhaWERMWWNhSVMxQmwwM193?oc=5",
-        "source": "Koreabizwire",
-        "timestamp": 1796343802
+        "title": "NVIDIA expands U.S. manufacturing and workforce development - Engineering.com",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcF9UTzJ1Z2NLeDNHQ3YyY08zQ2NRWElIcExPclQybmF3RGpjUUVfd0lUTWlCT19DX2tReWx4YnJ4LWwwTXZ2NVJ5VUZwSkNfR09FdXd3aFE3SkZzblEtZmtUV2pVSWFJNFhVSFJsWkg2eEZ3ZmNhOFRBZDRkb081M0N2b29aR3pxalRqeUh1Z1g?oc=5",
+        "source": "Engineering.com",
+        "timestamp": 1796383033
       },
       {
-        "title": "SpaceX's Orbital Data Centers Gain Momentum, But Doubts Persist - Bisnow",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVFRLdTNyZ3EzMENCRWNTYVZ2NF84Z0lwZmN1dll6TkU3OEZNR3Q4YTJDX01VS19TMkl0SFFiN0RQZHlmOEptZW9lSGc1LVN1Y1BpbzFtWGlHNEdOcUhxejdtbnR3bFRFX1M0SF9famt0dEZmd3JfczhhQnlvVTJQMTUzRFl0RGRkZ3pfTjltZFF5c01lZlVlWGI5a1V3TVh5QWtGSXEtalUyX0dpRm15WHRCeVk?oc=5",
-        "source": "Bisnow",
-        "timestamp": 1796342821
+        "title": "Construction groups ramp up startup investing as AI data centre deals skew the totals - Global Venturing",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeWJhYlptMlU4am5NRGN5SU1mVThhVlRIQ1hkVWV6eElYOHZDSGhoMVAzS3pqWThOdWdxUW5FeURROEhRa1k3VnZQMnc2S2dpdm45UHFUN1I0Yk9ZcW5wWmkyblRYVHk0eGpJbmFna3F6WjFqa2xLamd3bDhBMG84QVdTeFdBd1FSY2ZjUXNqdXVBSVI1OTVpbV9VUVpmVVg4NHh1NVJLQWN5dVdGeFZNaWR6WVh6U09MdWh4dUNqczhWRlhzQkltYzQ3aVlzNzUy?oc=5",
+        "source": "Global Venturing",
+        "timestamp": 1796382973
       },
       {
-        "title": "FantasticML benchmark finds AI agents beat human methods on 45 of 48 ML research tasks - Crypto Briefing",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yWFp2Z0dTelY3RlNzWVd0YTNGYy0wS1ctUnNONDltMWVXbWNYd1dtMndrTTllSmo3cEtQbTl4d0h6ZTZURnZ1QUNnbGowMFlHVXdCRWk3Y1RSTzBQcTI2MWFpU1c3aHhrLWNZVlE4X3NROFdWblBocWZn?oc=5",
-        "source": "Crypto Briefing",
-        "timestamp": 1796342448
+        "title": "MiPhi Semiconductors Takes India’s AI and Enterprise Storage Capabilities to the Global Stage at GITEX Global 2026 - AiThority",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOODFWYk12QS1HY0l6dHVPSHpEZW1KUGoxUlhGdEpVUjZWWl9wMDdWN3NUbXBsRUl6bkdnbklsR3NWMzYwRnFoYS1CMG5OZVNZR0tacHRwTFNKQjQ1WEl4TWNqWE1SX1Jid3VTV045M05pM0lGWTZmdFpjNFd6dHFOb2ZyYWFxUkRmc2lyaEpMUTV2Ml9BbEc1YWtVWThXWWh1cTJXSjJxamF3eUdZRUVFRERLWDFNYkxwQWQwTE5KN1pYTnIyZnV0aW1pa0lTNTBRRGdpM0hrcTU?oc=5",
+        "source": "AiThority",
+        "timestamp": 1796382539
       },
       {
-        "title": "FantasticML: Frontier Agents Beat the Best Human ML Method on 45 of 48 Research Tasks - explainx.ai",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWUweTd5YXpxWllfU3VXNUFkT3RDekZRSlNxdXdwZnZtWGludHpDcEdjQ2pRdGJNMGVyc0Z4N0RBTXlodXg0dW9HdHRjZHEtMTNFY3lkLUhSeGZlQkdNSzFwLVQxZk9aSnZ5dnI5elpWUmNyWTZpa0UtT2FlWDVqTU1kTldxVkd4UlkwZlF0U09zNG9lYnBVSm0tZnlBYVkxSUFFYTh1VTJVTDh0UHJWZA?oc=5",
-        "source": "explainx.ai",
-        "timestamp": 1796342400
+        "title": "NVIDIA expands open AI models for enterprise and industry use - Engineering.com",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLTA4c2ppN0JaZlFyVGp5aUl5TTRUSURMWDRBXzJFa0h4Rm1tbGItakJKa18tb1ZHUFB3akcwNzVidGJxSHZRS3pHUW5PeDRHZzFtZ1VpdFJZemJVeU1qdWZ3ZmM2U1FBZ0pLYzhpbnVjNms0Z3RjbnRaUXdlQUV1eEhFOTVzeS1UQnBXTnNuaE5IUzN5?oc=5",
+        "source": "Engineering.com",
+        "timestamp": 1796382433
       },
       {
-        "title": "China's core AI industry tops 1.2 trillion yuan as enterprise count exceeds 6,600 - State Council Information Office",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SdzJTcnFoTk5iS1J4MzBZNGM5UzkzdWxxMExJemNkbWd3U0hfeE5MX0d6bnFxeU1TMkF2OWY4UVpaNHVlWmZLV2daLUY2Vy1EYzMydHZURXFBSHc3Z2tIeWc0SEYzOU9YUTM0MC1KU2pUNmxhaEJfSHQ0YVY?oc=5",
-        "source": "State Council Information Office",
-        "timestamp": 1796342037
+        "title": "AI Math Checker HumanLean Tackles AI's Accuracy Crisis - The Tech Buzz",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOWNic3pMWFQ5LUp0bGh1YzltOGtiajBacENPektsQVM5NFIyME5uZVpyTXRmMkNObS1zQmoyS19OVjZsbEZ1dW04bkZ4MnVnbVdfT1ZzMmYyQ0xScTZIX1NFRTlnMmdBQUhlbnI4QTYtZ0R6cnRFdW9rSHJhNHRMSUFJaEJ4RjNvTmpJNjk4c1c?oc=5",
+        "source": "The Tech Buzz",
+        "timestamp": 1796382253
       },
       {
-        "title": "AI Can Make Healthcare More Efficient. But Should It? - Mays Business School",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNDBULUtnTUNwbXlUeVc5d2ozT2hsUWx0M0JCaWJZYTA1TDY0LUhWSGFuaThrMlR3azRtX3BscWhNbkVKNW14Tmk4dkxNdzl5T0cxVndLQVhuckFfY1ZVN2RsaEM5TGRBcjV6dkNkX1ctTHhLTTk2NkhkZHJmWlN4UVhn?oc=5",
-        "source": "Mays Business School",
-        "timestamp": 1796341718
-      },
-      {
-        "title": "Tech companies issue warning on AI threats to encryption and cybersecurity - PBS",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU2ZHeWV1dk9JZC04MEotcUpkQ0ktU2VOdnIyYWxyajAyR2hwcS0xTVFXTW1pRHNlajJVbmVCb1haMDJLdTdDYkN2Y2ZSMGRyb21FT3BJbjIweGxNLWZjZ0pJZ1BoTGtldGthZFE1dlVlamYwblppWG1YX05qTzdRSDRiSVBwLXVKZjhyZ2FTekNNRU1pZXEyZWVDaERMZ09jdlZwX0FMMmFvM1NV?oc=5",
-        "source": "PBS",
-        "timestamp": 1796341200
-      },
-      {
-        "title": "Vercel MCP Adds AI Gateway Models for Coding Agents - App Developer Magazine",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3dldWFDUUtWTkNQanJwSHJrcE8wTDZrMm9yVjdzU2I0LU40V01sTUhZTTNqQnZaeTI4LTJoLUZ4dTdIWUdUekRBY2d6SWVleDhlYzFwMDJnSVRqRGlPejBrZ0xqamRTTzFwRWdqdUJxQkxEYnhTeGw2dTgtY29uZ2ZqLVBCdi1zMENNSW1B?oc=5",
-        "source": "App Developer Magazine",
-        "timestamp": 1796340630
-      },
-      {
-        "title": "Artificial Intelligence influences educational policies and perspectives throughout the years - thhsclassic.com",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTTVPVWI2OVZlZ1oxVzNPV29MX3dJTEJCRGlMWHdMR0JZbTUzc2Z0UUtVMVZkT0lsV1ZndEwxT1BTbXZhT2VCVVZSN0xvc3Z4cTd6ejBNcDVXd25GNzNJZ3U3T0xPOE11WDllT01BTHotNWtjQ3FGVkl2Z2hwanNvZUNJai1Yd1ZnM21INW1xUnVKeHpiakRFMVl6VWFPV2I2YmxreVJZUVEwMGtmZmMyY3pyWjlRNFBWMWx1c0RNSUdQMnFGOVZ0Ng?oc=5",
-        "source": "thhsclassic.com",
-        "timestamp": 1796339009
-      },
-      {
-        "title": "Associate professor: Artificial intelligence agents opening the door to self-improving systems - Auburn University",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWxPdjNOUkktRUZ6T0xsUGdvTmJNRXd0STE0ZHlyVHNzRTQ5c3lKVlpkaXRTQllRYXkwOHhWajdrRGwyMV9mZUszQVFCR2JocHI4Sm94dmxPa0hzSUcteC1iY3pWZnlyZVhLUHdDV1ZKaEFQUHBIRVJJbnNnYmVhZ1diY0NoYXR4U3hWc2htR3Z5OHRZSVR3YmpSSldpdVNkRjdkUDBUQlRWTmZH?oc=5",
-        "source": "Auburn University",
-        "timestamp": 1796337277
+        "title": "Think Venture Capital Is Only for Wall Street Insiders? Think Again - Kiplinger",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb3g0bXNodjFoZGZ3dDhIbjlYajBQa1F0U1c2OHc4YTVFSHplYXBrRm9mekF3TzdNcEJDZDB4S1BGa0UxZXhiVGktZTNZd1ZUaGlxZVRVX18tNGNBQXBoZVVkcTFMLVpHenJPbjJvUW5HLTVBUEVucmZCdXpuVGJPRGt0S2FKSXE4cUpLYkdIT2FQb0E?oc=5",
+        "source": "Kiplinger",
+        "timestamp": 1796382000
       }
     ]
   }
