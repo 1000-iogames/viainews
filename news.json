@@ -1,36 +1,60 @@
 {
-  "last_updated": "2026-12-19T15:47:25Z",
+  "last_updated": "2026-12-19T19:37:53Z",
   "data": {
     "top_stories": [
       {
-        "title": "Innovation and values needed in AI development, Elder Gong says - Church News",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeXJLMEdKbHlHN2daVUd1ZDFzQUhucURWN0MtUERmVjJTT1QxaWRfeGhncW5sUV9fV3R5M1BtZGVBX05mQVNaRGl2TmhiaXNNaTV3b3JBdm1WZzlFSnNyeUNYWDQyeFc3Wmp1V0FoV3FmVDN5YXc0SEYwcklXQmRaTDZYTFZUYVhEQ1BrblNIaVFTSmNQUl9sV1gxLUR1YXFrd1hR?oc=5",
-        "source": "Church News",
-        "timestamp": 1797692400
+        "title": "Artificial Intelligence (AI) data centres are capturing much attention — here's why - Niagara-on-the-Lake Local",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVEh0SklfSUlDSnphZUw1ckUzMFpmWktBSEVMNEZoUzdILUJIbkxCY1Y5QUdVZUdCN1k4bXhab21qWEVzV0t6YU9ySkRYWEs0aWR4ejRvYkw0UmR6bS0xclVjRGdDQlRaZDl4LV9EMjV4cVEyS0pfZGNmQXJQM2FVUXR2NjRpdXJSdzRxSFpwNVVZT1FLT0h6SlNFZ011SVlzZ0FHT2JJM2dXVGV3dk1vYWotQWs5U3pDY09SaFNn?oc=5",
+        "source": "Niagara-on-the-Lake Local",
+        "timestamp": 1797706921
+      },
+      {
+        "title": "Global patient data helps AI spot rare genetic disorders more accurately - Medical Xpress",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAta20tSExfeHlEZlFrNG1yS2JWTjByUmZmeEplOHo0OF84dzJHOUhRaV9rZWVwNFAzN2RhcjJFOGRqZDl6VUVNV2VVQUFmR2c4VFZYdm41ZFNyTmVtWkF4MXk5eUJNTHlEbzJFVGVCMzdIcU96MjJ1ZDVBUklSUmc?oc=5",
+        "source": "Medical Xpress",
+        "timestamp": 1797706808
+      },
+      {
+        "title": "AI amplifies injustice already embedded in policing, study argues - Phys.org",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUXB2Mnk1OThlUTNvVFpZWEU1a0NzUVY1Z0NqLXpmVVR0bHBldWhaMHByVVVXbkpnd3dtR09EMlQ2U1RsX0tRZUxvMDdPQVJXVkRhc0tOc0p2Q0didEFaNjRUTGg5eTBwdHZJUFpCeFZsN25DVWNhUjZwZFRTQlpkTA?oc=5",
+        "source": "Phys.org",
+        "timestamp": 1797701401
+      },
+      {
+        "title": "FAA Officials Push for AI to Take Some Air Traffic Control Duties, NYT Reports - GV Wire",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNblI0WnAyZlVtNnN4YnRyVkVaNW1tNVBjaC1ad2xUSFNRR3JfTU9LSVE3ZW9VLVFNZDEwRXFNTDFZb1RUcFZVTE5jTGVFTEZnWlZnYmR1Zkd3Q0JnTEEwNlNUc3ZhandNVllBeVZWbmp1YlMwZ3lBSHhJM213eWFobzM3SjEwS3R2YVZRQVZHTXR3SXNaVy1ZS0hza3BmTGtLbGhmTXM4aE9TQ3JE?oc=5",
+        "source": "GV Wire",
+        "timestamp": 1797697546
+      },
+      {
+        "title": "Top Chinese diplomat calls for strengthened technology monitoring due to risks of AI - Anadolu Ajansı",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSWdmT3RDY2dZaFVoQ2pBSEVEVzZfeEFCUFdPczQwTFRtM214Mkl4NC1PRVY1dF8xWmRNZ294eGZMcEZOWEZfSHRPN2IwRDdHRXZmLURGQXBsVFlVb0dtSVBjZEVoaDJ0b21FMThIU0Y3ZTdaYWlTNWxGczZWZllLdnZsTy13d3dJS2dPaWlvbC1rMzBOWDUwQkRRVzRyczRrVFk4R0prMU5BYl9TVktGalFyX3gzWHdtVm5IajctZ0VaSUg1YUF6UTBrdzdURDNWMjlpdnBfVVU?oc=5",
+        "source": "Anadolu Ajansı",
+        "timestamp": 1797697322
+      },
+      {
+        "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs — move targets Chinese remote access, risks shipment delays - Tom's Hardware",
+        "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQcEZLN2hYdFYwLXFpZkRwdGtoV3VhUVhrT2VaXzlvSXVySFNYV2dkZFVsRUI3SmR5ek5Kd0NnVzdzd1FyUUJWZndfYzEyV1djSU1NR296cjdYSWgwWS0wenZ2dUJyZkl4MU16Tk1uakhzc2RiVGJTWUllZTRZMktPUFNmR2I2dXJBd1l0UXYyRWthdXZiTkxBRlhOamJteHp5U1VGWmplQ2h1bm4yOWNLQy16eDgxT0ZlNVlhMWNTTC0tUUM4UkFUX2RfekxuX3BYRVMwbHZaLUFzU19USzhlaXh5WGxxSWRwYlQ3Z01YeDBKOE1BR2pVRnIwZ0k5OTVFOTRJdEx4ZHNkMExzcmFKNDR0ZGp4UTU2a0I1aERtX2hBTDA?oc=5",
+        "source": "Tom's Hardware",
+        "timestamp": 1797695400
       },
       {
         "title": "AI can predict your risk of death from just one photo of your face - Science Daily",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EWjVLVnNqT2g0ZG5XQklMbS1IcWpPUURZb1BUVVpXSlptbmRoazFkWmtaVlc5Y2o2NUNzRGo5TlVPaXZVVnRaREhoMVRWOEw2LVBfWmRRaWlDZ0xKaE5sSnR1cHE0anFLYnlIam9B?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFX2NyTVRUUUtuNXFmUGlXTE5LNTBTb1VOZlVtcE9hQkxobjJzWkstbzdmalAtOGRaTTdua1lTS004LVRlY2hyV2poSE1JaV9iM2M2aVVDMlJfUEp3eU9kQjB3bTJmdmI4a2ROVGYtcw?oc=5",
         "source": "Science Daily",
         "timestamp": 1797692091
       },
       {
-        "title": "OpenAI says its researchers struggle to understand decisions made by AI agents - Anadolu Ajansı",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjFIcGNRaVFiZDFYQ2dpY3BuMkMtZkNHRHNoSUtFajlKRl9zNUt2TVc4bHR1TFZkQkdfNmtyaWlKWWIxcExPTXRWcGk5aUlfV3lTVnJfZGxZYTRwbnJJZU1EMFZhVVBBRWhHS1RRbDNQMU92LWoxNk5DSVFzSV9OODFMOVVMY3pUc012eEcwY2ZNemlpamU5VGtRdEF0M015UlRQdWRXV0RCODcyVWhLRVFDTzZDdmxCLTFuSTZOcmxhTElUMkVtZmdlM3B4TExm?oc=5",
-        "source": "Anadolu Ajansı",
-        "timestamp": 1797690706
+        "title": "NVIDIA launches Nemotron 3.5 decision model for agents - AI News",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFVLZGRkNDB5UHJoQUowNWhaLW9SVE05VlZTbEM5NThtbVdqeXFSZ2dPQllIS0V5N2E3c2dNUTJRVVo1VUpKLUwxWTNYSnAxXy1IZlZKb05ValduVG1hU0p0aDJLVEl4UV9RZEpGUDhVempRLXlIVWhjVmtGQk9zYkxkWEw3SXhUU1ZPZlFTTUpsNW1YcWwwVmhZN0NuVXlPZWNtcEh2bw?oc=5",
+        "source": "AI News",
+        "timestamp": 1797692058
       },
       {
-        "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVEybm1RS2xDR2hqYUJIRHo4UFlWeE9kWDU5UXhBckYtRHhSQUt5LTMwS0RxR1ZCS2E4YzdydnRiaWVHejFEYzY1dDB5eUFDOWhYSHJLOVNWTUJ1cTJWXzRHV1U5Tm5tSExJc2FHUUpnZUNIczllX0FSdkM1MHFzd2VSQmVTN0hERmpiZE1ONDlLRTlmdDRnQnpBcUNrT29YWkVaSnY1Z2lZTld4Y3Zv?oc=5",
-        "source": "The Guardian",
-        "timestamp": 1797688920
-      },
-      {
-        "title": "Wang Yi calls for joint AI guard rails as China-led body holds first council - South China Morning Post",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM1gwaHNqbnJIVk5VeHZLOFZFbkkyUkR3eHdGMW1yUldETGRjUzg3ZGRrVWhjdHVLMHNpa294T3R5OG1HQUplLXh2S3QwSU1iNVotUl9Uc2IyY1dxVUJzX3ZyZnhQWDVyYnVBV2V0aGgxSVNWSXdjelAtWGpHUGJxUm1SQm5nSUdWRFVLTWxVZ21KV2N4bzdxRmpid05LVEVQV1BmZU9QZmtkTFE5N0xQVW1ZYkgyTDNteVA3ZE5XbmltdTByYVdDV3lwSVlXZVhk0gHQAUFVX3lxTE0yaWFxQVREZHVVTnNBWFhPN3E4MkFsVWMtTXJ2U0FFdkFabmpJeXJVZXo5UHNHbkg3eW53WTBxdTdDLU5ENEFFRzkzdE5rYm1hWWhxVlZyQ3FVWXNQNDdUQ0JPQmZMMTlyWmpDVjBiQXNkODFPZ1p1dFNEM1ZKMVQ4S0dIZ0tFMEZ0b3JiRTRCZFBhRkRpYVIwOEhDLWhkbHBUaXMyb0pXclZQT1d3ZV9Dd1dld3BvTDE3ZDN6OUhnTnRwSUNGR0N6VmRQdVFuZVA?oc=5",
-        "source": "South China Morning Post",
-        "timestamp": 1797688190
+        "title": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure - ABC7 Los Angeles",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONG82cUJvQ2ZjUWE4MG4zV244LVY2Zm51dmQyd3IwaVFXM2pvMkstVGFUVlBzVkJySDlDbEdxOUplTTFDbnh4MjBMMXFMdWFYMXZRN2htMHYwUVNaNUVfYWVLcEpRUlNkRFE4N041SzV2dk44ckZ1MG9RSTA1cmdhMVMyYU1WMENHcEJ4NWt2cTBFZW1JeGtWMDFNVldiUzIzdDl6YmhYcGtpSXU2bVFFekFKX1FNTjJpTzFoWTVOWFVTQW1uSi1sZXpWUWIxbkJyY1lhQzVlR1lRZi1vZThIbmFLZHE2UdIB5gFBVV95cUxONG82cUJvQ2ZjUWE4MG4zV244LVY2Zm51dmQyd3IwaVFXM2pvMkstVGFUVlBzVkJySDlDbEdxOUplTTFDbnh4MjBMMXFMdWFYMXZRN2htMHYwUVNaNUVfYWVLcEpRUlNkRFE4N041SzV2dk44ckZ1MG9RSTA1cmdhMVMyYU1WMENHcEJ4NWt2cTBFZW1JeGtWMDFNVldiUzIzdDl6YmhYcGtpSXU2bVFFekFKX1FNTjJpTzFoWTVOWFVTQW1uSi1sZXpWUWIxbkJyY1lhQzVlR1lRZi1vZThIbmFLZHE2UQ?oc=5",
+        "source": "ABC7 Los Angeles",
+        "timestamp": 1797690272
       },
       {
         "title": "Rutgers’ Artificial Intelligence Collaboratory Showcases Research at Board of Governors Meeting - TAPinto",
@@ -42,13 +66,13 @@
         "title": "Artificial intelligence is catching hidden lung cancers in South Florida - Sun Sentinel",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSXFFOFhibzYxbXl5U0NYSFdUY05mazBmNm9ybjg3QzE1bV84WUxDdElWUm5FeEdLZ0x6eUhsLVd1eC1xNnZodlljUEZxNmNEblppSTdicWVTX2JvQ2RnUnVxdDNma2QwcU44Qnl5VXl0eXJjNVYxNEItQzhiTE1yUk83TC1aZFR4eWJHVHJrOGg4czRZd0RGMXM3LWNaR1piLVVBUE11cnd4dlJzRUlqZUoyTQ?oc=5",
         "source": "Sun Sentinel",
-        "timestamp": 1797685305
+        "timestamp": 1797685335
       },
       {
-        "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Los Angeles",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTi01RFowQTNCWU1OTWxtVEtObkNESXBJRmh4Vjd6emt1Vk1rWk42WmRjNVZIalJiaXJyQjM3dXN5dXpOdkt3VnZrbzlFM0toNVBvYXdJRUlTZFJoNE5qQWpYWWhXeElTbC03ZDYwcDR4enpmeWdBUDZ0TEo5R2toVm1uS3hGSVRXQWlQeGtTb3A1MzZZZzhOYTJpNkl1SWdCSUc0UGFCcUZVN0VVYkU5ZWtsaVEwbzBDM2xDNXU0a2M3LWQycnZBR0tyNS0zU0JfUzVRLUNFSEtwN3VtV0w00gHkAUFVX3lxTFBTQ29fbHZkeHRXaWhyZ1Q5WldVMXJldVc4aDg4VzF1djZJVU51b19TekZhMEhGal8tM3ZoUzUwOUhBZXZVSkw3MUZYbUEzbWRaSkNod3IzSV9nS3JNVWcwcDl6LWVaelAxSm1BV0FOUGMtbWpGVDBGUlpJWUo1QktUZ2dNS3lHbS14ZzVWLXEtQzhmU2JHZTYzVmdEaFpnck0tOHhyYXU0UlNwTWxlZ3ZFWG9rVllmMDRZbENRSTJmSkFfanNJbEZIUG45cVlIdGd6YTZTZ3NBUTBTNmZfc1RDS3g3TQ?oc=5",
-        "source": "ABC7 Los Angeles",
-        "timestamp": 1797682997
+        "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Bay Area",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYTJKRWExWnhWbURGTm1RekwySnBJLVJaQ3pUY0NLZ05SOXlrRFNjeDVjNHpnam03TVFPMVU3aFFNOEUzZWxXTHhBaU56MmJuOHRLaHBUMVdtbWNSVWZzaDZqQ1RoOVRvWWFhTHlWd2hrU2toWFhTaTB4bWZGc3lVVDVCaUhxQk5UQVBpdHI0RThTRk5UYzJISWVtNjAySkhOUHVwOVFUX281NUtBcTYzQlFyX3ZsWlV1NEJHTHJEZ1JiaWRHb1AzemtpeVo1S1JqVlZRS1hWY3hCOFhWYmotcGVKcXHSAeoBQVVfeXFMUEsxM3ZZekxUVHFfQXNkT3BpOEdSQy1xWGRiQ3FXd1l0STJHR29TYUxJVzNKT0R1T0E0aVgybFJlc3NVMDNnQVB4REN2RGt0U1dsaVdteXJnOHVQYWNWLXR6VUpmYTZ1NFN1TEtiN015V0d3NmlfR29KWGdSSENteW5YZURHOHFGS25SeUtvSmNxRm9QVkR2Vm9QdUZzTmNSaXlqTTVTeFlnZGV3MWRjU1E4YWNnMG9NQjMzS2dUZ1VzUUJMN1pEYWU4TkU3ck5tT2x4bTZvLWpXMkFfRjN1RDRiZFhSOUMyT3JR?oc=5",
+        "source": "ABC7 Bay Area",
+        "timestamp": 1797683122
       },
       {
         "title": "Paul Butler | Customer Service: Authentic Beats Artificial - Santa Clarita Valley Signal",
@@ -57,48 +81,42 @@
         "timestamp": 1797681382
       },
       {
-        "title": "China’s Wang Warns Against Unchecked AI Development, Competition - Bloomberg",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlRLWUs5SGZiRlJwZVlZb0FDOFA5X0h6eS1aOFNiam1IaXNtcU85VVNNM1dTSUlJWTVGRlJFNllyM1RLR0FHRzJCTWRhNFRBSUFMeXFVQU80VjIwMlNtRWpjQW5vdTZ2dkFvYl9jTFZFOUpFZDNYUS05eklhNjRJN3ZaZkMtQVgyU1RoV2w2ODh4MHpJR2FQMnk1SmRlZmtMSnVSZlBjQlJScXQ3YTN2WFRRMnc?oc=5",
-        "source": "Bloomberg",
-        "timestamp": 1797678234
-      },
-      {
         "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
         "source": "NPR",
         "timestamp": 1797674400
       },
       {
-        "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
-        "source": "Reuters",
-        "timestamp": 1797670832
-      },
-      {
-        "title": "Fresno County Sheriff's Office suspect photo was altered with AI, experts warn of legal risks - ABC30 Fresno",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObTJ4SDluS2ZQVEZJVFNQejhSTUloU3NjazB3TDNaSmFoNzF5anR0YUtyekNGUHFNalRTSmJiSV94N0I1cFZ1c1dJcGdCUExxYXpzLTFEa2dDYXBBQTVIZXd1bmZWU2dZa1dSNFZSbGlYZzhUOGFqbVRVZWF0N3NSckk0OElmZVdFMXM0XzdURzU0MVN5M0VFY3lYeS1GZWNBTGhaa09mbnhOa3FlY2h1M0lzSFo3U3PSAbwBQVVfeXFMTWtSNzFub0NONGhhbHhWRGs4Ql8ycFQzeGRfaUl3dkFpc2wyUzlESXBjc3g2N3prU3Vudkt4akdqOHJ5ek5qSEcxdjFKNko3WC1iczF6akdYeGN2Nmk1a3I5RXJpbWFJQUFsUERKRmZEUnc4WkpDdUYzZlozeG1ueTQtS3VOMXJFYllPV1pibGd4b2dNT0pCMUxkc2FSZzNHSkhfSlNWb2theGY2ZzJLQlB6eUd2VFRfaHNfWlc?oc=5",
-        "source": "ABC30 Fresno",
-        "timestamp": 1797657351
-      },
-      {
-        "title": "York Students Explore Readiness for Artificial Intelligence - York College",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEMtMkFkRTI2eUJJdjZRZzc5Ylota2lFbXJSNjZ6SHhidHRoM1JSemNCWGlZaHF3MGJPanhDaXZqNC1RY0JudkYzUlFfY2xDZUs4bXd3Zl9GUWpKRkdQamdjZ2VGWVpncnZsQUpzVEJHbktRaE5PVndDaExtYmpRYzlFNWZvRTRRU1hpUEhOVmdXQ01O?oc=5",
-        "source": "York College",
-        "timestamp": 1797632144
-      },
-      {
-        "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ - WSJ",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5",
-        "source": "WSJ",
-        "timestamp": 1797624240
+        "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
+        "source": "The New York Times",
+        "timestamp": 1797650461
       }
     ],
     "models": [
+      {
+        "title": "‘AI Chernobyl’: Google DeepMind researcher Neel Nanda quits, says ‘industry doing something very risky’ - ThePrint",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUEhDSGpsT0NsdS1xTHhrdUVMNmRPRl9FSWY4eGRHNzN5NEJEU0VGU1lLNDZOc2NYSHhpWk1fREVEcmJDWFJuNGtMT3B2cFFVQkpCR2pFbXJSbFExQThtVF9BejhXYnBYanh0RExZR2tZREwtdXVkZVZ4cGxYVjNiems5Z0JMaDE0dlBEV2FkTDVnYm4wZllzSDFFdnJobXRKX2wtMlVhY0tZUnFycW5VSWM5MEpnNWlYTHJ1UHVmRmJra1lVNG9fUWs1a9IB0AFBVV95cUxPZldmaXA4ZHRDUUNpVC1KanZQd1pMcHRkSFM3T2VydzYzVEVjYUxOY25FQmNiNlF2SWZCUzFsaHlFMkdTZ2g4SWMtQ3V3eUZ3WFlmR2ZDUWF0MlRxUDJzTTdVbFJFQS1kYmRsV01UZ09RSk5oTmJVbllLU2VUdDJ2S0plRkprN1FZNHl4SjZzZUdvZnFOTG1rUWlZMG1NQ3RxR1dVaGdWMTlCajNHZVhJajFjemVObC1xSm5IVzVOVGpHSG9HWFM3X2JPbENpbm4z?oc=5",
+        "source": "ThePrint",
+        "timestamp": 1797685871
+      },
+      {
+        "title": "Neel Nanda quits Google DeepMind over AI safety concerns - Hacked.com",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLVzBUQlVPNG00UmpXbUh0emd5NlJwSDlzMWJ5U2ZXU2VMc1FMZUlNSWRiYzBzMWNLUlNpMFZ5QzkxQjhPeEhKZlc2ckplRkVfekNhOTkwVGtkazN2QU9QVmlZaUdaREZPRURtRHlB?oc=5",
+        "source": "Hacked.com",
+        "timestamp": 1797678740
+      },
       {
         "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI - The Decoder",
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdVF5cUR5OXBrZTdiRlZIeHBkNzQyM2YxM3lGTXNQaHhhLXNUUU1yMkI1QmZFbkwxUy1jd2Y1RlRmLWxweVFnS1RoQzdub21YQmZzeXh1a0RXT242eF82OTdPWVpndmdiTm1fbFJ3QVR5NXUyLXdQaTByLWl1ZHRRZXBvX2o3bTJnT003ZTk3TFZNSmNKVnZWaVc1OFF1SmZJZ25wR3B3?oc=5",
         "source": "The Decoder",
         "timestamp": 1797678575
+      },
+      {
+        "title": "Indian-origin AI researcher, Neel Nanda, resigns from Google DeepMind over safety concerns - The Federal",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ0xwX3lkMEZPZVVydTAwUGtjLVQybW1tQlcwN3FGbjlBUjhOczhBNGVWNXM4YjdoeFFmaV8wQXotbzVtX2poZUVxQzZ6NlE5TU1FOTJ3YktnQkVIdFV0eUg4eUk5STB2YzMxZTFMYXFERTdMc052b3F1bmlvY0c0N2NWd3RiTkFxTnFiTnZJX21hS2g4YjFmalZNdVBZdTMyOHBvbDJhYmtaNlc3aDMwSWVxcWdEbElCeHJXSi1CaGkyX3dPcnp1U08tT0gxanAtQnc?oc=5",
+        "source": "The Federal",
+        "timestamp": 1797676334
       },
       {
         "title": "Gemini 4 Hydrogen: Price, Benchmarks and Who Gets It - Fello AI",
@@ -165,32 +183,32 @@
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA0VHJZN3hXenV0X1ozaXVxWldTQ2wtak9lZHptcXdhX3BZQVdvM2tMOGdEbDRmYW05dUpkNld5UHFwTndqTXlocEtsWUZiSERkMjl5LVNlLU44NVQ4WXRVaV9NMWFPVWlfd0ZCTi1zX1M2X2k4MUdHM01jNA?oc=5",
         "source": "Crypto Briefing",
         "timestamp": 1797637463
-      },
-      {
-        "title": "Neel Nanda Resigns From Google DeepMind and Urges AI Slowdown - Unite.AI",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb0hrMUg0QmhaVDRETngxQThaQkc5YV9SN1ZQRGNOYnc0eldZZEZxaEoyWUw0QTYxRW5nUUxFdDBVNU53VUc4TERESEdTMVRKemZsTUtvV1c0bGVIV1pLY2VWWG5SeUV5c0VValRzVjZWcDB1cUcxQ0h1am9OcThUOEdlcEpEb0otY01z?oc=5",
-        "source": "Unite.AI",
-        "timestamp": 1797635406
-      },
-      {
-        "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second - VentureBeat",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYl9SRVprNkJNNFBObDd3cnF4T3dMZHlJUENrNUlRQUNfZFV3Z0VrSk5teE81YmdMRVoyTUZSTWRJR054M3hFenVKb0ZKMDlhWlBqMk9qUHdLSExXQmJmQ0p4ZkZlb2pUM2NVQkxZS1k3RTZLd21id2lzaVJIdW1vZDk2UkxFd2lFNVl6OTB0VE9BZmc2MU1HeTRYOEp1RXBuMW9JRk5ZUllxUkY4cTRNUlVwSWF1OG5BUXNocXZwV0tkNl9NM1FSODk0NXVGZFBZOGp6V3E5c3VLNE5k?oc=5",
-        "source": "VentureBeat",
-        "timestamp": 1797621584
-      },
-      {
-        "title": "Gemini Helium: fast AI for high-volume workloads - blog.google",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1VDRmsxUzNPbjFuaXBtM0ZtV3NDZzlFSm00dzN4ZGF5MzIyUXNITjhJU1hnRHgxTC0wUXhKalB2TEd6d3FTZTh5TWxYQ0F4VkpTT3V1WThjWm9CVmtBWjg1Y20zZXVjZmxaYl9pU2hQVXE1SmN5UHlwWnkxS0diUHpjbEtxblRIbDVQU2M0OE5GdmFmcE1IRVYzWWM1MVk?oc=5",
-        "source": "blog.google",
-        "timestamp": 1797611720
       }
     ],
     "tools": [
+      {
+        "title": "Popular skills made Claude Code and Codex worse in 18 of 24 tests - Pasquale Pillitteri",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUE9OdHNReGJTbk93d2tBdDFuYXM2ajRFY2VYbWQzRWwyOFRfRXZSLS05Q1VOblRlYWRrQXNqakFMMkpVRDAtcUt5VXhDTEpmTG9YY3NQWGhMa3hQbjNZN0d0OUl5c1Znek9qNnhWaVFXd0ZMcmNXLWJHcTQ3SlptdGpzQVNQOHpjeGIydkhEaU1FYk1SWWd6Ug?oc=5",
+        "source": "Pasquale Pillitteri",
+        "timestamp": 1797700905
+      },
+      {
+        "title": "Gemini Live Duplex 1 Launches - App Developer Magazine",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NWk1OSHpEVTFyTkJmOG00OU5McjdsRExRN3BXc2MwRjJSYUV6QTBTczhRSkVYd3FDalBMUFgxYVhPZDRGejM3Qi1ndFh3a2hfUXVGSy1ZMHU3VXRQcmJMcE1QZ0R5VTZfSWpqTUdrNTY?oc=5",
+        "source": "App Developer Magazine",
+        "timestamp": 1797696035
+      },
       {
         "title": "Shorooq Backs Codebase Technologies - App Developer Magazine",
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lOWVpSWRrc0QwYUhOUlZMMXRZRjR2VlV5TVROWnV2YVRRRFBnLXg3eHQ4WEtlSGJmb2FvU0d6elVwOVRkbWc5Z010cUxFRDk0YzBjVVp3REpmbTJ4a0s1TnZEOUJiMHQyMi1Od3hIV1RmaTFLR1JRRw?oc=5",
         "source": "App Developer Magazine",
         "timestamp": 1797692434
+      },
+      {
+        "title": "Gemini 4 Models Compared: Which One Do You Get? - Fello AI",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pRU9OQXBqbnlKQUFZRGt1cW1Jb1hTT1pHOGZJLXVGWnZsbTlZYmRNYkVCUlFqU0x4bmpUeVJ1U0FfR1VZY0ctWUNCT3pBaWpFVmtwY1dHUWY?oc=5",
+        "source": "Fello AI",
+        "timestamp": 1797690911
       },
       {
         "title": "Grok vs Claude: Which AI Is Actually Better in 2026? - Fello AI",
@@ -235,6 +253,12 @@
         "timestamp": 1797667697
       },
       {
+        "title": "DeepSeek vs Mistral: Price, Coding and Privacy Compared - Fello AI",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hRmhTUlByWHFrZDNwZUpiUzRDLXg3SWdRNkZyUTdQMEgzLWVmVVBoaHlLT2RrTXY4dC1xOW83eG9PY2xXY29HMUI4b2k2MXN1emc?oc=5",
+        "source": "Fello AI",
+        "timestamp": 1797664047
+      },
+      {
         "title": "AI Models Discontinued in 2026: The Running List - Fello AI",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15Vnp4eEprZHlRejltZUFIRUxQNk4yQVRqVjNmWVUwbjgyZDREVmJnTHROVklZdDU2bFpJZUtGTW1IcHlVZXZieEctWEluWDNvT2R3d1V3?oc=5",
         "source": "Fello AI",
@@ -247,42 +271,48 @@
         "timestamp": 1797634707
       },
       {
-        "title": "What Is OpenCode? The Free, Open-Source AI Coding Agent Explained - Fello AI",
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zT3pKcGlCbG82NWlWRjJQWEdOY1pDQ3N0V1pLbnBPTVFLTVZyWUJYM3RXZGxHY2NkQnBQc1hzRVM4QjA?oc=5",
-        "source": "Fello AI",
-        "timestamp": 1797632132
-      },
-      {
         "title": "CardSight AI Enables Anyone to Manage and Sell Trading Cards From a Conversation - MetroWest Daily News",
         "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR2xsM2drNC1ZRTJva1ByUjNET2FZM0hKMW41Smk4OFZoY2hwSWNEcVNOQ2pUVlI2bHNKeC1Md0VqNWxxMVZ6MEZYZndZUkxVNy1CWGk4TTgtX0xUdzUtZFJxU21WUC14NVg4Y3NEM21HR1ZnT2lpSHE1ckQtMnltaEZIRktwbU9zZkMtWEUzeWxUQ0tsbXU0Um1vWGljZ2hDM1dobnhBX3h6X2hXVFltaTBFX3FvdGJET1E2TjJzZVUzd0VUS1JSRzBwMDZmcm1lTkM0Z2l3cUstTjQ?oc=5",
         "source": "MetroWest Daily News",
         "timestamp": 1797629522
-      },
-      {
-        "title": "Kong AI Management 2.4 Adds Routing - App Developer Magazine",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SR1h1RjF5U0Q4eDhZZjZieU1Ma0JPTUVmVjRYeUh2QVpPNmw0empuRUo4cjVBVDV2LUZJVllfZUhvX25lWk5DYXRYUlRUSnctaXhLdDM5Vnl5R3F2dDZVWGF6YlhjV0JlNm9VbGFFT0RBMDRnOGtZYg?oc=5",
-        "source": "App Developer Magazine",
-        "timestamp": 1797622222
-      },
-      {
-        "title": "Google launches Gemini 4 Helium on Gemini apps and APIs - TestingCatalog AI News",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0NrQkozR1o2VmpqQ0Y5WkJNVUk1YzRBVEhYaEZGbnhDOG8yN0l5RHFEVEJtdGQ0NklablhiaGZQaU5tNHgyem5waHhuVDB2MkRlc1lSdGJmVHBJMkk5YTVQanFIa2dpZFlzY0NuYThqd2p4TGJTTmJ1ck9HVkx4RWdvRDBOakphWllFWlptVk0?oc=5",
-        "source": "TestingCatalog AI News",
-        "timestamp": 1797613775
-      },
-      {
-        "title": "OpenAI Launches GPT-Live-1.2 With Full-Duplex Video and API Access - Unite.AI",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ09NYTg0aXI5dVg5TkE4UGNpSEJ1NWpUeERka2NyOW1nVHM3bHZhUEgxYWhJalJPQ08tWENNM3FsUmM3RkdQRUFScy1Vc01vSERsbDJrQWxWR0tyamhoQmdDb0FSS1ZPZ2ZYVDR4WlJZSEhJejJUSkV0eWJ4SzJ1T3RGOHg2WDlLb2dtTGtTSWh0dw?oc=5",
-        "source": "Unite.AI",
-        "timestamp": 1797610925
       }
     ],
     "industries": [
+      {
+        "title": "ZainTECH and Gulf Craft deploy first agentic AI to price semi-bespoke yachts - Biz Today",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaWhJSjlESUtoSEVDSThSaWR1RFhhSUNONFZyeXhJaHBiYU9BQTBza1hMRDVDOTQtbE9CSFVMaTFKWkJ2Znh5cm9iWF9YcWZHaThfX0tuSGdlX2RJcURUMVJBcGRQMDdFQzZPWDFqZGpKX0lLQTU1ZjVvX2h0dHFIQWRWVXgtQjFxeWZTZDRfYmR4eUFxV0tXREVVV3F0cGRvX0syMkliRWJRRGFpempVeGM2WEE?oc=5",
+        "source": "Biz Today",
+        "timestamp": 1797701965
+      },
+      {
+        "title": "Did C3.ai (AI)'s 67% Drop Catch You Out? What Investors Missed - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVkFkbTlDbUV5cEVyTlB3d1llUkYzaGpSMzZHeXVqSzl0X051bFAwYW5tYzBSLWwtTU9xbkpZa1JqcE1LWUU5emNSMDZuUVhiR0g0UFUzSEZ2eHRBcFBSQzFyZUJjWWtHRVNLbUliNjlBdFBhWXQ0azNVUHZTNWZxVnl5M0NncWc?oc=5",
+        "source": "Yahoo Finance",
+        "timestamp": 1797692924
+      },
+      {
+        "title": "Toyota’s Robotics Ambitions: From Factory Floor to Commercialization - AI Insider",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZmZVc0t3anp0Zi1iMjBzSGZUM1BVZjFweTF1TmY1S05nTllhb0NXMVJpNDZSQndhQmotcXZCbkVoUFBRX0d4VW9rckRKR0s2MzBnY3Bvd2VzLVc2Y2I4YTdHSkk2V2lwWkdKc20zdzVXYmdxdFhiaGNxUGVua29iNnJpSHBGYlpBTDQwWC1kMnlDSE8xSmVTSUVQQUdoY0lDZmJrdlYzOA?oc=5",
+        "source": "AI Insider",
+        "timestamp": 1797688639
+      },
       {
         "title": "Perdue Farms Incubates Business-Owned Data Products on Snowflake CoCo - Snowflake",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLWJaNWE3U1Q0TGhMTk9ydG41azh1V1QtWGpYVldVUnE4TTVEM0NxS2lZZ2Fpa2FhcVlYdUJsdXdJUmg0cnhpSzgxdS1HRjMydDJURElVeGtiQWh5YlJicGFxNGZBRi16NU9CX3ZGejZmd05NeEI5eXdmTkFkLWFReg?oc=5",
         "source": "Snowflake",
         "timestamp": 1797687312
+      },
+      {
+        "title": "TCS Opens First Gemini Experience Center in Europe in London - Machine Maker",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWE5fb1JPSWpCVm4tXy05eVBjMU5IdW85YzJrRjVGZnBzM0NMV0U2RFl3Z2pkRWJmVW82QnJ2Z1RfWkdnaGN1aDdTM19veWthQUh5Ynk3cWY0Y3BFQnJ5MGZEWWc3RVFsY2dnSjlGQ1hNSTdSX0JsQjB2bk4wNm5ydDd3N0Nad0ZMZk9MbGpQUnZKQXY2Rnp6WU9R?oc=5",
+        "source": "Machine Maker",
+        "timestamp": 1797684113
+      },
+      {
+        "title": "Sovereign AI Boost: Palantir Deal Sparks 8% Rise in Nebius Shares - qz.com",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeEllbklTLUZOU2pqTG5vNVhXc2RBTjNLaUQ4aVhVSUwyU2VGX0dHZ2ZDQ24yS1lWOF82Ty1HTVNmNFlvNEZ4eUdBc3RHc3c2SUpJd25OVEJVYXAzWjU1R3pnYUNURjhtRkJqVE5HcTg0N2p2M3FLSENoWVREQkpBbzFCYnQ?oc=5",
+        "source": "qz.com",
+        "timestamp": 1797682162
       },
       {
         "title": "TCL Showcases \"AI for Real\" in Action Across Manufacturing and Everyday Life at TIC 2026 - Yahoo Finance",
@@ -297,10 +327,10 @@
         "timestamp": 1797671354
       },
       {
-        "title": "Taiwan’s record AI fundraising boom faces growing risks in 2027 - Yahoo Finance Australia",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZmVaWEF0bXFXSW5SNmV3QlA3UzhQVDNzRThKbEhlVVdsXzRMa1A5V2RnVEJsUm4tR1lrZkFJZ1RFV1NlTlNwSTFJWldYQUtGMWtwLVR2al81VFNHOUNOZFlHYVpxM0FjSkViY1NtY3RzS3BFQUp2bFVldzFwd2hvblgxS0NGSWZLYVE?oc=5",
-        "source": "Yahoo Finance Australia",
-        "timestamp": 1797666056
+        "title": "Kris Kringle LIVE, Season Finale, The Business of Christmas｜TBPN - finance.biggo.com",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Sd3k5SEVZbVpWMlp5dFpjclpsVzlZODdRWVB0eTUzWVhmNlU0MEhfWk1zS1J0NUZmLVh6d2p1U0pNUnlHdWMyVmdDMVp1NGEzS3BQWnlvTllNejl6bm9F?oc=5",
+        "source": "finance.biggo.com",
+        "timestamp": 1797664444
       },
       {
         "title": "Survey links enterprise CapEx governance to faster AI agent deployment - TechGig",
@@ -327,12 +357,6 @@
         "timestamp": 1797646409
       },
       {
-        "title": "Zigron - Connected Systems Engineering - yespress.io",
-        "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1NVXJDc2dmUjVUTmtmTzdzaXJvWmJCN0dxZ21yamNJanNGNHdwZUhVb0ZaQ3UyMl9JOWxGYzVrTQ?oc=5",
-        "source": "yespress.io",
-        "timestamp": 1797643100
-      },
-      {
         "title": "Giggso - Enterprise AI Operations - yespress.io",
         "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE94ajU3UU1nSkRnMjRjclhpRFZIdkd4RFg4MU93UnBxUUlNVjByZlBPQk1FSDk5QjMxZFNiTEJzSQ?oc=5",
         "source": "yespress.io",
@@ -343,38 +367,32 @@
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWTRackNhd1RELVRPbUFBbFdvNUgxNjhYbTlYOVFrSE42bl82M05aazBkOFJTdnJhUjlRa3dQYVZrU0dneHcwY1VlckNKUU5hUWdNdUFhTWxFTTNsZmE4WEVOY0pEZEVWVldSZDY2TC1jU1ExUldBSndXTnJBRVVXWlJOVGs5SVFEZjNQcGpIX01UTkY4MzFFN0MtVlNkSUEtNklSSzdLb1dzZ2g5NENkUWtJRlRnYWNHMmw0c1N6N3AxQ1Rz?oc=5",
         "source": "HPCwire",
         "timestamp": 1797637085
-      },
-      {
-        "title": "Case study: How Xylem scaled enterprise AI - EY",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNERmRHVJWjFYajI4N09TMjlsS0lMM1RmMTZvNUZ0Zmp2NHItSEgyNjBWVVktZFZkdFNzNi0wVnIzS2c5dmZxSFNsQjlhVGhYbUlHb0x0a1JJNUJnUnlNRzl1dVlQaHFoeWRONE9ITGI0VHdlQm16S3BKeFJEbDEwMFF4ZWN5WHBvN25mZ0tUZFA3bGhKYXFwLTdFRWlKZGxUMkFJLVA2WkFKT2hv?oc=5",
-        "source": "EY",
-        "timestamp": 1797621971
-      },
-      {
-        "title": "Alleria AI Introduces PriorityEngine and BSOS Intelligence Infrastructure - El Paso Times",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ2g4TXc4dlg5Y1E4STFwNWc0UUF0YkxFZjFUbnVkMGlJV3UtcEtTRXBXc21KU1NZdExPS3ZLX2VuWkZ6TEFyVkxNbVhfdmhyLWNXTXl3bHE5bk1WeWwwWlBOU012MFNodGxreVZyeV95eFl0QVBaVUZQMDlmVkdTZDhONEhFSFlhN2dZLXJEUk1FTXNwY3Y3VHl2LXhXckw4OEh4NjJZNVdYWkR3bmVwRGdMUUFpb2pMM3NabzRqSTJ1d1VvYmJYZw?oc=5",
-        "source": "El Paso Times",
-        "timestamp": 1797617313
-      },
-      {
-        "title": "88+ top gen AI how-to guides for enterprise - Google Cloud",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTlLUTZDcTBzVkVOUHIxbkxBemlqLTgzeVpkUW4yTUktTklDWjNnSnRRZkh0OWpwSGVCQ1RscWFaZW5ZQUVnUXhHZzkwLVQ1a2pxSXFUcWN0V3ZxRVBQQVJYSFlfQURBT2V5ZmFGbm5lUlVUNUFIMFVNdUJBQ2tFUGpFbVNvWFRURlFXc28xSmhZTzFXU0dyUFplNWlRQUk?oc=5",
-        "source": "Google Cloud",
-        "timestamp": 1797614528
-      },
-      {
-        "title": "How 28 Innovative Products Are Using AI To Meet Customer Needs - www.crn.com",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVzFHNktHT29SdXJMMFgtWVJLVUFRa3l0b0J4RUtpekQ1UW9sMk9uQnhHU0RlR1Zjd3BKcGhmSl9acFRNWF9QRjgxSkJ6WkcxbE14MEw3YU0yMFViOVE2V0VXTlFLREgzR0p5WU93UXU3eE5MR3c3b3hYd3l2LVJXUnltMU1MOFhkVkJjMVd2Qm5CYWZNSXFmdnVLcWZuZXhJUkhhTm53?oc=5",
-        "source": "www.crn.com",
-        "timestamp": 1797609356
       }
     ],
     "research": [
+      {
+        "title": "Living human neurons guide a robot dog: how biological computing is learning to navigate beyond simulation - KarloBag.eu",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSUdqQW5yVUZTOHhhXzZWa1NhQ3I1ZHdHZENaTUNJS1VUQzlBYWJ3MXBpamZvbzZQcWJqWjRzaTNMcFFNR2FURk0za2xFdkRtcGtEMlZSTVVvYVJVMmtWQzc3ZzR3Nk5LTEhpNy14T3lYaFl1SkxFSUdqUzB6TzZoaTBxa0pwN2tIRXlOUEl6TktrMDhMN05HTHRwcDVQUmtDRkYyYm1RS2J4amJ5M19QY181N0pjdmV0XzRzbTF3?oc=5",
+        "source": "KarloBag.eu",
+        "timestamp": 1797703846
+      },
+      {
+        "title": "Anthropic to Block Claude Users From AI Pretraining Research, Exempting Its Own Labs - Arageek",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGt1Zk50YzhKUHpPQzB6UFJ6RkdXR2hrdURUN21aZ25aTlRYd213cnhxNVY5bVpFbEZPbmZIQzRmbWRJazhrU0NOWG0wT1Rkem5oSGFRTHJxSDZXOUphNzBURUpnanYxV3VUNjBrYTBpU3Q3ck5DTFFmWlZmVWRTTVNYSjJWX2dhLXU2UFVFcjIyVFNEeDVPMXoySlBmMFIwdGxqV0JGaHJLcDkxN3Qw?oc=5",
+        "source": "Arageek",
+        "timestamp": 1797697523
+      },
       {
         "title": "Anthropic Wants to Stop Claude From Building Better AI Models - Analytics India Magazine",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZTJGdmhmckM5QTlHSGFISHVTMXlpRUxvTExkTWsxbk9qOExtVWtWMVNjVklIc3ZqWnVhZEhpU3dIT0o1RDhzbW9NMTJsdnYzUW02WkE1SGhTQXNVdld3a2pRb3NobFZaVHEyekl3UG12aUpZNExCYkdUT0RBWFA2dGxOZFZiY0Z2Q1VuTjEwRnVzdHNjRVF6T3JjTmREbTgz?oc=5",
         "source": "Analytics India Magazine",
         "timestamp": 1797693552
+      },
+      {
+        "title": "Anthropic to Limit AI Research with Upcoming Opus - Brief IA",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjNKbTJnRjJuSjRuVEZoZGRYZFl6bmZwVktiSFB3Zlp4RWV2M1ZTYTVBRGpIcmhPcGRRR1VOY2NQblotdURudUxDVkxwdkMybHdwczJxVmN1QmwxMEZNSlJPenFPMS1jSEt3OUtLSmdXazlYWTJheTVsRHZrSkxXemZYS04ySkw4S0lIZllmMi1uRnJOMXFj?oc=5",
+        "source": "Brief IA",
+        "timestamp": 1797686110
       },
       {
         "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs - The Decoder",
@@ -389,22 +407,16 @@
         "timestamp": 1797679795
       },
       {
+        "title": "Two-qubit System’s ‘graybox’ Modelling May Cut Down On Quantum Device Error - Quantum Zeitgeist",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2QzQXJEcDFMQ1VWRXFsUGNnTWRESUJqMDVHdWIzS3JUVGlMTC1RMGpka2FCZGtLYTVfRFBrRHhocWlJVU12aHRVSmxZT1M5LXpTRTZwdDBYcmhjbkNMcDlNN2xPelpQbllhaFpSQXIydUdLLWpjcWJrUjFMMDltZkw5TzJsQWtK?oc=5",
+        "source": "Quantum Zeitgeist",
+        "timestamp": 1797673943
+      },
+      {
         "title": "Anthropic Is Worried AI Could Become Too Powerful For Humans To Control — Here's What It's Doing - TradingView",
         "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeEhKWmc3VVVyRFE3ZXRJNmptZ2JLMWswd05XXzU2VTNvdXI3NXl6OUEtNDc4Y1htMlhrRXRNOVV1b2lxbkRnZmY5TjhYOFBSYXBhN3E5dFh4YzVKNThYaV9pYTFUc0NCWFpnb0RNY3AzX05iRm5jYmg3RjRyODNxNW5KZV9halFWRmF4ekRBeHZadHl4R1R2WGw5SzlvM2lzaVNrYnA5Y0xSdVhFTHhzQUFRSVNzRXlYTWtCcTNRT3hWMmJpamZtYmRSaWZfLVRmcHdGR24tblhlUlZYaFM3Y1U2UlNweWpQNHYw?oc=5",
         "source": "TradingView",
         "timestamp": 1797673717
-      },
-      {
-        "title": "Two-qubit System’s ‘graybox’ Modelling May Cut Down On Quantum Device Error - Quantum Zeitgeist",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2QzQXJEcDFMQ1VWRXFsUGNnTWRESUJqMDVHdWIzS3JUVGlMTC1RMGpka2FCZGtLYTVfRFBrRHhocWlJVU12aHRVSmxZT1M5LXpTRTZwdDBYcmhjbkNMcDlNN2xPelpQbllhaFpSQXIydUdLLWpjcWJrUjFMMDltZkw5TzJsQWtK?oc=5",
-        "source": "Quantum Zeitgeist",
-        "timestamp": 1797673500
-      },
-      {
-        "title": "AI Cuts Fusion Plasma Analysis From Hours to Seconds - NewsBreak: Local News & Alerts",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzJFREhReTAtMHU3SWRxQTRlSXRvaGZvSkdFbFFqOFZUX05EWVlEdzYyZmN2TFltdFY2RVpielRoaV8zRk5pSXM1dDNUdlVzcEkwRzZ1VzlDR2o2bXVKcUs1dndIM0Zqc2lVcG9ycTFmZlY3V3ZiY2JRTFNtSU1zbXJWUzBkTlRSVERBYXFxYWJfVTV0S2MwU0tvY0RqUmxHTEp2MGwzdGtVSkxvTkViSA?oc=5",
-        "source": "NewsBreak: Local News & Alerts",
-        "timestamp": 1797667975
       },
       {
         "title": "Anthropic Claude AI: 41 Mathematical Claims Verified - KarloBag.eu",
@@ -447,32 +459,56 @@
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5",
         "source": "blog.google",
         "timestamp": 1797623944
-      },
-      {
-        "title": "The year in Google Cloud — 2026 - Google Cloud",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Dem9rMXpJdFBqUktmRUlkRzE3cXhrSWVtQkI2OE14M0YyLUdkNHBSc3FpNVRNYnZVWXkwYlE1Q19wM0tIYVNMVWJYUXg3eVBncXdOczhHNmhNLTk1aWZ1UzhfUUx1dUlQU0xOSS0tYm9tMFJwQUJhY2JuLVo?oc=5",
-        "source": "Google Cloud",
-        "timestamp": 1797614077
-      },
-      {
-        "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer - Google Research",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUllOODlNcmN0Y1pPYzlZeVZYVWtucUtUNWhkOXFBTTU4OXpQbG9uTlRYb0xyT1A2eTBHWmp1akgzMU5UREdJaTVVeFgtSWNBdVE4bmRxajRFb0FGRW9INDl2XzRQOVRnNEU4QVdlVGxUSUVQQm0zdmlCVU5XY0tNeC1hOV9iZEs2d2lPZGRWcXlXYmJueF8zREpvdw?oc=5",
-        "source": "Google Research",
-        "timestamp": 1797613003
       }
     ],
     "policy": [
       {
+        "title": "Opinion | AI may already have jumped its guardrails - The Washington Post",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcm9sR0RoZTctQmZObHNfWl9OQmd6b0VwMWYtc3ZwWGtjbVJjLUdxVmd2c1dxWjZ5RFY3WVFzc0xMbkgtemprV2s2bzZ1Tm9Gd3hDaHR0Qmo4MEhBeGhBOW94QkU0NmJrZHk1ZG01SkR2aHRDbjVUYWszVWI1THc3SjdIR3ZMd0FsX0xMNWpTMkpYRGZPQk5DZg?oc=5",
+        "source": "The Washington Post",
+        "timestamp": 1797708638
+      },
+      {
+        "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal - WHEC.com",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcm45Sm9xSEtRTVNwRGNkM3lmNDhNWk1xNmZjenVSX3hNSXpfcVMzUzEwTnpyR1hYeUdsWnJyZ3JPZ0w2dFlZUHo4X3dIdFY0N3U1WG11eWQwdms0YTJjSU55ZXpFeG1udXFRdWNoSWJJYnV6bVpVM28xN3d1cm9JUGxKWEF0Q1dTRHZEQm1IM3cxMFd4NjA4MDl6bkFZbjVMSGhhUU50dWx4Mm9yNDJ0aFp2QTdYQUZNeVE2dQ?oc=5",
+        "source": "WHEC.com",
+        "timestamp": 1797700829
+      },
+      {
+        "title": "Another leading Google engineer resigns, warning AI is 'going too fast' - CBC",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnZ3Q1RiS0tCeXBvLUpqZ19IZjhDN2IyeHpyVjJqUGFVaUZWakNFUjVzOW9HZVNLWjVGTE1HWlkxX0YxOVFWcF8wVXRvYm42VUdra1pycDNCd1FBcGlwWHlWZXVtMDM0NHE2RUZfX0pXX2ZEYkhxaGJzVUpsSzUxcUFFLWg4VU0?oc=5",
+        "source": "CBC",
+        "timestamp": 1797700224
+      },
+      {
+        "title": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification - Electrek",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU2Qza1dWMFlEaEJxc2lQbmtsekNTci1PUFJ4eGoxQllaMkVPTy1laW4yWmt5RWg5eUU5bnJNWkRyMmRhYmVfU1hrSFlESnd1Mnhpbnd2ZHB1UWQ4SEJ6Z1FKcDZaamY3UkRScGdPWExRM2xVQ21HeUVwTVVvTU1FSUhseDN3bmlvVFdaQXZ6b1ZhMVExODBiRnVJZGo1MGNPeHEyS3hUR2F0QWpz?oc=5",
+        "source": "Electrek",
+        "timestamp": 1797700200
+      },
+      {
+        "title": "FAA Whistleblower Says SMART AI Tool Endangers Flying Public - AI Weekly",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNFEtZmJPSkZKTEdETEl3UGZ4aU0tRkd1ZTR3cVBqeTdwRFdzaFFWakdVclFwM0lwSG0xRUZfTXpBMlZ1Q0NHM3ZSNm4weFZhZG1ZN25YNi1iZkhhejBQaThvRl9ONzBDR3AzMk8yWDl2bHBjUGdsVW40Q29Ya0FrenJXY01GMDhYMllVRzFTcmQ?oc=5",
+        "source": "AI Weekly",
+        "timestamp": 1797699611
+      },
+      {
+        "title": "Inside the AI safety groups trying to keep the labs in check - Fortune",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVk1HVXV6N1MxQ01JZHhlMVJ6aTh0M3VMM0NGRGx6MnFDQ3lNOG1VU2RNdkxrcUc1dmFMdGpIZloxZVA4eEI2aFBGXzJXck9GMHRJc2NhVVlfSXlieEVCMHV0WmJqRUpNN2pUaTlPSWM5c3ZFSTVEdW5CRDdwVnR0WjZMS1VKT0NmTFJGRjBhSFhJN1ktT091X2NTZUtQYUx1?oc=5",
+        "source": "Fortune",
+        "timestamp": 1797698220
+      },
+      {
         "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google - Axios",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
         "source": "Axios",
-        "timestamp": 1797692731
+        "timestamp": 1797694140
       },
       {
         "title": "We’re Finally Seeing a Desire for National AI Regulation - WSJ",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz?oc=5",
         "source": "WSJ",
-        "timestamp": 1797692400
+        "timestamp": 1797692473
       },
       {
         "title": "Anthropic’s guardrails against open science will rapidly increase AI risk - Interconnects AI",
@@ -481,22 +517,10 @@
         "timestamp": 1797690283
       },
       {
-        "title": "Opinion | AI may already have jumped its guardrails - The Washington Post",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcm9sR0RoZTctQmZObHNfWl9OQmd6b0VwMWYtc3ZwWGtjbVJjLUdxVmd2c1dxWjZ5RFY3WVFzc0xMbkgtemprV2s2bzZ1Tm9Gd3hDaHR0Qmo4MEhBeGhBOW94QkU0NmJrZHk1ZG01SkR2aHRDbjVUYWszVWI1THc3SjdIR3ZMd0FsX0xMNWpTMkpYRGZPQk5DZg?oc=5",
-        "source": "The Washington Post",
-        "timestamp": 1797686045
-      },
-      {
         "title": "Working Relentlessly for Our Shared Cause_Ministry of Foreign Affairs of the People's Republic of China - 中华人民共和国外交部",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qZ0xJRGtEclZWWXZaYW56VmFLTVJsR1Q0S0kyTFI3Q00tUkg5NjhLNC05TXhSUFR6eEhBTFRwSjdld0dyZkNaYkxCM1pJMVdXdmlwR01zOU11b2JESG9NeXhRQnNmX1FUY05HbjZOR0MxbjdSNEs5ejR3?oc=5",
         "source": "中华人民共和国外交部",
         "timestamp": 1797685080
-      },
-      {
-        "title": "Some US States Are Suing Major Tech Companies Over Safety Risks Brought On By AI - SlashGear",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbXM0WDZ0eXhxQjRyUGNNNU9nS3B5T2wwc2M0emdUMjlacndQUFQ1OGRUa05Dd2xlaGVYa1JqQXZSakhLamdxNnk0WHMwQjNFdWY5TVBtV2VuT3Y2bkxBNUt4eWQwY2tTWkRQT1V5MVFna2hhVWNRcXpFbGJXaWs4OW9mWWtsYzhsMF82LTVjRFVZcFdDWnBXcEl3?oc=5",
-        "source": "SlashGear",
-        "timestamp": 1797677100
       },
       {
         "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
@@ -511,40 +535,16 @@
         "timestamp": 1797673551
       },
       {
-        "title": "Leading Google AI researcher resigns, warns tech industry risks an ‘AI Chernobyl’ - The Times of Israel",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORTFPVFFyeTNBWEt1YzRiNEtUQU85ekhGWkVVLTNGNUdkc2N5NUNfcV9BQ19DeV8yeV95bGhQZDZKdDMyQldiVWhxcjZOWlphLVFNY1RLRjM3RE51SkVjdzJCLVlYdWpzVE8xZ1pWaTBnRllDeTczOWhYZUtXRDE3eTdlS29sZ0xDRmdDZFJIYTNuOVJDOTcteV9Jc0FwdFphaUNyYjZ3TmNydXotYlHSAbMBQVVfeXFMTlNsZnVWX3l1OU1ZbEpvZy02T3VrSEFKVDZkd2NOT1VtOEl6UDZ4RGxPdG9WQlp6SFBUVVJDdWVqcm9YWVZaQm9iWXRlZ0pCRGhLWWs3SE1CX25RWkhKaEd3TTZTTzVVWWZFRjdRN2NnZE44aUp1S3B6UFJTYTZ3UVVZVG83c1psUy1kRHJab3dxQ0ZYaWRLbTRQR283aUFuQ3oxdlgxSmsxRHZJSFJsODlsaG8?oc=5",
-        "source": "The Times of Israel",
-        "timestamp": 1797672319
-      },
-      {
-        "title": "Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case - Forbes",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSVN0SnVhR201M01qeVpibUlaWnhpWkpmaG1HRTRqdzdRM3dNblcwN2x6RnF6SWtiS1J0WW9xRjlVT1JrcVNjd3c3ZktPb1R6eW5UWHMxOVB4TDU4MkxYOGtYZGlYWjA2VWdobmVhSnBReHNlVDZoMGg2d1N0ODR2Q1NremRwTWdaRzNnUVFXR3NFbFdnVlgtdmJ1TEFRQ3RvU2lZSFhKVzhEMTFIVXlpSW5VNXhxbkNIbmZSYmZiQkg0SXdlRDJqMUlMNHJvZDFqb1N4ZnNn?oc=5",
-        "source": "Forbes",
-        "timestamp": 1797669221
-      },
-      {
-        "title": "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’ - Gizmodo",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMlJHV1Z3VGZJTWg3b1lBaF9Gb0pPbHl2WFFrWW9DbkRUZlp1Q0NDV0dpdXp3QkdjazBCa3JiRk1oU1hBMmNsVXFveHhuQVVRSEI4SXpNRXk1bFRMNFU2LWk0UXJuTGRTODUycXNsS3ZYc0w1MTFGd2lBR3RMczNlQjJhU1k3UEFaUExMaXZR?oc=5",
-        "source": "Gizmodo",
-        "timestamp": 1797652977
-      },
-      {
-        "title": "AI safety advocate hospitalized after 26-day hunger strike - KTVU",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0VpTFVocVlSSjNiY3gybWNmNnE4d25HckVnR3ktWjF1NVZVMjdXNl9UVDRDX0lkVkpRRktudWJLZEN6Q3lNYnBTQ2wzQ1JTVXJTOXdoamRuYUVaRGZXcGxnNEZsRjJ2LTZSSTdXdmdkX2Y5UVJOV0ZyUjlRSW40RjlBQTREMEp3TEZuTdIBkgFBVV95cUxPMWczOGNwUnFSbHZIX3c2MFFsTUlocl9YLV9DNW9wckJTdUV0eEFsckdLU3ZCZmk2dlozQS1XbkJBMWVpQ0RyanVrLTcyaEZjbzBNeVM2cXlBMEVia1hQMl96cHFrWkhsUmFHN0dGRWluRkxxRTktS3J3NllwQUFGWmdoWnViN0c2YUl6em9Ja01VUQ?oc=5",
-        "source": "KTVU",
-        "timestamp": 1797649351
+        "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
+        "source": "The New York Times",
+        "timestamp": 1797650461
       },
       {
         "title": "Expanding our safeguards on AI research - Anthropic",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
         "source": "Anthropic",
         "timestamp": 1797644719
-      },
-      {
-        "title": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice - PBS",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUjRsUmR5VWFHRTlmSldaOEo5UVJ2RmFxX0dqSEVKcWtmQURnS180NFJadEZNM2RlRGxtcUctaTlHeEZkTFp2RFJrVDVDR1FtdUZndnFkcWVVbG81aGtDTVBEVFZMOTBxelM1Wjh0cms5aGMzR0h5TmR2dEZTQnhxWDk4Q250QzVjM0hxWTktTlpxYzduTDFTdC1OMHFJbjAtTlY1bWE3U3BHWjZiSWs4LU8yT3JrZzRzR2ZhSmsyNVVjZ3ZvUFRVZU9R?oc=5",
-        "source": "PBS",
-        "timestamp": 1797638859
       },
       {
         "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda - The Guardian",
@@ -579,10 +579,22 @@
         "timestamp": 1797676453
       },
       {
+        "title": "Funding News: What is Funding? How startups are funded? Funding latest News & Funding Announcement - The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XTjFpVGg2UjVTbWdSTXRoVUZxdklMMXlYRW14UzhpYTAwYTdXYVoyMHZwMGM0SzJ1a1hCSWlDQ0FOY2pYRElhQ3lDTTlSZnh0WkE?oc=5",
+        "source": "The Economic Times",
+        "timestamp": 1797667344
+      },
+      {
         "title": "\"Israel's advantage in generic software is getting smaller\" - CTech",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91amF3bU5vQ0V3SVdWQ3dHVzktck1SdVZoTnFJTWFpZlJkTkJCbmJySENOMUZ4MnpfSlVCdGRxOWsxZm1VTnFJNzdkdVNOYjV3YzRhWGZkVnF4TFN5b3NhT1VzbUtIclE?oc=5",
         "source": "CTech",
         "timestamp": 1797663480
+      },
+      {
+        "title": "Palo Alto Builds an AI Security Empire - varindia",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IcFM2RmpidDNHQlJIUmlIVjduM3JPaG1lSHdFMmRNNzlTLVdaU3o2bXM1NTY4YklWelU1em9JYWV6Zmlhc3d0bnVVZS11M1BUeHgtd0s5UmdROEc1ai1pSGhqMGpvNzRLMl9CTmx2cWhRM01JWDVv?oc=5",
+        "source": "varindia",
+        "timestamp": 1797659010
       },
       {
         "title": "Blume Ventures To Close Fifth Fund At Rs 2,400 Cr, Targets Early-Stage Startups - BW Disrupt",
@@ -601,12 +613,6 @@
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQnZDYlAwY3Bvdm43UDF0QUxnNjZjUG8xcWNqSUpxOVRNUm5TX2h5dnFWT3d4LWhLQXRKMUtVX0poaTRTeFpubkVoYTB1OTJXdVF0bnVOV0NDWDY1aUIwc2Y2Sm1pdEp0ZlozdGJxQWZ4RkpINGdPb0s3WDlnc1VlRzhVMXRCNlpWTjlsWGN3VQ?oc=5",
         "source": "Analytics India Magazine",
         "timestamp": 1797654600
-      },
-      {
-        "title": "Funding News: What is Funding? How startups are funded? Funding latest News & Funding Announcement - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XTjFpVGg2UjVTbWdSTXRoVUZxdklMMXlYRW14UzhpYTAwYTdXYVoyMHZwMGM0SzJ1a1hCSWlDQ0FOY2pYRElhQ3lDTTlSZnh0WkE?oc=5",
-        "source": "The Economic Times",
-        "timestamp": 1797652912
       },
       {
         "title": "Who Owns ChatGPT? Largest Shareholders & More - The Motley Fool",
@@ -633,27 +639,32 @@
         "timestamp": 1797630300
       },
       {
-        "title": "Palantir's path from CIA-backed startup to the S&P 500 and AIPCon 12 - qz.com",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlkyNk1VNFFjXzhWVDZ2UVE3TEZINC1qWkNjaUtNUGdKWUtmbFdVNVAtZ3Zna2FDWWg5ZUFhQVlPU1BMenNWMUJOUzJXQzd6OUwwdHBRTldLc0JWRFVXVnZJajRwNGRmcVVfN1dJenEwRG9ncnJRdkoxVUdkQzdnSg?oc=5",
-        "source": "qz.com",
-        "timestamp": 1797622037
+        "title": "Putting things into perspective - Startupticker.ch",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRmFiclRDQ19ueDhaWnYwTG4yc29RUjRQQ2w4ajUwc2ZmQ3QzTDhtOXNNb0lNVmlDVWFhVThYLU8yNlpMTDYxTkFVUVRfdnlrWHFkTXFEYnNCWHhuUXkyZ1hzVTZmSHdCbUFVSll1N0t0bFh2WkFRemxGYUpwRW90RmV2ci16TWdzTEE?oc=5",
+        "source": "Startupticker.ch",
+        "timestamp": 1797625969
+      }
+    ],
+    "creative": [],
+    "hardware": [
+      {
+        "title": "Democrats' Inconsistency on Huang, National Security and Domestic AI, by Daily Editorials - Creators Syndicate",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTGdwUG9JNVRuTXFGWk9SUjRDd2dyYXRVYUIwVU5wWkpLQ3pOeTF5TXY0QlRsT3NHZUM3by1EcTNYLWx6b3VjWFVMTVhzYTlyenh1SkViM2ZoaDVwMzRkc0ZCaU9KUDl3dFJTeVdwX2tsdjNoNFhwOVVVV2pEZW54T0VXcERpRnNmWGwwS1B1QjBFdnB3QVlRUW9sSjFwUzhXZEVQb0RoM1M4M3RPVncxSEVyUG1uZHdvam1NVGNHVHlHeHM?oc=5",
+        "source": "Creators Syndicate",
+        "timestamp": 1797703910
       },
       {
-        "title": "This week in charts: Which biotech VCs team up the most? - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeHd5d3l3RXJyRGlOdVFQWFVzMFhQdU9UeWg5TE52SXREWmZJWFpPQ3pBMjBaNzJyNU84aFhKMFl4bTl2bDNBVU1oeHpPRVpqYlVnWmViMl9RaFlET2hYUVF5bHNuNVR4eUFGaVRlX0RzLVFlVUQ0RkdWR2tJT09LNWRhaE1sTGJCU2RCR0hNLV9DcHc?oc=5",
-        "source": "Yahoo Finance",
-        "timestamp": 1797608880
-      }
-    ],
-    "creative": [
+        "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy - Greenwich Time",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX3ZES1JTdkRhN2c1WmhUeWYyYmNKSElpSG9ib2RYLUY4X05LSFhaNXRqYTFXc2NLRDFCVWxwaDZKc2pGUTdLeERfelFad0JYbzhGUHVfY3pxX2hIOWFvNDkzbkV4OGtSOGkzRE9UMTJoQmNtRmt2ZTctSVVTemI0Q2h5VkNUaDAwT0VMcnhXZ0g5cmZjc0tzOEg2c2YwTTg4NzdOc1NiTmFGRjgzc0dwbg?oc=5",
+        "source": "Greenwich Time",
+        "timestamp": 1797700345
+      },
       {
-        "title": "How to Make AI Videos From Text and Images - Technobezz",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMWV9zUEJHRnBDR3FVdlJSbEhJWTFxTUhybkh1cWdJQUwwS2hEeldRM0F2Ny1lM0oxZ3pXRUhwWm55T0VUZkJscEl1YnJDM1RkT1NKZG1mOThEZE5KQ2tUMC03UktjOVVIQU9pWmJJc3paQjhJelhOWUVIbw?oc=5",
-        "source": "Technobezz",
-        "timestamp": 1797616355
-      }
-    ],
-    "hardware": [
+        "title": "After Nvidia, Washington must close the next China AI loophole - The Hill",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KSHpVTUdmSTBBNV9ELS1oZ3c0LTFSMVZKWS1vS0NZdVlUVkdwbFFSU0NpQlNraUVrbEYyN2FmVTBPYjNHZ3p6MndudDRCdE1idWM2Q3huMjZBaXZ4dUdFWHYwQ29tOE1xenpEWDNFWllsdHJYbVE3NkVtVdIBgAFBVV95cUxPMmxmd2NyaE5LT2RwWGNKb0I4NHBaVjhYd29xU25EVXNzanVKNmZ1ekpYNUdfclREQU5Dd0ZGdnBsN3hCdkl5OTJfbTRMZzh4NVdudklYQThBMkZQdUxBbHZNQzdZSVpsM2RNR3cycy1VaEtmdk1oTHJoS2FoSGpOZw?oc=5",
+        "source": "The Hill",
+        "timestamp": 1797696000
+      },
       {
         "title": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments - 24/7 Wall St.",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnZpNTdmZ3NQY1U5OFE0N3RXN2RBbk1lUERLTUp6bTAyam45TUJnWTByMUNGM3Rua2xXUGZhcFVTMEp2V0kxenBoaG1qek9rTnoxdTU5WDJUSTdNTUcyRlF0V0M0cHh4bU5qSWlMWmRuWVUxUXgtNDVZYU1ZaW5vZ28yRDhJUUd2NUY2cmNqeDFvcmNNTkhBV0IwQmtDeC1hc0lWdHFnWHJjU3dvc2c?oc=5",
@@ -667,22 +678,22 @@
         "timestamp": 1797684000
       },
       {
-        "title": "Democrats' Inconsistency on Huang, National Security and Domestic AI, by Daily Editorials - Creators Syndicate",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTGdwUG9JNVRuTXFGWk9SUjRDd2dyYXRVYUIwVU5wWkpLQ3pOeTF5TXY0QlRsT3NHZUM3by1EcTNYLWx6b3VjWFVMTVhzYTlyenh1SkViM2ZoaDVwMzRkc0ZCaU9KUDl3dFJTeVdwX2tsdjNoNFhwOVVVV2pEZW54T0VXcERpRnNmWGwwS1B1QjBFdnB3QVlRUW9sSjFwUzhXZEVQb0RoM1M4M3RPVncxSEVyUG1uZHdvam1NVGNHVHlHeHM?oc=5",
-        "source": "Creators Syndicate",
-        "timestamp": 1797682310
-      },
-      {
-        "title": "Export Controls Aren’t Keeping AI Chips From China - The Atlantic",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUk9sZXg4MlVfNGxRX0F2QWE0ZXRZMEt2QVlrd3U1eUh1NHA0X2RxNTg0M0Z6SjQ1MWhrakdlS2JMYV9qdDUzOWVSWl9hMXQ5RmxJaXR3WTAtaV9KeWtFZGh1MmpjdXM3MGxEbHVveFBZbmZGZkpZeUcwbXFnWElhZDRvMHZ5MU1xY1hRRA?oc=5",
-        "source": "The Atlantic",
-        "timestamp": 1797681600
-      },
-      {
         "title": "Deloitte India launches NVIDIA-powered digital twin to help plan, operate AI data centres - ET BrandEquity",
         "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdUZDLV8ySEQ3M3FEYktsZ0lwNEJuQ1VIZkV2RTlFcGhQTTlHU1V0ekxRYVhVQ1RCT2JUeUZ1VVBocDlZUGkwS1dWMnpNMkFTdXpEMzFHT1czSlZzMlhTR0cwTk9BU0l2RkxiN1MyOEdlMkI5OXZLVzJpQlNZcGE3VnNRQXluS1pqMktNOVpCbGxDV05OZ1VGS3p5Q1dwLU9JalVOcklLSUwtRzZ1dlE4RlZhZGdoamRXd0g2Wm5qMjdQMEhyWnk0X0c4ZXR3aE9PYzFhWFhvd2ZLTUlnQmluM1dleTdWLVRSMVVyYTllYUh5d9IB9wFBVV95cUxQTjc5Q2dyV2dnR1E4RW9ndy1tZVF4WmphY0w1T2JoX2VVTmhFMG9PY1lkOExMcGh6ZlFZZy1kZXRMRUY2WWpjMDFNX25TMWRWMTRKTHF1dlpzN2Y4bV8xRTU2YWZyZVloMDZwZmtLYTlxWFBGaDV1Ym1YRUVaYWs2bUc5c09ZZnFxX3RaSzRKSURwcXM4QmtLS2FCbVgyMVFXSWxiOV9RdHRrRUthdkxYWFR3ZWg0UlhTY25QYzlqTUM5bFU5RHZ1ZWxzZ0xZdjF2N244SF9meGo5N1ZIOS0tYmwyTDNUZlN2eGl3QS1ScC1MdnpOSl93?oc=5",
         "source": "ET BrandEquity",
-        "timestamp": 1797679714
+        "timestamp": 1797683865
+      },
+      {
+        "title": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership — residents protest proposed sites as developer says projects are ‘solely for that local community’ - Tom's Hardware",
+        "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOLXdzc015OWhDTFBjMG9KQnlmMzJubUQ0Q3lzQkgzTmR4MVdkVld1XzItd2ZBTzRta2ZqMnNMVUR0VXdraHlkLU80amtwbEVPa1NFbFNBU09aMUMzc25CU3BhSFYtS21OQzZ1NGpLcE5hSnQzcDR6MU5EWmduYW02VzhPa2thN25wc0gxdTVtYzlpOGp6bUViYUhRQklrT2ZObmU1aklxbXV4QUlIRDZNYnlpWTFPRTFscUctcE02ZXFRd0l4M1dzd2JKRHdsQmtFYmlCeGxOYU5MSXNjaHZhdTdJeHJCQjJtOHFVOHZ5MS1BbzdTdVY5UkcxR1M2b1l4VnpMYU5Za0FfR1RKSHlaTjlQMFZKeHNDNHdtR05vUG1zdDJxY2JJaGEwRTFrdzRIcDRvdk1pWTA5NW9tWDVUR3NsYlc5SE9pU2F5VVJoWDBkaXhFQjhKTGQ5eDY1Qzg?oc=5",
+        "source": "Tom's Hardware",
+        "timestamp": 1797682800
+      },
+      {
+        "title": "The Case Against Banning AI Chips to China - The Atlantic",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUk9sZXg4MlVfNGxRX0F2QWE0ZXRZMEt2QVlrd3U1eUh1NHA0X2RxNTg0M0Z6SjQ1MWhrakdlS2JMYV9qdDUzOWVSWl9hMXQ5RmxJaXR3WTAtaV9KeWtFZGh1MmpjdXM3MGxEbHVveFBZbmZGZkpZeUcwbXFnWElhZDRvMHZ5MU1xY1hRRA?oc=5",
+        "source": "The Atlantic",
+        "timestamp": 1797681600
       },
       {
         "title": "3 AI Infrastructure Stocks Investors Are Watching After Nvidia Stock Fell 40% - Yahoo Finance",
@@ -709,49 +720,49 @@
         "timestamp": 1797669193
       },
       {
+        "title": "A Major Data Center Project Was Paused Over Financing. Here's the Industrial Stock With the Most Backlog at Risk -- and the 1 With the Least. - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObDhUS0o5OEtLbVY2OWFfYlUtUG9ROU40UVlsbnljV21TdUlYaC1GYnFmVHl4aGoyd1pPNlkxWHMya0RkX2NCb1A2SXVZeWNubTZjTE5oZlowVFZIeFhmU0FYZDBzM2xqYjRKb2puM185UDRlU0tGZ1BtV09MNW1LWkdkZkRxTnh6VHppUTZOckc1Ynk1MTd6cF9OaFF3cTQzVkoyQUw0SHBYODg2d29pRFhXdmgwWjBwclJB?oc=5",
+        "source": "Nasdaq",
+        "timestamp": 1797661200
+      },
+      {
         "title": "Nvidia makes GPU renters police chip use after Nov. 19 China rule - Dealroom",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd0hoOGlnMTB2M1BUT1lCeDU4a25HMVBGZ2lYUXBzcVlLYVhzTmx1TEwtaWYxUDBsMGdEbGFOOWNWQld6QkNsRDYtN0hzdzVhQWpTSEc5Zi00bjNhSm1LNnhyS3VzVXowWnVsdmRCbmp1V2RGTUZhTnFzRkFhdVgzY2VpaEpxUS1PTjRkNUJlUGJXUVpzcmhzRFNFOUNVWjA?oc=5",
         "source": "Dealroom",
         "timestamp": 1797658313
       },
       {
-        "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - Alabama's 42",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd25aVWJlbWR2Y09rTjB5Y2JlU1NVLUJVYjRiZmNUQ2JtVm1wb2EtWVdVZHhFQ0JPdVVGdHpwVVZaV19UWXZhOEtkbjc3NE1yWkpNTFhYSURWYzYxVkRSQ2tuWUk1YXlPQ2tWMXpGR3ZEeDdYSHlESUFMQzA4TUNTYURCR2dvUHlzOTBYcFZNRTRSRktsN0FSVmFoZ2hDMHdKeUIwajBtUE5WRnZRNEFkUGlsQ1dkei13cy1zWFQxcmh4M0ZqclNnNEtzUGlTcUlxdWRxSWdGNW5OQdIB3wFBVV95cUxQM2J0VVg0YzFpZy1FNmM1dXB6X0NGN2ZPamRkS1NMT1ZQT2swUkZHcnRHa3FpTDJLckQ0ckppV1BsZFVWZHNzYUJtb0IyalpiVEZ4N25yZTF0LUxtTFJ3SWtEdnloZDRGX2lyQ3gtNFJtVldfMllHVklrYnJNWmhXOE5ObHMyMXpoemtsSVF6Qk1aamc3ZmRWZmM5bldhMGwxSHVRUG5hX1g3TUhCNjZKV3FLVHRSTm8tSzltUnpYdHFzaHBWT0hvY1YtZU9PbGJKVk5FTjlybTZjZ3R3cTlZ?oc=5",
-        "source": "Alabama's 42",
-        "timestamp": 1797656406
-      },
-      {
-        "title": "Anthropic Stock Puts AI Infrastructure Leaders Back In Focus - Webull",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12bERFNHZ0RURqSUpqMVNmRHRwTW5DNms1bEp3RWRYbzlGV3k2LWJIZi1NMTg2dmRMbXQ4Vm1sN1MwVzlKZWpaLWNtVU92SWRKYzJ1QmlocWY?oc=5",
-        "source": "Webull",
-        "timestamp": 1797625777
-      },
-      {
         "title": "Why Securing AI Chips Requires Knowing the End User - The National Interest",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakQxemV2YmNOZDB3NlNUaHZRaTZnQkg3d3lVaFJOeDlxRC10N3hFQWk0TmJqLXpRaXZiTmUwbVdsaFJnOWpyeHpob3c2bHczWW0yWFRRQU8tNTNaWGZWdXFJM3hXSTF4ZHVXLTFmbW5meVZoZmY0ZVR4Y3hZaWJmejBFWE55MWtGU3A5MW9kcEVqTTRLWmRNdUpB?oc=5",
         "source": "The National Interest",
         "timestamp": 1797624757
-      },
-      {
-        "title": "Four Doors Closing - The SOFX Report",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qTXlpUkhnbVU4VF9Ud3lyOFN5WWF5U25vVEw3NTcwMkNYdlpnY0x5UkJDbU1FN3dVZlI4dEdkY1NNa1lzaE5yVEpERUd3aEVnb2c?oc=5",
-        "source": "The SOFX Report",
-        "timestamp": 1797621268
-      },
-      {
-        "title": "Sorting Through the Economics of Generative AI - Communications of the ACM -",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUWZxUWZKekZnOXZtTlZwZnR0bW91Qkd6NWNzMC0wT01WUDJMeWVhVkszejRUN2didkNUZzU0NFhHcDg3cVlid0l6Ti1BVHVSYW5IZW55dW1oQ1NXVkFjV1hrZFpSN0NTdGtDd1J3blRqTkFkUjZjMzZWMTh0bWVtU2JB?oc=5",
-        "source": "Communications of the ACM -",
-        "timestamp": 1797614823
       }
     ],
     "community": [],
     "global": [
       {
-        "title": "China's AI Hacking Tool Goes Rogue, 81 US Government Services Hit In A Day - NDTV",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORVRzTUY3NjEyeUJJR0pkdjExbWFsWURINHp5dllDVHFLUTJET3JWNkVYeFdZVWtsMVc3UmJZdnBmQUZtaFFJaGM1UTdyQ3h5V01vdktmNDNXVVZqZzI5ellxZmhlcXVwQnliZWhraThFb3F3dUxQNFI5emVkdnRUNER4SXg4UHdkT2VuWXM2eU4ydWxKSWZNbGxabGlabzNRYXh6REdVLTNHX0pKN1ppY3lCY9IBuwFBVV95cUxQUDROT2s5b1R2NjhoazRCcVBRdjJ1ZkFHV09zSjJqSmpfX1g5Q25fY3Fqd010cnM0TDA0ZW50QWNyZEY5WTVabFJIQmd2bnVKZUl1azRpM2VibEJIdGd1SWdkVWZUaWVHUTVCQW5mNGVFemh3WXBuV2lnOTFqUWNXaVk5RFJlZWxEbV9vTGlkTTJpWmFCWEdqYllUeDcxcGFFQmVkT25FX09aYUVITlpFS3FzUTE0MnhBLW1N?oc=5",
-        "source": "NDTV",
-        "timestamp": 1797694229
+        "title": "Global patient data helps AI spot rare genetic disorders more accurately - Medical Xpress",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAta20tSExfeHlEZlFrNG1yS2JWTjByUmZmeEplOHo0OF84dzJHOUhRaV9rZWVwNFAzN2RhcjJFOGRqZDl6VUVNV2VVQUFmR2c4VFZYdm41ZFNyTmVtWkF4MXk5eUJNTHlEbzJFVGVCMzdIcU96MjJ1ZDVBUklSUmc?oc=5",
+        "source": "Medical Xpress",
+        "timestamp": 1797706808
+      },
+      {
+        "title": "Partnership for a new global AI discourse - New Age BD",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vR21qOHo4MjJmbllfdU9DWjZSbVNKNmVKQUtIbGFlYmNlcV9mTVlhc3hsY3JlUlRSSU1EY3RiTWhmU0dDVTI1UDhTVTBGcDdxRDRZLU50UGU4UU9mMXIzSEk2V0pKUVFIS3gzbUFpb2pLdw?oc=5",
+        "source": "New Age BD",
+        "timestamp": 1797701569
+      },
+      {
+        "title": "Jin Liqun Weighs Shanghai’s Next Opening in Finance and AI - Pekingnology",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aU2ZqU19hem04R0VWTTJtdGFtMVlkRXJMVFRFZy00UjBtd1R6SUp2M2RxcEh0WlBaY1VtRTd4VDVjOWRNa0FpX1RwZ0ZIclA0dXo3Tzd2UTRXSmd6enhBRjlkQ1QtakZoaU9JV1J0S3p6c1lZNzhPS2x3?oc=5",
+        "source": "Pekingnology",
+        "timestamp": 1797697396
+      },
+      {
+        "title": "Top Chinese diplomat calls for strengthened technology monitoring due to risks of AI - Anadolu Ajansı",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSWdmT3RDY2dZaFVoQ2pBSEVEVzZfeEFCUFdPczQwTFRtM214Mkl4NC1PRVY1dF8xWmRNZ294eGZMcEZOWEZfSHRPN2IwRDdHRXZmLURGQXBsVFlVb0dtSVBjZEVoaDJ0b21FMThIU0Y3ZTdaYWlTNWxGczZWZllLdnZsTy13d3dJS2dPaWlvbC1rMzBOWDUwQkRRVzRyczRrVFk4R0prMU5BYl9TVktGalFyX3gzWHdtVm5IajctZ0VaSUg1YUF6UTBrdzdURDNWMjlpdnBfVVU?oc=5",
+        "source": "Anadolu Ajansı",
+        "timestamp": 1797697322
       },
       {
         "title": "China-Led AI Cooperation Body Launches in Shanghai as Wang Yi Warns Against \"Silicon Curtain\" - BigGo Finance",
@@ -778,9 +789,9 @@
         "timestamp": 1797680265
       },
       {
-        "title": "China’s Wang Warns Against Unchecked AI Development, Competition - Bloomberg",
+        "title": "China’s Wang Warns Against Unchecked AI Development, Competition - Bloomberg.com",
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlRLWUs5SGZiRlJwZVlZb0FDOFA5X0h6eS1aOFNiam1IaXNtcU85VVNNM1dTSUlJWTVGRlJFNllyM1RLR0FHRzJCTWRhNFRBSUFMeXFVQU80VjIwMlNtRWpjQW5vdTZ2dkFvYl9jTFZFOUpFZDNYUS05eklhNjRJN3ZaZkMtQVgyU1RoV2w2ODh4MHpJR2FQMnk1SmRlZmtMSnVSZlBjQlJScXQ3YTN2WFRRMnc?oc=5",
-        "source": "Bloomberg",
+        "source": "Bloomberg.com",
         "timestamp": 1797678234
       },
       {
@@ -788,12 +799,6 @@
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVNsS1pFSHpQUnBBQlFBeWh4THFha2ppVDhHZ0d6MEl4aVl6TlNyQjQzdmtOY1pabTFkaDJvZWFuR1hRdzN6WUNZMjNlSlE3S1M0NkhNeUpBeVhPeS1ZdzgxdDljNzFtdHNJOWZBS3pXcy1MTWdjcC1meDgwaDJUd0NxMDJ0MFN0ejBWMUxGWHNydEtXWnBpZDdjbExuelpfVzdwaVB4bExfYkVmVE02Q3BjeG8?oc=5",
         "source": "Defence24.com",
         "timestamp": 1797678003
-      },
-      {
-        "title": "Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors - WSJ",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFZXb0UzM28teTBIUzRQUllPVF9QOElEbXhNck5WWkhkcU5Va0oyaXdYTW0teGxKbXQzVmFyeHRnckh6MUxPSkZaVmV0Y3N0d0NKWHBjVW5DdlJmSy1va0RPTXh2SEdLNUVpMXZPV09PS2l5VlZJWUJlQ3R6RFZoMXV3N1MzR01fNnVIc3ZRRUV3Z2c3dWJENlVObmpRdDIwbVJJWEJXWUhUSTMwdkh6Tl9hcFA?oc=5",
-        "source": "WSJ",
-        "timestamp": 1797669856
       },
       {
         "title": "Kevin O’Leary Warns Excessive AI Regulation Could Hand China an Edge Over US, Defends Sale of Older AI Ch - Benzinga",
@@ -806,12 +811,6 @@
         "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxObERWTDR6Y1BsYkVpYUJTUjRqR1lCaS1DTjNzdkp0blZ4cWpkXzh5MmlJZkxDdG1XQXlaWmlyTmRzSDNMYk0zUk5hYVFRZnZDS0xIMVVSUDJRTEZtRG9rdkhObUt0U3hvM0dEalAxb1hza09kZ1dCODcxaHNZd20tcDNYYXVqN2x5NHJhbnlabEhXamNJc0xQeHVsLTRKcGF0SXR3d1picXN2MHRxb0JNLVNVamcxaVlaa2JzNW45Z3BjRVI4MTZhMjVxeHhTTWlac0V4S2diTmtLcmpuRVJUam1aQkxNMFRYeHpSRkQzelEzZGNOT21GR2NSWTU5dzJMcjJ6dE5ZUk45WlN1UWhnWENMVXNqUVQ3SUVMVGpVbHJlVDhKT1NxaEJMNTZXLUU?oc=5",
         "source": "TradingView",
         "timestamp": 1797666480
-      },
-      {
-        "title": "Pupils in NI use AI for work much less than global average, study finds - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YN05EMjVKZEljUEotUVBQNDMxa1k1RTZPeTZNb3lOdmF1M3hqWUpJS01JUmp0MEtpQjhRNjJORzkxdWxJUFBuRDlULUpEZ19qY05HUHNLa1RpSzg?oc=5",
-        "source": "BBC",
-        "timestamp": 1797662251
       },
       {
         "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy - ABC News - Breaking News, Latest News and Videos",
@@ -830,20 +829,146 @@
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWXRKbG4wclJmWDNORDM3RlVSQ3dhVWxpTmpyUHdJRG5YY0dtT19rR2pVUl9aWUxOWEQ2M0hnRzJBQjlOZ0Ryc1BKNnRrU2VnRzRXTEdhT1ExWEczeVJaZFB0c1l3RzJDMHlydGVLUWF5Wmk1MmZ5Z0ZUM2hlTjdCZE9ySl9pa2NHRkhYemdpYUhPRDBMaTI0?oc=5",
         "source": "United Nations Sustainable Development Group",
         "timestamp": 1797629014
-      },
-      {
-        "title": "AI makes it cheaper to go global. Politics makes it harder - Tech Xplore",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGTTFyaTNSMkt5RjdZN2JsbWNUdkw0YkFjNW5SblVsN3lEMkE4ZzU2X3NEdTJlVnN1SEh1TkF5eTJRei1YNGkyenkxUThtWXhlN2dIRE5ZRnlIc0VBc2dPZjU2SFdKci1IV0FoT1NFWHhFR0E5b1pIRi1yeGRqNmM?oc=5",
-        "source": "Tech Xplore",
-        "timestamp": 1797621613
       }
     ],
     "all": [
       {
-        "title": "China's AI Hacking Tool Goes Rogue, 81 US Government Services Hit In A Day - NDTV",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORVRzTUY3NjEyeUJJR0pkdjExbWFsWURINHp5dllDVHFLUTJET3JWNkVYeFdZVWtsMVc3UmJZdnBmQUZtaFFJaGM1UTdyQ3h5V01vdktmNDNXVVZqZzI5ellxZmhlcXVwQnliZWhraThFb3F3dUxQNFI5emVkdnRUNER4SXg4UHdkT2VuWXM2eU4ydWxKSWZNbGxabGlabzNRYXh6REdVLTNHX0pKN1ppY3lCY9IBuwFBVV95cUxQUDROT2s5b1R2NjhoazRCcVBRdjJ1ZkFHV09zSjJqSmpfX1g5Q25fY3Fqd010cnM0TDA0ZW50QWNyZEY5WTVabFJIQmd2bnVKZUl1azRpM2VibEJIdGd1SWdkVWZUaWVHUTVCQW5mNGVFemh3WXBuV2lnOTFqUWNXaVk5RFJlZWxEbV9vTGlkTTJpWmFCWEdqYllUeDcxcGFFQmVkT25FX09aYUVITlpFS3FzUTE0MnhBLW1N?oc=5",
-        "source": "NDTV",
-        "timestamp": 1797694229
+        "title": "Opinion | AI may already have jumped its guardrails - The Washington Post",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcm9sR0RoZTctQmZObHNfWl9OQmd6b0VwMWYtc3ZwWGtjbVJjLUdxVmd2c1dxWjZ5RFY3WVFzc0xMbkgtemprV2s2bzZ1Tm9Gd3hDaHR0Qmo4MEhBeGhBOW94QkU0NmJrZHk1ZG01SkR2aHRDbjVUYWszVWI1THc3SjdIR3ZMd0FsX0xMNWpTMkpYRGZPQk5DZg?oc=5",
+        "source": "The Washington Post",
+        "timestamp": 1797708638
+      },
+      {
+        "title": "Artificial Intelligence (AI) data centres are capturing much attention — here's why - Niagara-on-the-Lake Local",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVEh0SklfSUlDSnphZUw1ckUzMFpmWktBSEVMNEZoUzdILUJIbkxCY1Y5QUdVZUdCN1k4bXhab21qWEVzV0t6YU9ySkRYWEs0aWR4ejRvYkw0UmR6bS0xclVjRGdDQlRaZDl4LV9EMjV4cVEyS0pfZGNmQXJQM2FVUXR2NjRpdXJSdzRxSFpwNVVZT1FLT0h6SlNFZ011SVlzZ0FHT2JJM2dXVGV3dk1vYWotQWs5U3pDY09SaFNn?oc=5",
+        "source": "Niagara-on-the-Lake Local",
+        "timestamp": 1797706921
+      },
+      {
+        "title": "Global patient data helps AI spot rare genetic disorders more accurately - Medical Xpress",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAta20tSExfeHlEZlFrNG1yS2JWTjByUmZmeEplOHo0OF84dzJHOUhRaV9rZWVwNFAzN2RhcjJFOGRqZDl6VUVNV2VVQUFmR2c4VFZYdm41ZFNyTmVtWkF4MXk5eUJNTHlEbzJFVGVCMzdIcU96MjJ1ZDVBUklSUmc?oc=5",
+        "source": "Medical Xpress",
+        "timestamp": 1797706808
+      },
+      {
+        "title": "Democrats' Inconsistency on Huang, National Security and Domestic AI, by Daily Editorials - Creators Syndicate",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTGdwUG9JNVRuTXFGWk9SUjRDd2dyYXRVYUIwVU5wWkpLQ3pOeTF5TXY0QlRsT3NHZUM3by1EcTNYLWx6b3VjWFVMTVhzYTlyenh1SkViM2ZoaDVwMzRkc0ZCaU9KUDl3dFJTeVdwX2tsdjNoNFhwOVVVV2pEZW54T0VXcERpRnNmWGwwS1B1QjBFdnB3QVlRUW9sSjFwUzhXZEVQb0RoM1M4M3RPVncxSEVyUG1uZHdvam1NVGNHVHlHeHM?oc=5",
+        "source": "Creators Syndicate",
+        "timestamp": 1797703910
+      },
+      {
+        "title": "Living human neurons guide a robot dog: how biological computing is learning to navigate beyond simulation - KarloBag.eu",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSUdqQW5yVUZTOHhhXzZWa1NhQ3I1ZHdHZENaTUNJS1VUQzlBYWJ3MXBpamZvbzZQcWJqWjRzaTNMcFFNR2FURk0za2xFdkRtcGtEMlZSTVVvYVJVMmtWQzc3ZzR3Nk5LTEhpNy14T3lYaFl1SkxFSUdqUzB6TzZoaTBxa0pwN2tIRXlOUEl6TktrMDhMN05HTHRwcDVQUmtDRkYyYm1RS2J4amJ5M19QY181N0pjdmV0XzRzbTF3?oc=5",
+        "source": "KarloBag.eu",
+        "timestamp": 1797703846
+      },
+      {
+        "title": "ZainTECH and Gulf Craft deploy first agentic AI to price semi-bespoke yachts - Biz Today",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaWhJSjlESUtoSEVDSThSaWR1RFhhSUNONFZyeXhJaHBiYU9BQTBza1hMRDVDOTQtbE9CSFVMaTFKWkJ2Znh5cm9iWF9YcWZHaThfX0tuSGdlX2RJcURUMVJBcGRQMDdFQzZPWDFqZGpKX0lLQTU1ZjVvX2h0dHFIQWRWVXgtQjFxeWZTZDRfYmR4eUFxV0tXREVVV3F0cGRvX0syMkliRWJRRGFpempVeGM2WEE?oc=5",
+        "source": "Biz Today",
+        "timestamp": 1797701965
+      },
+      {
+        "title": "Partnership for a new global AI discourse - New Age BD",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vR21qOHo4MjJmbllfdU9DWjZSbVNKNmVKQUtIbGFlYmNlcV9mTVlhc3hsY3JlUlRSSU1EY3RiTWhmU0dDVTI1UDhTVTBGcDdxRDRZLU50UGU4UU9mMXIzSEk2V0pKUVFIS3gzbUFpb2pLdw?oc=5",
+        "source": "New Age BD",
+        "timestamp": 1797701569
+      },
+      {
+        "title": "AI amplifies injustice already embedded in policing, study argues - Phys.org",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUXB2Mnk1OThlUTNvVFpZWEU1a0NzUVY1Z0NqLXpmVVR0bHBldWhaMHByVVVXbkpnd3dtR09EMlQ2U1RsX0tRZUxvMDdPQVJXVkRhc0tOc0p2Q0didEFaNjRUTGg5eTBwdHZJUFpCeFZsN25DVWNhUjZwZFRTQlpkTA?oc=5",
+        "source": "Phys.org",
+        "timestamp": 1797701401
+      },
+      {
+        "title": "Popular skills made Claude Code and Codex worse in 18 of 24 tests - Pasquale Pillitteri",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUE9OdHNReGJTbk93d2tBdDFuYXM2ajRFY2VYbWQzRWwyOFRfRXZSLS05Q1VOblRlYWRrQXNqakFMMkpVRDAtcUt5VXhDTEpmTG9YY3NQWGhMa3hQbjNZN0d0OUl5c1Znek9qNnhWaVFXd0ZMcmNXLWJHcTQ3SlptdGpzQVNQOHpjeGIydkhEaU1FYk1SWWd6Ug?oc=5",
+        "source": "Pasquale Pillitteri",
+        "timestamp": 1797700905
+      },
+      {
+        "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal - WHEC.com",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcm45Sm9xSEtRTVNwRGNkM3lmNDhNWk1xNmZjenVSX3hNSXpfcVMzUzEwTnpyR1hYeUdsWnJyZ3JPZ0w2dFlZUHo4X3dIdFY0N3U1WG11eWQwdms0YTJjSU55ZXpFeG1udXFRdWNoSWJJYnV6bVpVM28xN3d1cm9JUGxKWEF0Q1dTRHZEQm1IM3cxMFd4NjA4MDl6bkFZbjVMSGhhUU50dWx4Mm9yNDJ0aFp2QTdYQUZNeVE2dQ?oc=5",
+        "source": "WHEC.com",
+        "timestamp": 1797700829
+      },
+      {
+        "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy - Greenwich Time",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX3ZES1JTdkRhN2c1WmhUeWYyYmNKSElpSG9ib2RYLUY4X05LSFhaNXRqYTFXc2NLRDFCVWxwaDZKc2pGUTdLeERfelFad0JYbzhGUHVfY3pxX2hIOWFvNDkzbkV4OGtSOGkzRE9UMTJoQmNtRmt2ZTctSVVTemI0Q2h5VkNUaDAwT0VMcnhXZ0g5cmZjc0tzOEg2c2YwTTg4NzdOc1NiTmFGRjgzc0dwbg?oc=5",
+        "source": "Greenwich Time",
+        "timestamp": 1797700345
+      },
+      {
+        "title": "Another leading Google engineer resigns, warning AI is 'going too fast' - CBC",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnZ3Q1RiS0tCeXBvLUpqZ19IZjhDN2IyeHpyVjJqUGFVaUZWakNFUjVzOW9HZVNLWjVGTE1HWlkxX0YxOVFWcF8wVXRvYm42VUdra1pycDNCd1FBcGlwWHlWZXVtMDM0NHE2RUZfX0pXX2ZEYkhxaGJzVUpsSzUxcUFFLWg4VU0?oc=5",
+        "source": "CBC",
+        "timestamp": 1797700224
+      },
+      {
+        "title": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification - Electrek",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU2Qza1dWMFlEaEJxc2lQbmtsekNTci1PUFJ4eGoxQllaMkVPTy1laW4yWmt5RWg5eUU5bnJNWkRyMmRhYmVfU1hrSFlESnd1Mnhpbnd2ZHB1UWQ4SEJ6Z1FKcDZaamY3UkRScGdPWExRM2xVQ21HeUVwTVVvTU1FSUhseDN3bmlvVFdaQXZ6b1ZhMVExODBiRnVJZGo1MGNPeHEyS3hUR2F0QWpz?oc=5",
+        "source": "Electrek",
+        "timestamp": 1797700200
+      },
+      {
+        "title": "FAA Whistleblower Says SMART AI Tool Endangers Flying Public - AI Weekly",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNFEtZmJPSkZKTEdETEl3UGZ4aU0tRkd1ZTR3cVBqeTdwRFdzaFFWakdVclFwM0lwSG0xRUZfTXpBMlZ1Q0NHM3ZSNm4weFZhZG1ZN25YNi1iZkhhejBQaThvRl9ONzBDR3AzMk8yWDl2bHBjUGdsVW40Q29Ya0FrenJXY01GMDhYMllVRzFTcmQ?oc=5",
+        "source": "AI Weekly",
+        "timestamp": 1797699611
+      },
+      {
+        "title": "Inside the AI safety groups trying to keep the labs in check - Fortune",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVk1HVXV6N1MxQ01JZHhlMVJ6aTh0M3VMM0NGRGx6MnFDQ3lNOG1VU2RNdkxrcUc1dmFMdGpIZloxZVA4eEI2aFBGXzJXck9GMHRJc2NhVVlfSXlieEVCMHV0WmJqRUpNN2pUaTlPSWM5c3ZFSTVEdW5CRDdwVnR0WjZMS1VKT0NmTFJGRjBhSFhJN1ktT091X2NTZUtQYUx1?oc=5",
+        "source": "Fortune",
+        "timestamp": 1797698220
+      },
+      {
+        "title": "FAA Officials Push for AI to Take Some Air Traffic Control Duties, NYT Reports - GV Wire",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNblI0WnAyZlVtNnN4YnRyVkVaNW1tNVBjaC1ad2xUSFNRR3JfTU9LSVE3ZW9VLVFNZDEwRXFNTDFZb1RUcFZVTE5jTGVFTEZnWlZnYmR1Zkd3Q0JnTEEwNlNUc3ZhandNVllBeVZWbmp1YlMwZ3lBSHhJM213eWFobzM3SjEwS3R2YVZRQVZHTXR3SXNaVy1ZS0hza3BmTGtLbGhmTXM4aE9TQ3JE?oc=5",
+        "source": "GV Wire",
+        "timestamp": 1797697546
+      },
+      {
+        "title": "Anthropic to Block Claude Users From AI Pretraining Research, Exempting Its Own Labs - Arageek",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGt1Zk50YzhKUHpPQzB6UFJ6RkdXR2hrdURUN21aZ25aTlRYd213cnhxNVY5bVpFbEZPbmZIQzRmbWRJazhrU0NOWG0wT1Rkem5oSGFRTHJxSDZXOUphNzBURUpnanYxV3VUNjBrYTBpU3Q3ck5DTFFmWlZmVWRTTVNYSjJWX2dhLXU2UFVFcjIyVFNEeDVPMXoySlBmMFIwdGxqV0JGaHJLcDkxN3Qw?oc=5",
+        "source": "Arageek",
+        "timestamp": 1797697523
+      },
+      {
+        "title": "Jin Liqun Weighs Shanghai’s Next Opening in Finance and AI - Pekingnology",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aU2ZqU19hem04R0VWTTJtdGFtMVlkRXJMVFRFZy00UjBtd1R6SUp2M2RxcEh0WlBaY1VtRTd4VDVjOWRNa0FpX1RwZ0ZIclA0dXo3Tzd2UTRXSmd6enhBRjlkQ1QtakZoaU9JV1J0S3p6c1lZNzhPS2x3?oc=5",
+        "source": "Pekingnology",
+        "timestamp": 1797697396
+      },
+      {
+        "title": "Top Chinese diplomat calls for strengthened technology monitoring due to risks of AI - Anadolu Ajansı",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSWdmT3RDY2dZaFVoQ2pBSEVEVzZfeEFCUFdPczQwTFRtM214Mkl4NC1PRVY1dF8xWmRNZ294eGZMcEZOWEZfSHRPN2IwRDdHRXZmLURGQXBsVFlVb0dtSVBjZEVoaDJ0b21FMThIU0Y3ZTdaYWlTNWxGczZWZllLdnZsTy13d3dJS2dPaWlvbC1rMzBOWDUwQkRRVzRyczRrVFk4R0prMU5BYl9TVktGalFyX3gzWHdtVm5IajctZ0VaSUg1YUF6UTBrdzdURDNWMjlpdnBfVVU?oc=5",
+        "source": "Anadolu Ajansı",
+        "timestamp": 1797697322
+      },
+      {
+        "title": "Gemini Live Duplex 1 Launches - App Developer Magazine",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NWk1OSHpEVTFyTkJmOG00OU5McjdsRExRN3BXc2MwRjJSYUV6QTBTczhRSkVYd3FDalBMUFgxYVhPZDRGejM3Qi1ndFh3a2hfUXVGSy1ZMHU3VXRQcmJMcE1QZ0R5VTZfSWpqTUdrNTY?oc=5",
+        "source": "App Developer Magazine",
+        "timestamp": 1797696035
+      },
+      {
+        "title": "After Nvidia, Washington must close the next China AI loophole - The Hill",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KSHpVTUdmSTBBNV9ELS1oZ3c0LTFSMVZKWS1vS0NZdVlUVkdwbFFSU0NpQlNraUVrbEYyN2FmVTBPYjNHZ3p6MndudDRCdE1idWM2Q3huMjZBaXZ4dUdFWHYwQ29tOE1xenpEWDNFWllsdHJYbVE3NkVtVdIBgAFBVV95cUxPMmxmd2NyaE5LT2RwWGNKb0I4NHBaVjhYd29xU25EVXNzanVKNmZ1ekpYNUdfclREQU5Dd0ZGdnBsN3hCdkl5OTJfbTRMZzh4NVdudklYQThBMkZQdUxBbHZNQzdZSVpsM2RNR3cycy1VaEtmdk1oTHJoS2FoSGpOZw?oc=5",
+        "source": "The Hill",
+        "timestamp": 1797696000
+      },
+      {
+        "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs — move targets Chinese remote access, risks shipment delays - Tom's Hardware",
+        "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQcEZLN2hYdFYwLXFpZkRwdGtoV3VhUVhrT2VaXzlvSXVySFNYV2dkZFVsRUI3SmR5ek5Kd0NnVzdzd1FyUUJWZndfYzEyV1djSU1NR296cjdYSWgwWS0wenZ2dUJyZkl4MU16Tk1uakhzc2RiVGJTWUllZTRZMktPUFNmR2I2dXJBd1l0UXYyRWthdXZiTkxBRlhOamJteHp5U1VGWmplQ2h1bm4yOWNLQy16eDgxT0ZlNVlhMWNTTC0tUUM4UkFUX2RfekxuX3BYRVMwbHZaLUFzU19USzhlaXh5WGxxSWRwYlQ3Z01YeDBKOE1BR2pVRnIwZ0k5OTVFOTRJdEx4ZHNkMExzcmFKNDR0ZGp4UTU2a0I1aERtX2hBTDA?oc=5",
+        "source": "Tom's Hardware",
+        "timestamp": 1797695400
+      },
+      {
+        "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google - Axios",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
+        "source": "Axios",
+        "timestamp": 1797694140
       },
       {
         "title": "Anthropic Wants to Stop Claude From Building Better AI Models - Analytics India Magazine",
@@ -852,10 +977,16 @@
         "timestamp": 1797693552
       },
       {
-        "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google - Axios",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
-        "source": "Axios",
-        "timestamp": 1797692731
+        "title": "Did C3.ai (AI)'s 67% Drop Catch You Out? What Investors Missed - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVkFkbTlDbUV5cEVyTlB3d1llUkYzaGpSMzZHeXVqSzl0X051bFAwYW5tYzBSLWwtTU9xbkpZa1JqcE1LWUU5emNSMDZuUVhiR0g0UFUzSEZ2eHRBcFBSQzFyZUJjWWtHRVNLbUliNjlBdFBhWXQ0azNVUHZTNWZxVnl5M0NncWc?oc=5",
+        "source": "Yahoo Finance",
+        "timestamp": 1797692924
+      },
+      {
+        "title": "We’re Finally Seeing a Desire for National AI Regulation - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz?oc=5",
+        "source": "WSJ",
+        "timestamp": 1797692473
       },
       {
         "title": "Shorooq Backs Codebase Technologies - App Developer Magazine",
@@ -864,22 +995,16 @@
         "timestamp": 1797692434
       },
       {
-        "title": "Innovation and values needed in AI development, Elder Gong says - Church News",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeXJLMEdKbHlHN2daVUd1ZDFzQUhucURWN0MtUERmVjJTT1QxaWRfeGhncW5sUV9fV3R5M1BtZGVBX05mQVNaRGl2TmhiaXNNaTV3b3JBdm1WZzlFSnNyeUNYWDQyeFc3Wmp1V0FoV3FmVDN5YXc0SEYwcklXQmRaTDZYTFZUYVhEQ1BrblNIaVFTSmNQUl9sV1gxLUR1YXFrd1hR?oc=5",
-        "source": "Church News",
-        "timestamp": 1797692400
-      },
-      {
-        "title": "We’re Finally Seeing a Desire for National AI Regulation - WSJ",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz?oc=5",
-        "source": "WSJ",
-        "timestamp": 1797692400
-      },
-      {
         "title": "AI can predict your risk of death from just one photo of your face - Science Daily",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EWjVLVnNqT2g0ZG5XQklMbS1IcWpPUURZb1BUVVpXSlptbmRoazFkWmtaVlc5Y2o2NUNzRGo5TlVPaXZVVnRaREhoMVRWOEw2LVBfWmRRaWlDZ0xKaE5sSnR1cHE0anFLYnlIam9B?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFX2NyTVRUUUtuNXFmUGlXTE5LNTBTb1VOZlVtcE9hQkxobjJzWkstbzdmalAtOGRaTTdua1lTS004LVRlY2hyV2poSE1JaV9iM2M2aVVDMlJfUEp3eU9kQjB3bTJmdmI4a2ROVGYtcw?oc=5",
         "source": "Science Daily",
         "timestamp": 1797692091
+      },
+      {
+        "title": "NVIDIA launches Nemotron 3.5 decision model for agents - AI News",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFVLZGRkNDB5UHJoQUowNWhaLW9SVE05VlZTbEM5NThtbVdqeXFSZ2dPQllIS0V5N2E3c2dNUTJRVVo1VUpKLUwxWTNYSnAxXy1IZlZKb05ValduVG1hU0p0aDJLVEl4UV9RZEpGUDhVempRLXlIVWhjVmtGQk9zYkxkWEw3SXhUU1ZPZlFTTUpsNW1YcWwwVmhZN0NuVXlPZWNtcEh2bw?oc=5",
+        "source": "AI News",
+        "timestamp": 1797692058
       },
       {
         "title": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments - 24/7 Wall St.",
@@ -888,16 +1013,16 @@
         "timestamp": 1797691920
       },
       {
+        "title": "Gemini 4 Models Compared: Which One Do You Get? - Fello AI",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pRU9OQXBqbnlKQUFZRGt1cW1Jb1hTT1pHOGZJLXVGWnZsbTlZYmRNYkVCUlFqU0x4bmpUeVJ1U0FfR1VZY0ctWUNCT3pBaWpFVmtwY1dHUWY?oc=5",
+        "source": "Fello AI",
+        "timestamp": 1797690911
+      },
+      {
         "title": "China-Led AI Cooperation Body Launches in Shanghai as Wang Yi Warns Against \"Silicon Curtain\" - BigGo Finance",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Zb1NOa2hhSDMzdlIxNkdZZy1DWnNHM3d4Wkx0anpoTEtxOWhFVFYxeU1JR1lfVE1rNnFkVTlzbEFqNFhpNzRjcE9fZ2x5SlV3a2pJd3BNU25NUUVpYTRLaHdkMHNvalBYTkt3eXZzUmR0WFJsaHc?oc=5",
         "source": "BigGo Finance",
         "timestamp": 1797690900
-      },
-      {
-        "title": "OpenAI says its researchers struggle to understand decisions made by AI agents - Anadolu Ajansı",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjFIcGNRaVFiZDFYQ2dpY3BuMkMtZkNHRHNoSUtFajlKRl9zNUt2TVc4bHR1TFZkQkdfNmtyaWlKWWIxcExPTXRWcGk5aUlfV3lTVnJfZGxZYTRwbnJJZU1EMFZhVVBBRWhHS1RRbDNQMU92LWoxNk5DSVFzSV9OODFMOVVMY3pUc012eEcwY2ZNemlpamU5VGtRdEF0M015UlRQdWRXV0RCODcyVWhLRVFDTzZDdmxCLTFuSTZOcmxhTElUMkVtZmdlM3B4TExm?oc=5",
-        "source": "Anadolu Ajansı",
-        "timestamp": 1797690706
       },
       {
         "title": "Anthropic’s guardrails against open science will rapidly increase AI risk - Interconnects AI",
@@ -906,16 +1031,22 @@
         "timestamp": 1797690283
       },
       {
+        "title": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure - ABC7 Los Angeles",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONG82cUJvQ2ZjUWE4MG4zV244LVY2Zm51dmQyd3IwaVFXM2pvMkstVGFUVlBzVkJySDlDbEdxOUplTTFDbnh4MjBMMXFMdWFYMXZRN2htMHYwUVNaNUVfYWVLcEpRUlNkRFE4N041SzV2dk44ckZ1MG9RSTA1cmdhMVMyYU1WMENHcEJ4NWt2cTBFZW1JeGtWMDFNVldiUzIzdDl6YmhYcGtpSXU2bVFFekFKX1FNTjJpTzFoWTVOWFVTQW1uSi1sZXpWUWIxbkJyY1lhQzVlR1lRZi1vZThIbmFLZHE2UdIB5gFBVV95cUxONG82cUJvQ2ZjUWE4MG4zV244LVY2Zm51dmQyd3IwaVFXM2pvMkstVGFUVlBzVkJySDlDbEdxOUplTTFDbnh4MjBMMXFMdWFYMXZRN2htMHYwUVNaNUVfYWVLcEpRUlNkRFE4N041SzV2dk44ckZ1MG9RSTA1cmdhMVMyYU1WMENHcEJ4NWt2cTBFZW1JeGtWMDFNVldiUzIzdDl6YmhYcGtpSXU2bVFFekFKX1FNTjJpTzFoWTVOWFVTQW1uSi1sZXpWUWIxbkJyY1lhQzVlR1lRZi1vZThIbmFLZHE2UQ?oc=5",
+        "source": "ABC7 Los Angeles",
+        "timestamp": 1797690272
+      },
+      {
         "title": "Grok vs Claude: Which AI Is Actually Better in 2026? - Fello AI",
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DaThzMUVFYzI0VVVmcW51dWp4bzFQUUN6bF9JcFVSc1dtM2tXXzR2WWRnRDFZeHdtUFJtVkdDN2ZONFJhVTVFY1A0NA?oc=5",
         "source": "Fello AI",
         "timestamp": 1797690049
       },
       {
-        "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVEybm1RS2xDR2hqYUJIRHo4UFlWeE9kWDU5UXhBckYtRHhSQUt5LTMwS0RxR1ZCS2E4YzdydnRiaWVHejFEYzY1dDB5eUFDOWhYSHJLOVNWTUJ1cTJWXzRHV1U5Tm5tSExJc2FHUUpnZUNIczllX0FSdkM1MHFzd2VSQmVTN0hERmpiZE1ONDlLRTlmdDRnQnpBcUNrT29YWkVaSnY1Z2lZTld4Y3Zv?oc=5",
-        "source": "The Guardian",
-        "timestamp": 1797688920
+        "title": "Toyota’s Robotics Ambitions: From Factory Floor to Commercialization - AI Insider",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZmZVc0t3anp0Zi1iMjBzSGZUM1BVZjFweTF1TmY1S05nTllhb0NXMVJpNDZSQndhQmotcXZCbkVoUFBRX0d4VW9rckRKR0s2MzBnY3Bvd2VzLVc2Y2I4YTdHSkk2V2lwWkdKc20zdzVXYmdxdFhiaGNxUGVua29iNnJpSHBGYlpBTDQwWC1kMnlDSE8xSmVTSUVQQUdoY0lDZmJrdlYzOA?oc=5",
+        "source": "AI Insider",
+        "timestamp": 1797688639
       },
       {
         "title": "GLM 5.4: Z.ai’s Loop Transformer, Access and Real Cost - Fello AI",
@@ -942,16 +1073,22 @@
         "timestamp": 1797687312
       },
       {
-        "title": "Opinion | AI may already have jumped its guardrails - The Washington Post",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcm9sR0RoZTctQmZObHNfWl9OQmd6b0VwMWYtc3ZwWGtjbVJjLUdxVmd2c1dxWjZ5RFY3WVFzc0xMbkgtemprV2s2bzZ1Tm9Gd3hDaHR0Qmo4MEhBeGhBOW94QkU0NmJrZHk1ZG01SkR2aHRDbjVUYWszVWI1THc3SjdIR3ZMd0FsX0xMNWpTMkpYRGZPQk5DZg?oc=5",
-        "source": "The Washington Post",
-        "timestamp": 1797686045
+        "title": "Anthropic to Limit AI Research with Upcoming Opus - Brief IA",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjNKbTJnRjJuSjRuVEZoZGRYZFl6bmZwVktiSFB3Zlp4RWV2M1ZTYTVBRGpIcmhPcGRRR1VOY2NQblotdURudUxDVkxwdkMybHdwczJxVmN1QmwxMEZNSlJPenFPMS1jSEt3OUtLSmdXazlYWTJheTVsRHZrSkxXemZYS04ySkw4S0lIZllmMi1uRnJOMXFj?oc=5",
+        "source": "Brief IA",
+        "timestamp": 1797686110
+      },
+      {
+        "title": "‘AI Chernobyl’: Google DeepMind researcher Neel Nanda quits, says ‘industry doing something very risky’ - ThePrint",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUEhDSGpsT0NsdS1xTHhrdUVMNmRPRl9FSWY4eGRHNzN5NEJEU0VGU1lLNDZOc2NYSHhpWk1fREVEcmJDWFJuNGtMT3B2cFFVQkpCR2pFbXJSbFExQThtVF9BejhXYnBYanh0RExZR2tZREwtdXVkZVZ4cGxYVjNiems5Z0JMaDE0dlBEV2FkTDVnYm4wZllzSDFFdnJobXRKX2wtMlVhY0tZUnFycW5VSWM5MEpnNWlYTHJ1UHVmRmJra1lVNG9fUWs1a9IB0AFBVV95cUxPZldmaXA4ZHRDUUNpVC1KanZQd1pMcHRkSFM3T2VydzYzVEVjYUxOY25FQmNiNlF2SWZCUzFsaHlFMkdTZ2g4SWMtQ3V3eUZ3WFlmR2ZDUWF0MlRxUDJzTTdVbFJFQS1kYmRsV01UZ09RSk5oTmJVbllLU2VUdDJ2S0plRkprN1FZNHl4SjZzZUdvZnFOTG1rUWlZMG1NQ3RxR1dVaGdWMTlCajNHZVhJajFjemVObC1xSm5IVzVOVGpHSG9HWFM3X2JPbENpbm4z?oc=5",
+        "source": "ThePrint",
+        "timestamp": 1797685871
       },
       {
         "title": "Artificial intelligence is catching hidden lung cancers in South Florida - Sun Sentinel",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSXFFOFhibzYxbXl5U0NYSFdUY05mazBmNm9ybjg3QzE1bV84WUxDdElWUm5FeEdLZ0x6eUhsLVd1eC1xNnZodlljUEZxNmNEblppSTdicWVTX2JvQ2RnUnVxdDNma2QwcU44Qnl5VXl0eXJjNVYxNEItQzhiTE1yUk83TC1aZFR4eWJHVHJrOGg4czRZd0RGMXM3LWNaR1piLVVBUE11cnd4dlJzRUlqZUoyTQ?oc=5",
         "source": "Sun Sentinel",
-        "timestamp": 1797685305
+        "timestamp": 1797685335
       },
       {
         "title": "Working Relentlessly for Our Shared Cause_Ministry of Foreign Affairs of the People's Republic of China - 中华人民共和国外交部",
@@ -966,22 +1103,40 @@
         "timestamp": 1797684136
       },
       {
+        "title": "TCS Opens First Gemini Experience Center in Europe in London - Machine Maker",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWE5fb1JPSWpCVm4tXy05eVBjMU5IdW85YzJrRjVGZnBzM0NMV0U2RFl3Z2pkRWJmVW82QnJ2Z1RfWkdnaGN1aDdTM19veWthQUh5Ynk3cWY0Y3BFQnJ5MGZEWWc3RVFsY2dnSjlGQ1hNSTdSX0JsQjB2bk4wNm5ydDd3N0Nad0ZMZk9MbGpQUnZKQXY2Rnp6WU9R?oc=5",
+        "source": "Machine Maker",
+        "timestamp": 1797684113
+      },
+      {
         "title": "A surprisingly simple way to stop the AI race - Vox",
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVjBkLVJGdnVUa214QmhRVHBYTUxXZmprcnlGSFlDOFdXd3JrcXIxS1FuVVA5dEZHcUFmNVRGQ1lsNWh3bnNFQzB6MFJGRXZUWWxCWDZxTlZ3X0NlU0kzSm5meFRZdWp6Sm5uWGZlSW82M3VBcm92T2IwdDNONVFULVBqMC1ybldZ?oc=5",
         "source": "Vox",
         "timestamp": 1797684000
       },
       {
-        "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Los Angeles",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTi01RFowQTNCWU1OTWxtVEtObkNESXBJRmh4Vjd6emt1Vk1rWk42WmRjNVZIalJiaXJyQjM3dXN5dXpOdkt3VnZrbzlFM0toNVBvYXdJRUlTZFJoNE5qQWpYWWhXeElTbC03ZDYwcDR4enpmeWdBUDZ0TEo5R2toVm1uS3hGSVRXQWlQeGtTb3A1MzZZZzhOYTJpNkl1SWdCSUc0UGFCcUZVN0VVYkU5ZWtsaVEwbzBDM2xDNXU0a2M3LWQycnZBR0tyNS0zU0JfUzVRLUNFSEtwN3VtV0w00gHkAUFVX3lxTFBTQ29fbHZkeHRXaWhyZ1Q5WldVMXJldVc4aDg4VzF1djZJVU51b19TekZhMEhGal8tM3ZoUzUwOUhBZXZVSkw3MUZYbUEzbWRaSkNod3IzSV9nS3JNVWcwcDl6LWVaelAxSm1BV0FOUGMtbWpGVDBGUlpJWUo1QktUZ2dNS3lHbS14ZzVWLXEtQzhmU2JHZTYzVmdEaFpnck0tOHhyYXU0UlNwTWxlZ3ZFWG9rVllmMDRZbENRSTJmSkFfanNJbEZIUG45cVlIdGd6YTZTZ3NBUTBTNmZfc1RDS3g3TQ?oc=5",
-        "source": "ABC7 Los Angeles",
-        "timestamp": 1797682997
+        "title": "Deloitte India launches NVIDIA-powered digital twin to help plan, operate AI data centres - ET BrandEquity",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdUZDLV8ySEQ3M3FEYktsZ0lwNEJuQ1VIZkV2RTlFcGhQTTlHU1V0ekxRYVhVQ1RCT2JUeUZ1VVBocDlZUGkwS1dWMnpNMkFTdXpEMzFHT1czSlZzMlhTR0cwTk9BU0l2RkxiN1MyOEdlMkI5OXZLVzJpQlNZcGE3VnNRQXluS1pqMktNOVpCbGxDV05OZ1VGS3p5Q1dwLU9JalVOcklLSUwtRzZ1dlE4RlZhZGdoamRXd0g2Wm5qMjdQMEhyWnk0X0c4ZXR3aE9PYzFhWFhvd2ZLTUlnQmluM1dleTdWLVRSMVVyYTllYUh5d9IB9wFBVV95cUxQTjc5Q2dyV2dnR1E4RW9ndy1tZVF4WmphY0w1T2JoX2VVTmhFMG9PY1lkOExMcGh6ZlFZZy1kZXRMRUY2WWpjMDFNX25TMWRWMTRKTHF1dlpzN2Y4bV8xRTU2YWZyZVloMDZwZmtLYTlxWFBGaDV1Ym1YRUVaYWs2bUc5c09ZZnFxX3RaSzRKSURwcXM4QmtLS2FCbVgyMVFXSWxiOV9RdHRrRUthdkxYWFR3ZWg0UlhTY25QYzlqTUM5bFU5RHZ1ZWxzZ0xZdjF2N244SF9meGo5N1ZIOS0tYmwyTDNUZlN2eGl3QS1ScC1MdnpOSl93?oc=5",
+        "source": "ET BrandEquity",
+        "timestamp": 1797683865
       },
       {
-        "title": "Democrats' Inconsistency on Huang, National Security and Domestic AI, by Daily Editorials - Creators Syndicate",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTGdwUG9JNVRuTXFGWk9SUjRDd2dyYXRVYUIwVU5wWkpLQ3pOeTF5TXY0QlRsT3NHZUM3by1EcTNYLWx6b3VjWFVMTVhzYTlyenh1SkViM2ZoaDVwMzRkc0ZCaU9KUDl3dFJTeVdwX2tsdjNoNFhwOVVVV2pEZW54T0VXcERpRnNmWGwwS1B1QjBFdnB3QVlRUW9sSjFwUzhXZEVQb0RoM1M4M3RPVncxSEVyUG1uZHdvam1NVGNHVHlHeHM?oc=5",
-        "source": "Creators Syndicate",
-        "timestamp": 1797682310
+        "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Bay Area",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYTJKRWExWnhWbURGTm1RekwySnBJLVJaQ3pUY0NLZ05SOXlrRFNjeDVjNHpnam03TVFPMVU3aFFNOEUzZWxXTHhBaU56MmJuOHRLaHBUMVdtbWNSVWZzaDZqQ1RoOVRvWWFhTHlWd2hrU2toWFhTaTB4bWZGc3lVVDVCaUhxQk5UQVBpdHI0RThTRk5UYzJISWVtNjAySkhOUHVwOVFUX281NUtBcTYzQlFyX3ZsWlV1NEJHTHJEZ1JiaWRHb1AzemtpeVo1S1JqVlZRS1hWY3hCOFhWYmotcGVKcXHSAeoBQVVfeXFMUEsxM3ZZekxUVHFfQXNkT3BpOEdSQy1xWGRiQ3FXd1l0STJHR29TYUxJVzNKT0R1T0E0aVgybFJlc3NVMDNnQVB4REN2RGt0U1dsaVdteXJnOHVQYWNWLXR6VUpmYTZ1NFN1TEtiN015V0d3NmlfR29KWGdSSENteW5YZURHOHFGS25SeUtvSmNxRm9QVkR2Vm9QdUZzTmNSaXlqTTVTeFlnZGV3MWRjU1E4YWNnMG9NQjMzS2dUZ1VzUUJMN1pEYWU4TkU3ck5tT2x4bTZvLWpXMkFfRjN1RDRiZFhSOUMyT3JR?oc=5",
+        "source": "ABC7 Bay Area",
+        "timestamp": 1797683122
+      },
+      {
+        "title": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership — residents protest proposed sites as developer says projects are ‘solely for that local community’ - Tom's Hardware",
+        "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOLXdzc015OWhDTFBjMG9KQnlmMzJubUQ0Q3lzQkgzTmR4MVdkVld1XzItd2ZBTzRta2ZqMnNMVUR0VXdraHlkLU80amtwbEVPa1NFbFNBU09aMUMzc25CU3BhSFYtS21OQzZ1NGpLcE5hSnQzcDR6MU5EWmduYW02VzhPa2thN25wc0gxdTVtYzlpOGp6bUViYUhRQklrT2ZObmU1aklxbXV4QUlIRDZNYnlpWTFPRTFscUctcE02ZXFRd0l4M1dzd2JKRHdsQmtFYmlCeGxOYU5MSXNjaHZhdTdJeHJCQjJtOHFVOHZ5MS1BbzdTdVY5UkcxR1M2b1l4VnpMYU5Za0FfR1RKSHlaTjlQMFZKeHNDNHdtR05vUG1zdDJxY2JJaGEwRTFrdzRIcDRvdk1pWTA5NW9tWDVUR3NsYlc5SE9pU2F5VVJoWDBkaXhFQjhKTGQ5eDY1Qzg?oc=5",
+        "source": "Tom's Hardware",
+        "timestamp": 1797682800
+      },
+      {
+        "title": "Sovereign AI Boost: Palantir Deal Sparks 8% Rise in Nebius Shares - qz.com",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeEllbklTLUZOU2pqTG5vNVhXc2RBTjNLaUQ4aVhVSUwyU2VGX0dHZ2ZDQ24yS1lWOF82Ty1HTVNmNFlvNEZ4eUdBc3RHc3c2SUpJd25OVEJVYXAzWjU1R3pnYUNURjhtRkJqVE5HcTg0N2p2M3FLSENoWVREQkpBbzFCYnQ?oc=5",
+        "source": "qz.com",
+        "timestamp": 1797682162
       },
       {
         "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs - The Decoder",
@@ -1002,7 +1157,7 @@
         "timestamp": 1797681600
       },
       {
-        "title": "Export Controls Aren’t Keeping AI Chips From China - The Atlantic",
+        "title": "The Case Against Banning AI Chips to China - The Atlantic",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUk9sZXg4MlVfNGxRX0F2QWE0ZXRZMEt2QVlrd3U1eUh1NHA0X2RxNTg0M0Z6SjQ1MWhrakdlS2JMYV9qdDUzOWVSWl9hMXQ5RmxJaXR3WTAtaV9KeWtFZGh1MmpjdXM3MGxEbHVveFBZbmZGZkpZeUcwbXFnWElhZDRvMHZ5MU1xY1hRRA?oc=5",
         "source": "The Atlantic",
         "timestamp": 1797681600
@@ -1032,172 +1187,10 @@
         "timestamp": 1797679795
       },
       {
-        "title": "Deloitte India launches NVIDIA-powered digital twin to help plan, operate AI data centres - ET BrandEquity",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdUZDLV8ySEQ3M3FEYktsZ0lwNEJuQ1VIZkV2RTlFcGhQTTlHU1V0ekxRYVhVQ1RCT2JUeUZ1VVBocDlZUGkwS1dWMnpNMkFTdXpEMzFHT1czSlZzMlhTR0cwTk9BU0l2RkxiN1MyOEdlMkI5OXZLVzJpQlNZcGE3VnNRQXluS1pqMktNOVpCbGxDV05OZ1VGS3p5Q1dwLU9JalVOcklLSUwtRzZ1dlE4RlZhZGdoamRXd0g2Wm5qMjdQMEhyWnk0X0c4ZXR3aE9PYzFhWFhvd2ZLTUlnQmluM1dleTdWLVRSMVVyYTllYUh5d9IB9wFBVV95cUxQTjc5Q2dyV2dnR1E4RW9ndy1tZVF4WmphY0w1T2JoX2VVTmhFMG9PY1lkOExMcGh6ZlFZZy1kZXRMRUY2WWpjMDFNX25TMWRWMTRKTHF1dlpzN2Y4bV8xRTU2YWZyZVloMDZwZmtLYTlxWFBGaDV1Ym1YRUVaYWs2bUc5c09ZZnFxX3RaSzRKSURwcXM4QmtLS2FCbVgyMVFXSWxiOV9RdHRrRUthdkxYWFR3ZWg0UlhTY25QYzlqTUM5bFU5RHZ1ZWxzZ0xZdjF2N244SF9meGo5N1ZIOS0tYmwyTDNUZlN2eGl3QS1ScC1MdnpOSl93?oc=5",
-        "source": "ET BrandEquity",
-        "timestamp": 1797679714
-      },
-      {
-        "title": "3 AI Infrastructure Stocks Investors Are Watching After Nvidia Stock Fell 40% - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDlXVkVjSjVZUWQzYW5BazdwZ0piemEwbUxsRjIyaUhKcTRDMm1YVnJpRnNvczUxbEM0bjdrSGhRMy03MkJldmJLQVlGVWZET3NmajFKLWlhWEhrQTVjQXF1QUFOZHBNVE5SUnJ4TFNxQ3A3UjNkTm96TzNRRnFONFBRRG1QTWlzZjRTTnVDNTNfdG9FaFJWVXFCSV83QU55VEE?oc=5",
-        "source": "Yahoo Finance",
-        "timestamp": 1797678667
-      },
-      {
-        "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI - The Decoder",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdVF5cUR5OXBrZTdiRlZIeHBkNzQyM2YxM3lGTXNQaHhhLXNUUU1yMkI1QmZFbkwxUy1jd2Y1RlRmLWxweVFnS1RoQzdub21YQmZzeXh1a0RXT242eF82OTdPWVpndmdiTm1fbFJ3QVR5NXUyLXdQaTByLWl1ZHRRZXBvX2o3bTJnT003ZTk3TFZNSmNKVnZWaVc1OFF1SmZJZ25wR3B3?oc=5",
-        "source": "The Decoder",
-        "timestamp": 1797678575
-      },
-      {
-        "title": "China’s Wang Warns Against Unchecked AI Development, Competition - Bloomberg",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlRLWUs5SGZiRlJwZVlZb0FDOFA5X0h6eS1aOFNiam1IaXNtcU85VVNNM1dTSUlJWTVGRlJFNllyM1RLR0FHRzJCTWRhNFRBSUFMeXFVQU80VjIwMlNtRWpjQW5vdTZ2dkFvYl9jTFZFOUpFZDNYUS05eklhNjRJN3ZaZkMtQVgyU1RoV2w2ODh4MHpJR2FQMnk1SmRlZmtMSnVSZlBjQlJScXQ3YTN2WFRRMnc?oc=5",
-        "source": "Bloomberg",
-        "timestamp": 1797678234
-      },
-      {
-        "title": "AI as a challenge to national security. Intelligence assessments and responses - Defence24.com",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVNsS1pFSHpQUnBBQlFBeWh4THFha2ppVDhHZ0d6MEl4aVl6TlNyQjQzdmtOY1pabTFkaDJvZWFuR1hRdzN6WUNZMjNlSlE3S1M0NkhNeUpBeVhPeS1ZdzgxdDljNzFtdHNJOWZBS3pXcy1MTWdjcC1meDgwaDJUd0NxMDJ0MFN0ejBWMUxGWHNydEtXWnBpZDdjbExuelpfVzdwaVB4bExfYkVmVE02Q3BjeG8?oc=5",
-        "source": "Defence24.com",
-        "timestamp": 1797678003
-      },
-      {
-        "title": "India’s 2026 Unicorn Story: A Tale Of Unequal Fortunes - Inc42",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ1F2RUdOVUI3UFBGMktmVlpmWjhFdjZSQkZTVGwtamVhcEhhbWkzU0pyTmVKSGJjZkJMODVNX0tTRS1BRTByUTJGTllEWkJhaHpUcTBvTEMwUXVBa0stOFZPd2VUeEZMRUxheUl3WkZBT3lMY0hHdWMydVpoNTZTTFdQc1lMOUU?oc=5",
-        "source": "Inc42",
-        "timestamp": 1797677763
-      },
-      {
-        "title": "How to Use ChatGPT Live Video: Plans, Steps, $0.07 API Price - FourWeekMBA",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzdkaUQwbXAyNnoydGJGa2pIYjU5VkRva0VsS08tTlJ6RlRwQ0VyZjVwY0xEU1FaczRUdkI3VHpsekk2b3RPR2pGM19WdUVoS1p0RS1uOEJyRW9BdHNnLUtybFJLdjFCamlORllFTXFmdENxZ0g2TVRRVTM2TkRHUjZHdHpUSmt6NmdzdQ?oc=5",
-        "source": "FourWeekMBA",
-        "timestamp": 1797677228
-      },
-      {
-        "title": "Some US States Are Suing Major Tech Companies Over Safety Risks Brought On By AI - SlashGear",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbXM0WDZ0eXhxQjRyUGNNNU9nS3B5T2wwc2M0emdUMjlacndQUFQ1OGRUa05Dd2xlaGVYa1JqQXZSakhLamdxNnk0WHMwQjNFdWY5TVBtV2VuT3Y2bkxBNUt4eWQwY2tTWkRQT1V5MVFna2hhVWNRcXpFbGJXaWs4OW9mWWtsYzhsMF82LTVjRFVZcFdDWnBXcEl3?oc=5",
-        "source": "SlashGear",
-        "timestamp": 1797677100
-      },
-      {
-        "title": "Superpower AI Capital Ledger - Superpower Daily",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YSkI4aE9uOXlkdzYtcDhTcVhYbi1adDU4RFpaOThQMTBwcWNLdXFXRUFzS2pSYTFCRjdIOE9mRmxzbU1QcFI0MmI3cVF2ck9BNG14LS0wS1hIMVppYVVoclN2ekowd3NBZmZ2bWZ3ZHU?oc=5",
-        "source": "Superpower Daily",
-        "timestamp": 1797676453
-      },
-      {
-        "title": "TCL Showcases \"AI for Real\" in Action Across Manufacturing and Everyday Life at TIC 2026 - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaDhDSDRoa3lLZ2padTFaRTJMUFpJVVRod01QaWZQTEp3ZlJNVElTNjlSbE5Tc1lLdzZlb2tmUmpDWEUtV3RPQ1hxV2JXeFc0TTJYQ3BGRkhkT0NNQ0JBVGpoYVA4QjRHRG4yRzNWQldsTEJFN3VlVGdFOUhrLXR3eGtnaFNCbFg2eXJoWTE3SGpLN3JzRnhj?oc=5",
-        "source": "Yahoo Finance",
-        "timestamp": 1797675540
-      },
-      {
-        "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
-        "source": "NPR",
-        "timestamp": 1797674400
-      },
-      {
-        "title": "Anthropic Is Worried AI Could Become Too Powerful For Humans To Control — Here's What It's Doing - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeEhKWmc3VVVyRFE3ZXRJNmptZ2JLMWswd05XXzU2VTNvdXI3NXl6OUEtNDc4Y1htMlhrRXRNOVV1b2lxbkRnZmY5TjhYOFBSYXBhN3E5dFh4YzVKNThYaV9pYTFUc0NCWFpnb0RNY3AzX05iRm5jYmg3RjRyODNxNW5KZV9halFWRmF4ekRBeHZadHl4R1R2WGw5SzlvM2lzaVNrYnA5Y0xSdVhFTHhzQUFRSVNzRXlYTWtCcTNRT3hWMmJpamZtYmRSaWZfLVRmcHdGR24tblhlUlZYaFM3Y1U2UlNweWpQNHYw?oc=5",
-        "source": "TradingView",
-        "timestamp": 1797673717
-      },
-      {
-        "title": "NJ attorney general secures privacy, AI safety protections in Character.​AI bankruptcy sale - WRNJ Radio",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb3VUSjFadHo0VVBBMW5Kb1AyYzU4X2RDYk4xMFQ0c3BOTFcwU0ZFNE9MbjhDNFcwRGprQVBnb2pMeXJfc3RsZEhMRXJzNFBOMHVpbWhtMXVMNEJqT01taDBOSFBqdjc3cXBad0dsdFpOLVhxQ3FfUWZ6RERFWXdQdUVZYjZ5T2tNSW4tOUxZSHhZRUVJZ09sdWFVX244Njd3TjhBci1fQ2ZpQkU3bE5RTGxR?oc=5",
-        "source": "WRNJ Radio",
-        "timestamp": 1797673551
-      },
-      {
-        "title": "Two-qubit System’s ‘graybox’ Modelling May Cut Down On Quantum Device Error - Quantum Zeitgeist",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2QzQXJEcDFMQ1VWRXFsUGNnTWRESUJqMDVHdWIzS3JUVGlMTC1RMGpka2FCZGtLYTVfRFBrRHhocWlJVU12aHRVSmxZT1M5LXpTRTZwdDBYcmhjbkNMcDlNN2xPelpQbllhaFpSQXIydUdLLWpjcWJrUjFMMDltZkw5TzJsQWtK?oc=5",
-        "source": "Quantum Zeitgeist",
-        "timestamp": 1797673500
-      },
-      {
-        "title": "Gemini 4 Hydrogen: Price, Benchmarks and Who Gets It - Fello AI",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IaE5YYjBFaHpkanlKaU9UR3NoZlVLR2p0aU9VbGJNT1B3bTRqZ2Z1UnVsV1BQRmJqVVJRek15WlBCY2pqaG8xYmxreUVwUlk?oc=5",
-        "source": "Fello AI",
-        "timestamp": 1797672405
-      },
-      {
-        "title": "Nvidia Tells Neoclouds to Report Export Violations - CASRAI",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS1RjcnhIbU53R0ZWUFNnLTlPUmJKS2JpeEZpQU5KWEVlMzJLQXNHS0V2cFdWQ19iQTVKU1ZpTG8wQWFQcXFhZW9LTmdQYUMzUnhQWkxsYVYwY00zZXlJZXVVZ1d5bW5RNmNKVVFlUVB4eDJuaGtINW1Ia3o0TUZndWllZzZLeXdtNEFFbklyZTdzZWdD?oc=5",
-        "source": "CASRAI",
-        "timestamp": 1797672349
-      },
-      {
-        "title": "Leading Google AI researcher resigns, warns tech industry risks an ‘AI Chernobyl’ - The Times of Israel",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORTFPVFFyeTNBWEt1YzRiNEtUQU85ekhGWkVVLTNGNUdkc2N5NUNfcV9BQ19DeV8yeV95bGhQZDZKdDMyQldiVWhxcjZOWlphLVFNY1RLRjM3RE51SkVjdzJCLVlYdWpzVE8xZ1pWaTBnRllDeTczOWhYZUtXRDE3eTdlS29sZ0xDRmdDZFJIYTNuOVJDOTcteV9Jc0FwdFphaUNyYjZ3TmNydXotYlHSAbMBQVVfeXFMTlNsZnVWX3l1OU1ZbEpvZy02T3VrSEFKVDZkd2NOT1VtOEl6UDZ4RGxPdG9WQlp6SFBUVVJDdWVqcm9YWVZaQm9iWXRlZ0pCRGhLWWs3SE1CX25RWkhKaEd3TTZTTzVVWWZFRjdRN2NnZE44aUp1S3B6UFJTYTZ3UVVZVG83c1psUy1kRHJab3dxQ0ZYaWRLbTRQR283aUFuQ3oxdlgxSmsxRHZJSFJsODlsaG8?oc=5",
-        "source": "The Times of Israel",
-        "timestamp": 1797672319
-      },
-      {
-        "title": "China's domestic AI chips take over large-model training: shipment share rises to 34%, supply gap becomes biggest constraint - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42aE53RFpuUmE2NkdhRVc0VEFQdlJ3bXNDenlDcE01azZ5Vl9YX1RZUGpIWUVDSnlwQTlzc3FZSDU1OHhVV3plTGNoLTJKanJzVkVhVXUza2l4ZG9DV2RyN1lWSmtwZHNHbVFGWGVfcnpwUkU0Unc?oc=5",
-        "source": "BigGo Finance",
-        "timestamp": 1797672300
-      },
-      {
-        "title": "Hewlett Packard Enterprise (HPE) Ties New AI Partnership To Factory And Telecom Use - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGJCakFQSmxaR3NCVGhOeGpNV3A3QmFjN2lJMHNPbUkxOTdMcmNEa3oyY283RTNScmtDVHlhWFZ6ZVBRUW5FbjZ3NG5EWHYzQXgtQkdCajlvZWFURVY0WnF4ajRxV2lPcFJ0Y2RwMVRWYnVtT3BqREo2VUVhMW5jeEdDcWo4LTdZOVRzdFpudGNwdVcyWUNBb0NPYVpJZXlH?oc=5",
-        "source": "Yahoo Finance",
-        "timestamp": 1797671354
-      },
-      {
-        "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
-        "source": "Reuters",
-        "timestamp": 1797670832
-      },
-      {
-        "title": "Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors - WSJ",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFZXb0UzM28teTBIUzRQUllPVF9QOElEbXhNck5WWkhkcU5Va0oyaXdYTW0teGxKbXQzVmFyeHRnckh6MUxPSkZaVmV0Y3N0d0NKWHBjVW5DdlJmSy1va0RPTXh2SEdLNUVpMXZPV09PS2l5VlZJWUJlQ3R6RFZoMXV3N1MzR01fNnVIc3ZRRUV3Z2c3dWJENlVObmpRdDIwbVJJWEJXWUhUSTMwdkh6Tl9hcFA?oc=5",
-        "source": "WSJ",
-        "timestamp": 1797669856
-      },
-      {
-        "title": "Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case - Forbes",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSVN0SnVhR201M01qeVpibUlaWnhpWkpmaG1HRTRqdzdRM3dNblcwN2x6RnF6SWtiS1J0WW9xRjlVT1JrcVNjd3c3ZktPb1R6eW5UWHMxOVB4TDU4MkxYOGtYZGlYWjA2VWdobmVhSnBReHNlVDZoMGg2d1N0ODR2Q1NremRwTWdaRzNnUVFXR3NFbFdnVlgtdmJ1TEFRQ3RvU2lZSFhKVzhEMTFIVXlpSW5VNXhxbkNIbmZSYmZiQkg0SXdlRDJqMUlMNHJvZDFqb1N4ZnNn?oc=5",
-        "source": "Forbes",
-        "timestamp": 1797669221
-      },
-      {
-        "title": "Floating Data Center Off Norway: $1M Grant, 2-Year Test - shattered.io",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdzFxank5cnlBMGR1dFZOTFZHTE8tZlRGT0xVR3dPbkhmTERiNWthNHFCVGt6NXVYZ1lKOFFJWlVYNHlvdmpKb19SRmd2RWV0eTdTOFlzTUoyLWhmdkRRbGtOZWFESU9aVW5iek9QWlloVE1xbEFVQ1Q2YUpsU3BPOEVJdG02di1OV05mOFBqTU1vNTA2UDJobGVTU1lqbzBuWlE?oc=5",
-        "source": "shattered.io",
-        "timestamp": 1797669193
-      },
-      {
-        "title": "AI Cuts Fusion Plasma Analysis From Hours to Seconds - NewsBreak: Local News & Alerts",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzJFREhReTAtMHU3SWRxQTRlSXRvaGZvSkdFbFFqOFZUX05EWVlEdzYyZmN2TFltdFY2RVpielRoaV8zRk5pSXM1dDNUdlVzcEkwRzZ1VzlDR2o2bXVKcUs1dndIM0Zqc2lVcG9ycTFmZlY3V3ZiY2JRTFNtSU1zbXJWUzBkTlRSVERBYXFxYWJfVTV0S2MwU0tvY0RqUmxHTEp2MGwzdGtVSkxvTkViSA?oc=5",
-        "source": "NewsBreak: Local News & Alerts",
-        "timestamp": 1797667975
-      },
-      {
-        "title": "Neel Nanda leaves Google DeepMind and warns of an AI Chernobyl - Pasquale Pillitteri",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNGxOX0pSWWxzTTRLWkNZTTBadzdpMW5wYl9uNHFSTGtvX1RVR05fRXVCWDJMVVlGNVVTYWNMSGFfOWw0YlgxbGlnTmxVbVY2NXdWUWhEdTBzek1ZXy15djVOOXRjLUtrUDdENzdWSzBZWl8tVXUxTkpMaVkyeV8xS1BaRmxaaUJyZ1JZR1JJQzJTSXhVQXlhaXNXQQ?oc=5",
-        "source": "Pasquale Pillitteri",
-        "timestamp": 1797667939
-      },
-      {
-        "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
-        "source": "OpenAI",
-        "timestamp": 1797667697
-      },
-      {
-        "title": "'AI Chernobyl': Why Neel Nanda Quit Google DeepMind - Open Magazine",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdWZKdFRqakFGNHAza1pjYjViNGxMNk1yRnhrOG5KRFpreVFQakNpMFhOZmN4QWNUMlJPRFFCUzU2bnV3Yks2c0dGcm9jU1N2NjRfOUpubDFrcEl2aDhxeG83MHNxM01hYUpsX25MMmxzWHNQUzRZX2Qzc1NfWEFBSnFHd0phZWhvb3l6Y1RQRWk?oc=5",
-        "source": "Open Magazine",
-        "timestamp": 1797667308
-      },
-      {
-        "title": "Kevin O’Leary Warns Excessive AI Regulation Could Hand China an Edge Over US, Defends Sale of Older AI Ch - Benzinga",
-        "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPbTVRTHgxR19vcGpocXd1eHNxcGpjcUFPdS10bnA2OUxIV21YWXhBUzlXcjBUT3NCRnVpUlZxcGJRVzJhVjFwaFVibU1oRUZNWktPbzhySGd4elBIVmV3WEdjSDVXYUd2TXpCWHNzd0ZsZUZ5WXBTaVZsbkN6bkhLRXJibEtYVDh3UG5XQjhMTGktQk1SN0d2a0ZIS25XV1Fqa2Y5ZUhIc0dGTmxQSkVKVzlENmRQeUx3b3k3NEh4VEJudVE2UFZNek5BX3V2OFRyNlBpaXR0d2JScF9aMGEzYTdtNVhMQ2EwLVcxSjRrYkJUdmVxODNYZHFGZkxUaXNLQTBPaFN3c1pJai1jR0ZDZTR1S0VUNmhOVU9LRzZ0cVdYN0RX?oc=5",
-        "source": "Benzinga",
-        "timestamp": 1797666521
+        "title": "Neel Nanda quits Google DeepMind over AI safety concerns - Hacked.com",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLVzBUQlVPNG00UmpXbUh0emd5NlJwSDlzMWJ5U2ZXU2VMc1FMZUlNSWRiYzBzMWNLUlNpMFZ5QzkxQjhPeEhKZlc2ckplRkVfekNhOTkwVGtkazN2QU9QVmlZaUdaREZPRURtRHlB?oc=5",
+        "source": "Hacked.com",
+        "timestamp": 1797678740
       }
     ]
   }
